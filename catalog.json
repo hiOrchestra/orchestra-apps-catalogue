@@ -477,6 +477,12 @@
         }
       ],
       "changelog": {
+        "0.7.0": [
+          {
+            "es": "Propuestas: después de la llamada, tu agente escribe la propuesta de cada venta y el CRM dibuja sus tres páginas con tu marca, tus precios y tu contacto, y genera el PDF. Lo que es verdad en todas (planes y precios, lo que dices de sus datos, el contacto) lo pones tú una vez en Ajustes; tu agente nunca lo escribe.",
+            "en": "Proposals: after the call, your agent writes each sale's proposal and the CRM draws its three pages with your brand, your prices and your contact, and makes the PDF. What is true in all of them (plans and prices, what you say about their data, the contact) you set once in Settings; your agent never writes it."
+          }
+        ],
         "0.6.1": [
           {
             "es": "Si una ejecución falla o la corta un reinicio, lo que quedó sin hacer se retoma solo en la siguiente comprobación. Los correos que se envían no se repiten nunca.",
@@ -696,13 +702,14 @@
       },
       "whatsNew": [
         {
-          "es": "Si una ejecución falla o la corta un reinicio, lo que quedó sin hacer se retoma solo en la siguiente comprobación. Los correos que se envían no se repiten nunca.",
-          "en": "When a run fails or a restart cuts it, what was left undone is taken up again by itself at the next check. Emails that go out are never repeated."
+          "es": "Propuestas: después de la llamada, tu agente escribe la propuesta de cada venta y el CRM dibuja sus tres páginas con tu marca, tus precios y tu contacto, y genera el PDF. Lo que es verdad en todas (planes y precios, lo que dices de sus datos, el contacto) lo pones tú una vez en Ajustes; tu agente nunca lo escribe.",
+          "en": "Proposals: after the call, your agent writes each sale's proposal and the CRM draws its three pages with your brand, your prices and your contact, and makes the PDF. What is true in all of them (plans and prices, what you say about their data, the contact) you set once in Settings; your agent never writes it."
         }
       ],
-      "version": "0.6.1",
+      "version": "0.7.0",
       "tables": [
         "crm_deals",
+        "crm_proposals",
         "crm_items",
         "crm_lines",
         "crm_services",
@@ -712,12 +719,13 @@
         "crm_activities",
         "crm_tasks",
         "crm_drafts",
-        "crm_settings"
+        "crm_settings",
+        "crm_proposal_settings"
       ],
       "package": {
-        "path": "apps/crm/crm-0.6.1.tgz",
-        "sha256": "4e325a35289eb988248ce04ef8892fe208b72597fd19fd6493035f9dc0504f6d",
-        "size": 413769,
+        "path": "apps/crm/crm-0.7.0.tgz",
+        "sha256": "0d73cfbefb3bbd18d4620076683d12436190c4b052d53f2b4c3b2c03c0206c88",
+        "size": 676688,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
