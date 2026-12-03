@@ -477,6 +477,12 @@
         }
       ],
       "changelog": {
+        "0.8.0": [
+          {
+            "es": "El CRM habla tu idioma: si en la app tienes puesto el inglés, lo lees entero en inglés; en español, en español. Cada persona lo ve en el suyo. Lo que escribís tú o tu agente (nombres, notas, correos, las etapas que hayas nombrado) se queda como está.",
+            "en": "The CRM speaks your language: with the app in English you read all of it in English; in Spanish, in Spanish. Each person sees it in their own. What you or your agent write (names, notes, emails, the stages you named) stays as written."
+          }
+        ],
         "0.7.0": [
           {
             "es": "Propuestas: después de la llamada, tu agente escribe la propuesta de cada venta y el CRM dibuja sus tres páginas con tu marca, tus precios y tu contacto, y genera el PDF. Lo que es verdad en todas (planes y precios, lo que dices de sus datos, el contacto) lo pones tú una vez en Ajustes; tu agente nunca lo escribe.",
@@ -702,11 +708,11 @@
       },
       "whatsNew": [
         {
-          "es": "Propuestas: después de la llamada, tu agente escribe la propuesta de cada venta y el CRM dibuja sus tres páginas con tu marca, tus precios y tu contacto, y genera el PDF. Lo que es verdad en todas (planes y precios, lo que dices de sus datos, el contacto) lo pones tú una vez en Ajustes; tu agente nunca lo escribe.",
-          "en": "Proposals: after the call, your agent writes each sale's proposal and the CRM draws its three pages with your brand, your prices and your contact, and makes the PDF. What is true in all of them (plans and prices, what you say about their data, the contact) you set once in Settings; your agent never writes it."
+          "es": "El CRM habla tu idioma: si en la app tienes puesto el inglés, lo lees entero en inglés; en español, en español. Cada persona lo ve en el suyo. Lo que escribís tú o tu agente (nombres, notas, correos, las etapas que hayas nombrado) se queda como está.",
+          "en": "The CRM speaks your language: with the app in English you read all of it in English; in Spanish, in Spanish. Each person sees it in their own. What you or your agent write (names, notes, emails, the stages you named) stays as written."
         }
       ],
-      "version": "0.7.0",
+      "version": "0.8.0",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -723,9 +729,9 @@
         "crm_proposal_settings"
       ],
       "package": {
-        "path": "apps/crm/crm-0.7.0.tgz",
-        "sha256": "0d73cfbefb3bbd18d4620076683d12436190c4b052d53f2b4c3b2c03c0206c88",
-        "size": 676688,
+        "path": "apps/crm/crm-0.8.0.tgz",
+        "sha256": "bc60ade07631ad1dcce85f2981ba08b04cb4570da0fca3a351270d87eac182d3",
+        "size": 693159,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
