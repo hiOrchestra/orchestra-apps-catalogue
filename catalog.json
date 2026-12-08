@@ -5691,6 +5691,207 @@
         }
       },
       "office": true
+    },
+    {
+      "id": "anuncios",
+      "name": "Ads",
+      "category": "Marketing",
+      "summary": "Your paid ads against a plan: spend, contacts and what each one costs, with every change approved by a person.",
+      "promise": "See every morning whether your ads are on plan and what a contact costs. Your agent proposes changes; you apply them with one click, within your daily cap.",
+      "like": "Google Ads, with an analyst",
+      "description": "It reads Google Ads every morning by itself: campaigns, spend, clicks, conversions, keywords and the real searches people made. Contacts and sales come from your CRM, tied to their campaign by their click, never copied. Your agent proposes negatives, pauses and budgets with their why; you apply or dismiss each one, and no budget goes over the daily cap you set.",
+      "brief": {
+        "user": "Whoever runs the company's paid ads",
+        "frequency": "Every day",
+        "questions": [
+          "Are my ads on plan, and what does a contact cost?",
+          "Which campaigns and searches are worth it?",
+          "Who changed what in my ads, and why?"
+        ],
+        "answers": [
+          "«Cómo va» draws spend against the plan with the daily cap, and gives spend, contacts, cost per contact and sales for the period you choose.",
+          "«Campañas» is the Google Ads table with contacts and sales beside it; «Búsquedas» lists what people really typed, the ones that spend for nothing first.",
+          "«Cambios» keeps every change: what, why, who proposed it, who approved it, and whether Google confirms it."
+        ],
+        "primaryAction": "Apply or dismiss a change your agent proposes"
+      },
+      "how": [
+        {
+          "actor": "app",
+          "title": "It reads Google Ads",
+          "text": "Every morning, by itself: spend, campaigns, keywords and searches. Read only.",
+          "via": [
+            "googleads"
+          ]
+        },
+        {
+          "actor": "app",
+          "title": "Your agent proposes",
+          "text": "Negatives, pauses and budgets, each with its why, never over the daily cap."
+        },
+        {
+          "actor": "person",
+          "title": "You decide",
+          "text": "Apply or dismiss with one click; your agent applies it in Google Ads and it stays in «Cambios».",
+          "via": [
+            "googleads"
+          ]
+        }
+      ],
+      "surfaces": [
+        {
+          "id": "anuncios",
+          "title": "Anuncios",
+          "audience": "members",
+          "role": "desk"
+        }
+      ],
+      "needs": {
+        "agent": {
+          "required": true,
+          "why": "The team's agent owns the Google Ads connection, proposes the changes and applies the ones a person approves."
+        },
+        "integrations": [
+          {
+            "slug": "googleads",
+            "why": "Your Google Ads account: the module reads it every morning; your agent applies the changes you approve with it."
+          }
+        ]
+      },
+      "outward": [
+        "The changes you approve (negatives, budgets, pauses) are applied in your Google Ads account by your agent."
+      ],
+      "outwardVia": [
+        "googleads"
+      ],
+      "by": "Orchestra",
+      "price": "included",
+      "icon": "megaphone",
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/hiOrchestra/orchestra-apps-catalogue/dev/apps/anuncios/screens/1-como-va.png",
+          "caption": "Cómo va: spend against the plan with the daily cap, cost per contact and your agent's recommendations",
+          "surface": "desk",
+          "device": "desktop"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hiOrchestra/orchestra-apps-catalogue/dev/apps/anuncios/screens/2-campanas.png",
+          "caption": "Campañas: the Google Ads table, with contacts from your CRM",
+          "surface": "desk",
+          "device": "desktop"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hiOrchestra/orchestra-apps-catalogue/dev/apps/anuncios/screens/3-busquedas.png",
+          "caption": "Búsquedas: what people really typed, with «Añadir como negativa» in each row",
+          "surface": "desk",
+          "device": "desktop"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hiOrchestra/orchestra-apps-catalogue/dev/apps/anuncios/screens/4-cambios.png",
+          "caption": "Cambios: every change, its why, who proposed it and who approved it",
+          "surface": "desk",
+          "device": "desktop"
+        }
+      ],
+      "changelog": {
+        "0.1.0": [
+          {
+            "es": "Primera versión: Google Ads leído cada mañana, el ritmo del plan con el tope diario, campañas, búsquedas y cambios aprobados por una persona. Contactos y ventas del CRM.",
+            "en": "First version: Google Ads read every morning, plan pacing with the daily cap, campaigns, searches and changes approved by a person. Contacts and sales from the CRM."
+          }
+        ]
+      },
+      "whatsNew": [
+        {
+          "es": "Primera versión: Google Ads leído cada mañana, el ritmo del plan con el tope diario, campañas, búsquedas y cambios aprobados por una persona. Contactos y ventas del CRM.",
+          "en": "First version: Google Ads read every morning, plan pacing with the daily cap, campaigns, searches and changes approved by a person. Contacts and sales from the CRM."
+        }
+      ],
+      "version": "0.1.0",
+      "tables": [
+        "anuncios_settings",
+        "anuncios_campaigns",
+        "anuncios_days",
+        "anuncios_adgroups",
+        "anuncios_keywords",
+        "anuncios_terms",
+        "anuncios_clicks",
+        "anuncios_changes"
+      ],
+      "package": {
+        "path": "apps/anuncios/anuncios-0.1.0.tgz",
+        "sha256": "751078d672a3477116683ec2327db6241b2636b8a38e337b2efd8a82a1230506",
+        "size": 468275,
+        "installer": "install.js",
+        "manifest": "app.json",
+        "roles": [],
+        "connections": [
+          {
+            "id": "googleads",
+            "integration": "googleads",
+            "optional": false,
+            "why": "La cuenta de Google Ads del agente del equipo: el módulo lee con ella campañas, gasto, palabras y búsquedas cada día (solo lee), y el agente aplica con ella los cambios que una persona aprueba."
+          }
+        ],
+        "variables": [],
+        "channels": [],
+        "processes": 0,
+        "skills": []
+      },
+      "emoji": "📣",
+      "i18n": {
+        "es": {
+          "name": "Anuncios",
+          "category": "Marketing",
+          "summary": "Tus anuncios contra un plan: gasto, contactos y lo que cuesta cada uno, con cada cambio aprobado por una persona.",
+          "promise": "Mira cada mañana si tus anuncios van según el plan y cuánto cuesta un contacto. Tu agente propone cambios; tú los aplicas con un clic, dentro de tu tope diario.",
+          "description": "Lee Google Ads cada mañana por sí solo: campañas, gasto, clics, conversiones, palabras clave y las búsquedas reales de la gente. Los contactos y las ventas salen de tu CRM, unidos a su campaña por su clic, sin copiarlos. Tu agente propone negativas, pausas y presupuestos con su porqué; tú aplicas o descartas cada uno, y ningún presupuesto pasa del tope diario que pones.",
+          "brief": {
+            "user": "Quien lleva los anuncios de pago de la empresa",
+            "frequency": "Cada día",
+            "questions": [
+              "¿Van mis anuncios según el plan, y cuánto cuesta un contacto?",
+              "¿Qué campañas y búsquedas merecen la pena?",
+              "¿Quién ha cambiado qué en mis anuncios, y por qué?"
+            ],
+            "answers": [
+              "«Cómo va» dibuja el gasto contra el plan con el tope diario, y da gasto, contactos, coste por contacto y ventas del periodo que elijas.",
+              "«Campañas» es la tabla de Google Ads con contactos y ventas al lado; «Búsquedas», lo que la gente escribió de verdad, primero lo que gasta para nada.",
+              "«Cambios» guarda cada cambio: qué, por qué, quién lo propuso, quién lo aprobó y si Google lo confirma."
+            ],
+            "primaryAction": "Aplicar o descartar un cambio que propone tu agente"
+          },
+          "how": [
+            {
+              "title": "Lee Google Ads",
+              "text": "Cada mañana, solo: gasto, campañas, palabras y búsquedas. Solo lee."
+            },
+            {
+              "title": "Tu agente propone",
+              "text": "Negativas, pausas y presupuestos, cada uno con su porqué, nunca por encima del tope diario."
+            },
+            {
+              "title": "Tú decides",
+              "text": "Aplicas o descartas con un clic; tu agente lo aplica en Google Ads y queda en «Cambios»."
+            }
+          ],
+          "outward": [
+            "Los cambios que apruebas (negativas, presupuestos, pausas) los aplica tu agente en tu cuenta de Google Ads."
+          ],
+          "needs": {
+            "integrations": {
+              "googleads": "Tu cuenta de Google Ads: el módulo la lee cada mañana; tu agente aplica con ella los cambios que apruebas."
+            }
+          },
+          "captions": [
+            "Cómo va: el gasto contra el plan con el tope diario, el coste por contacto y las recomendaciones de tu agente",
+            "Campañas: la tabla de Google Ads, con los contactos de tu CRM",
+            "Búsquedas: lo que la gente escribió de verdad, con «Añadir como negativa» en cada fila",
+            "Cambios: cada cambio, su porqué, quién lo propuso y quién lo aprobó"
+          ]
+        }
+      },
+      "office": true
     }
   ]
 }
