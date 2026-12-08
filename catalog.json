@@ -477,6 +477,12 @@
         }
       ],
       "changelog": {
+        "0.8.1": [
+          {
+            "es": "Los contactos de tu web llegan solos a Leads: el formulario de tu web (o de una landing de un anuncio) envía cada contacto al CRM, con de dónde viene —«Google Ads» si llegó por un anuncio, con su campaña y lo que buscó—, y tu agente lo lee como cualquier otro lead. Si no tienes formulario, el CRM trae una página de contacto propia.",
+            "en": "Contacts from your website reach Leads by themselves: your site's form (or an ad's landing page) sends each one to the CRM with where it came from — «Google Ads» when it came from an ad, with its campaign and what was searched — and your agent reads it like any other lead. With no form of your own, the CRM brings a contact page."
+          }
+        ],
         "0.8.0": [
           {
             "es": "El CRM habla tu idioma: si en la app tienes puesto el inglés, lo lees entero en inglés; en español, en español. Cada persona lo ve en el suyo. Lo que escribís tú o tu agente (nombres, notas, correos, las etapas que hayas nombrado) se queda como está.",
@@ -708,11 +714,11 @@
       },
       "whatsNew": [
         {
-          "es": "El CRM habla tu idioma: si en la app tienes puesto el inglés, lo lees entero en inglés; en español, en español. Cada persona lo ve en el suyo. Lo que escribís tú o tu agente (nombres, notas, correos, las etapas que hayas nombrado) se queda como está.",
-          "en": "The CRM speaks your language: with the app in English you read all of it in English; in Spanish, in Spanish. Each person sees it in their own. What you or your agent write (names, notes, emails, the stages you named) stays as written."
+          "es": "Los contactos de tu web llegan solos a Leads: el formulario de tu web (o de una landing de un anuncio) envía cada contacto al CRM, con de dónde viene —«Google Ads» si llegó por un anuncio, con su campaña y lo que buscó—, y tu agente lo lee como cualquier otro lead. Si no tienes formulario, el CRM trae una página de contacto propia.",
+          "en": "Contacts from your website reach Leads by themselves: your site's form (or an ad's landing page) sends each one to the CRM with where it came from — «Google Ads» when it came from an ad, with its campaign and what was searched — and your agent reads it like any other lead. With no form of your own, the CRM brings a contact page."
         }
       ],
-      "version": "0.8.0",
+      "version": "0.8.1",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -726,19 +732,20 @@
         "crm_tasks",
         "crm_drafts",
         "crm_settings",
-        "crm_proposal_settings"
+        "crm_proposal_settings",
+        "crm_intake"
       ],
       "package": {
-        "path": "apps/crm/crm-0.8.0.tgz",
-        "sha256": "bc60ade07631ad1dcce85f2981ba08b04cb4570da0fca3a351270d87eac182d3",
-        "size": 693159,
+        "path": "apps/crm/crm-0.8.1.tgz",
+        "sha256": "5338dc57ebfc0f8c994c50818878bb9e5b3277a4512e91ebb426e0ddca365c42",
+        "size": 697669,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
         "connections": [],
         "variables": [],
         "channels": [],
-        "processes": 0,
+        "processes": 1,
         "skills": []
       },
       "emoji": "🤝",
