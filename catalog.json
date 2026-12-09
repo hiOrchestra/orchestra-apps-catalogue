@@ -559,6 +559,12 @@
         "Marketing"
       ],
       "changelog": {
+        "0.18.1": [
+          {
+            "es": "«Aprobar» está siempre en el correo que escribió tu agente, también en la venta y en el lead; sin Gmail conectado se aprueba ahora y sale cuando lo haya. Los datos de una ficha y el siguiente paso de la lista ya no se cortan.",
+            "en": "“Approve” is always on the email your agent wrote, on the deal and the lead too; with no Gmail connected you approve now and it goes out once there is one. A record's details and the list's next step are no longer cut."
+          }
+        ],
         "0.18.0": [
           {
             "es": "«Deshacer»: al descartar un lead o mover una venta de etapa, el aviso trae un botón para dejarlo como estaba.",
@@ -1120,11 +1126,11 @@
       },
       "whatsNew": [
         {
-          "es": "«Deshacer»: al descartar un lead o mover una venta de etapa, el aviso trae un botón para dejarlo como estaba.",
-          "en": "“Undo”: when you discard a lead or move a deal to another stage, the notice carries a button to put it back."
+          "es": "«Aprobar» está siempre en el correo que escribió tu agente, también en la venta y en el lead; sin Gmail conectado se aprueba ahora y sale cuando lo haya. Los datos de una ficha y el siguiente paso de la lista ya no se cortan.",
+          "en": "“Approve” is always on the email your agent wrote, on the deal and the lead too; with no Gmail connected you approve now and it goes out once there is one. A record's details and the list's next step are no longer cut."
         }
       ],
-      "version": "0.18.0",
+      "version": "0.18.1",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -1143,9 +1149,9 @@
         "crm_intake"
       ],
       "package": {
-        "path": "apps/crm/crm-0.18.0.tgz",
-        "sha256": "f9f0197a237dfde169a4b3d1fb7b16707258538b6eafd55edc8162e2137fa701",
-        "size": 930281,
+        "path": "apps/crm/crm-0.18.1.tgz",
+        "sha256": "19a7b7d48a830b5451842a1803a9c667bca195ce0a14c7a1eaccf559651a4961",
+        "size": 930124,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
