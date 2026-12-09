@@ -508,6 +508,12 @@
         }
       ],
       "changelog": {
+        "0.13.3": [
+          {
+            "es": "Anuncios puede leer cómo acabó cada lead (lo que leyó el agente, quién lo aceptó o descartó, qué servicio era) y el catálogo de servicios, para decir cuánto cuesta cada cliente. Sin nombres ni correos.",
+            "en": "Ads can read how each lead ended (the agent's read, who accepted or discarded it, which service it was) and the catalogue of services, to say what each client costs. No names or emails."
+          }
+        ],
         "0.13.2": [
           {
             "es": "En la ficha de un contacto o de una empresa, cada venta se lee entera: el título ocupa el ancho, el importe va debajo y el siguiente paso en dos líneas como mucho.",
@@ -937,15 +943,11 @@
       },
       "whatsNew": [
         {
-          "es": "En la ficha de un contacto o de una empresa, cada venta se lee entera: el título ocupa el ancho, el importe va debajo y el siguiente paso en dos líneas como mucho.",
-          "en": "On a contact's or a company's page each deal reads whole: the title takes the width, the amount goes under it and the next step takes two lines at most."
-        },
-        {
-          "es": "Cada lead dice de dónde vino («Anuncio de Google, campaña…, búsqueda…»), a qué página llegó y si aceptó que se midan los anuncios; el formulario de tu web puede mandarlo y Anuncios lo lee.",
-          "en": "Each lead says where it came from (“Google ad, campaign…, search…”), the page it landed on and whether it agreed to ad measurement; your website's form can send it and Ads reads it."
+          "es": "Anuncios puede leer cómo acabó cada lead (lo que leyó el agente, quién lo aceptó o descartó, qué servicio era) y el catálogo de servicios, para decir cuánto cuesta cada cliente. Sin nombres ni correos.",
+          "en": "Ads can read how each lead ended (the agent's read, who accepted or discarded it, which service it was) and the catalogue of services, to say what each client costs. No names or emails."
         }
       ],
-      "version": "0.13.2",
+      "version": "0.13.3",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -964,9 +966,9 @@
         "crm_intake"
       ],
       "package": {
-        "path": "apps/crm/crm-0.13.2.tgz",
-        "sha256": "0b6cce2b92e6351233c640ac335799a06f635201121fa52683cea9ab23b909e3",
-        "size": 910674,
+        "path": "apps/crm/crm-0.13.3.tgz",
+        "sha256": "7561eab957f161a97fe1cad925f517c940059b0973b6ab08d84cd22a49af77ab",
+        "size": 912017,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
@@ -6065,6 +6067,12 @@
         }
       ],
       "changelog": {
+        "0.2.4": [
+          {
+            "es": "Lo que haces se ve al momento: tras «Empezar el plan el…», aprobar o descartar un cambio o añadir una negativa, todos los apartados, el gráfico y los contadores vuelven a leerse solos.",
+            "en": "What you do shows at once: after «Start the plan on…», approving or dismissing a change or adding a negative, every place, the chart and the counts read again by themselves."
+          }
+        ],
         "0.2.3": [
           {
             "es": "Contactos: solo cuentan los que siguen en pie en el CRM y cuyo clic es de una campaña de la cuenta. Uno descartado sale de todas las cifras; uno que dice venir de un anuncio sin clic reconocido se dice aparte y no se cuenta.",
@@ -6146,19 +6154,11 @@
       },
       "whatsNew": [
         {
-          "es": "Contactos: solo cuentan los que siguen en pie en el CRM y cuyo clic es de una campaña de la cuenta. Uno descartado sale de todas las cifras; uno que dice venir de un anuncio sin clic reconocido se dice aparte y no se cuenta.",
-          "en": "Contacts: only those still standing in the CRM whose click belongs to a campaign of the account. A discarded one leaves every figure; one that says it came from an ad with no known click is said apart and not counted."
-        },
-        {
-          "es": "La hora de la lectura y su «hace…» se actualizan con la página abierta y tras cada «Actualizar», en todos los apartados.",
-          "en": "The time of the read and its «… ago» keep up while the page is open and after every «Refresh», in every place."
-        },
-        {
-          "es": "«Cómo va» dice cuándo el gasto de hoy pasa del presupuesto diario, con las dos cifras y por qué Google lo permite.",
-          "en": "«Overview» says when today's spend passes the daily budget, with both figures and why Google allows it."
+          "es": "Lo que haces se ve al momento: tras «Empezar el plan el…», aprobar o descartar un cambio o añadir una negativa, todos los apartados, el gráfico y los contadores vuelven a leerse solos.",
+          "en": "What you do shows at once: after «Start the plan on…», approving or dismissing a change or adding a negative, every place, the chart and the counts read again by themselves."
         }
       ],
-      "version": "0.2.3",
+      "version": "0.2.4",
       "tables": [
         "anuncios_settings",
         "anuncios_campaigns",
@@ -6172,9 +6172,9 @@
         "anuncios_customers"
       ],
       "package": {
-        "path": "apps/anuncios/anuncios-0.2.3.tgz",
-        "sha256": "b3baead77ca632181ee8861ca7f08b1c2d2667d89b459f915d30e874d96632ab",
-        "size": 485270,
+        "path": "apps/anuncios/anuncios-0.2.4.tgz",
+        "sha256": "b96dde128dde81f2a6fbe6a13236903d8a1539f677d9a33ffe7731c383520c71",
+        "size": 485401,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
