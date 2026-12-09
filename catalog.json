@@ -508,6 +508,20 @@
         }
       ],
       "changelog": {
+        "0.12.2": [
+          {
+            "es": "Hacer la propuesta ya no falla cuando tu agente añade preguntas para ti en la misma petición.",
+            "en": "Making the proposal no longer fails when your agent adds questions for you in the same request."
+          },
+          {
+            "es": "Toda la propuesta trata al cliente de una sola manera (de tú, de vosotros o de usted): si el texto las mezcla, el CRM se lo devuelve a tu agente para que lo corrija.",
+            "en": "The whole proposal addresses the client one way in Spanish (tú, vosotros or usted): if the text mixes them, the CRM sends it back to your agent to fix."
+          },
+          {
+            "es": "Al leer tu estilo de tu web, unos titulares muy grandes y finos se leen como finos también en la propuesta.",
+            "en": "When your style is read from your website, very large, light-looking headlines come out light on the proposal too."
+          }
+        ],
         "0.12.1": [
           {
             "es": "Las etiquetas fijas de la propuesta ya no tutean («Lo que incluye», «Lo que necesitamos»): el tratamiento lo pone el texto, y no se mezclan.",
@@ -869,11 +883,19 @@
       },
       "whatsNew": [
         {
-          "es": "Las etiquetas fijas de la propuesta ya no tutean («Lo que incluye», «Lo que necesitamos»): el tratamiento lo pone el texto, y no se mezclan.",
-          "en": "The proposal's fixed labels no longer address the reader directly (“What is included”, “What we need”): the text sets the tone, and the two never mix."
+          "es": "Hacer la propuesta ya no falla cuando tu agente añade preguntas para ti en la misma petición.",
+          "en": "Making the proposal no longer fails when your agent adds questions for you in the same request."
+        },
+        {
+          "es": "Toda la propuesta trata al cliente de una sola manera (de tú, de vosotros o de usted): si el texto las mezcla, el CRM se lo devuelve a tu agente para que lo corrija.",
+          "en": "The whole proposal addresses the client one way in Spanish (tú, vosotros or usted): if the text mixes them, the CRM sends it back to your agent to fix."
+        },
+        {
+          "es": "Al leer tu estilo de tu web, unos titulares muy grandes y finos se leen como finos también en la propuesta.",
+          "en": "When your style is read from your website, very large, light-looking headlines come out light on the proposal too."
         }
       ],
-      "version": "0.12.1",
+      "version": "0.12.2",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -892,9 +914,9 @@
         "crm_intake"
       ],
       "package": {
-        "path": "apps/crm/crm-0.12.1.tgz",
-        "sha256": "02dfb31629acef1c5d729da329813ade98764e58d1a4c8312bb743fcbcce79d2",
-        "size": 901175,
+        "path": "apps/crm/crm-0.12.2.tgz",
+        "sha256": "5a07b78cf7f4acf73ba43db86246f674dc8c25dd953405fbc5b95b7c09c85c16",
+        "size": 902262,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
