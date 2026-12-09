@@ -508,6 +508,20 @@
         }
       ],
       "changelog": {
+        "0.11.1": [
+          {
+            "es": "Al marcar «Hecho» un siguiente paso, la misma ventana propone el que toca después, con su fecha: lo aceptas con un botón, lo cambias o lo dejas sin paso. Con una propuesta enviada, deja escrito el correo de seguimiento para que lo apruebes cuando toque y ofrece mover el negocio de etapa.",
+            "en": "When you mark a next step as done, the same window suggests what comes after it, with its date: accept it with one button, change it or leave no step. With a proposal sent, it leaves the follow-up email written for you to approve when the time comes and offers to move the deal to the next stage."
+          },
+          {
+            "es": "La actividad va en orden, con lo último arriba y su hora. Cada entrada se puede quitar, y tu agente ya no apunta ahí notas sobre su propio trabajo: solo lo que pasa con el cliente.",
+            "en": "The activity is in order, the latest on top with its time. Any entry can be removed, and your agent no longer writes notes about its own work there: only what happens with the client."
+          },
+          {
+            "es": "Los nombres largos de las líneas de un negocio se leen enteros, y los títulos ya no llevan «·».",
+            "en": "Long names of a deal's lines are read whole, and titles no longer carry “·”."
+          }
+        ],
         "0.11.0": [
           {
             "es": "Tu agente hace la propuesta con el estilo de tu empresa y el logo del cliente, la revisa página a página y la deja en la propuesta. Cada cambio que le pidas es una versión nueva; todas se guardan y se descargan desde la propuesta.",
@@ -829,19 +843,19 @@
       },
       "whatsNew": [
         {
-          "es": "Tu agente hace la propuesta con el estilo de tu empresa y el logo del cliente, la revisa página a página y la deja en la propuesta. Cada cambio que le pidas es una versión nueva; todas se guardan y se descargan desde la propuesta.",
-          "en": "Your agent makes the proposal in your company's own style with the client's logo, checks it page by page and leaves it on the proposal. Each change you ask for is a new version; all are kept and can be downloaded from the proposal."
+          "es": "Al marcar «Hecho» un siguiente paso, la misma ventana propone el que toca después, con su fecha: lo aceptas con un botón, lo cambias o lo dejas sin paso. Con una propuesta enviada, deja escrito el correo de seguimiento para que lo apruebes cuando toque y ofrece mover el negocio de etapa.",
+          "en": "When you mark a next step as done, the same window suggests what comes after it, with its date: accept it with one button, change it or leave no step. With a proposal sent, it leaves the follow-up email written for you to approve when the time comes and offers to move the deal to the next stage."
         },
         {
-          "es": "Cada empresa tiene su logo y sus documentos (su guía de marca, un brief, un pedido firmado), que tu agente usa en lo que hace para ellos.",
-          "en": "Each company has its logo and its documents (its brand guide, a brief, a signed order), which your agent uses in what it makes for them."
+          "es": "La actividad va en orden, con lo último arriba y su hora. Cada entrada se puede quitar, y tu agente ya no apunta ahí notas sobre su propio trabajo: solo lo que pasa con el cliente.",
+          "en": "The activity is in order, the latest on top with its time. Any entry can be removed, and your agent no longer writes notes about its own work there: only what happens with the client."
         },
         {
-          "es": "Al marcar una propuesta como enviada queda el PDF que salió y, en la actividad de la venta, a quién y cómo, una sola vez.",
-          "en": "Marking a proposal as sent keeps the PDF that went out and, once, in the sale's activity, to whom and how."
+          "es": "Los nombres largos de las líneas de un negocio se leen enteros, y los títulos ya no llevan «·».",
+          "en": "Long names of a deal's lines are read whole, and titles no longer carry “·”."
         }
       ],
-      "version": "0.11.0",
+      "version": "0.11.1",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -860,9 +874,9 @@
         "crm_intake"
       ],
       "package": {
-        "path": "apps/crm/crm-0.11.0.tgz",
-        "sha256": "6b52c26216a564d7f76ffde72b055b6f338474b9ebafe1916c86c974647fdd13",
-        "size": 880840,
+        "path": "apps/crm/crm-0.11.1.tgz",
+        "sha256": "33f6d2ee52fcd01cbbda57ccbcf84f0b5b1d48c44a6b521f1eef2e98dbea321e",
+        "size": 888007,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
