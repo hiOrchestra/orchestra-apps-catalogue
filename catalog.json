@@ -5970,7 +5970,7 @@
       "name": "Ads",
       "category": "Marketing",
       "summary": "Your paid ads against a plan: spend, contacts, which clicks became clients and what each cost, with every change approved by a person.",
-      "promise": "It reads your ads and only pauses them if today they pass your cap, telling you why. Your agent proposes changes; you apply them with one click.",
+      "promise": "It reads your ads and warns you. If today passes your cap, your agent pauses them within minutes. It proposes changes; you approve with one click.",
       "like": "Google Ads, with an analyst",
       "description": "It reads Google Ads every morning by itself: campaigns, spend, clicks, conversions, keywords and the real searches people made. Contacts and sales come from your CRM, tied to their campaign by their click, never copied. Your agent proposes negatives, pauses and budgets with their why; you apply or dismiss each one, and no budget goes over the daily cap you set.",
       "brief": {
@@ -5992,7 +5992,7 @@
         {
           "actor": "app",
           "title": "It reads and watches",
-          "text": "Every hour, by itself: spend, searches, conversions and who changed what. It pauses the campaigns only if today passes your cap.",
+          "text": "Every hour, by itself: spend, searches, conversions and who changed what. If today passes your cap, your agent pauses the campaigns within minutes.",
           "via": [
             "googleads"
           ]
@@ -6027,13 +6027,13 @@
         "integrations": [
           {
             "slug": "googleads",
-            "why": "Your Google Ads account: the module reads it every morning and every hour, and pauses the campaigns only if today passes your cap; your agent applies the changes you approve with it."
+            "why": "Your Google Ads account: the module only reads it, every morning and every hour; your agent applies with it the changes you approve, and the pause if today passes your cap."
           }
         ]
       },
       "outward": [
         "The changes you approve (negatives, budgets, pauses) are applied in your Google Ads account by your agent.",
-        "When today's spend passes the figure you set («Pausar si hoy se pasa de»), the module pauses your active campaigns in Google Ads. Nothing else is changed without your yes."
+        "When today's spend passes the figure you set («Pausar si hoy se pasa de»), your agent pauses your active campaigns in Google Ads within minutes. Nothing else is changed without your yes."
       ],
       "outwardVia": [
         "googleads",
@@ -6069,6 +6069,12 @@
         }
       ],
       "changelog": {
+        "0.3.2": [
+          {
+            "es": "El módulo solo lee tu cuenta de Google Ads. Si hoy pasas tu tope, la pausa la aplica tu agente en unos minutos (queda en Historial como «Regla de Ajustes»); los textos lo dicen así.",
+            "en": "The module only reads your Google Ads account. If today passes your cap, your agent applies the pause within minutes (it stays in History as «A rule in Settings»); the texts say so."
+          }
+        ],
         "0.3.1": [
           {
             "es": "Abrir una campaña abre su página (antes llevaba a «Cómo va»): sus cifras, palabras clave, lo que buscó la gente y sus cambios.",
@@ -6101,8 +6107,8 @@
             "en": "«Clientes»: from each click to each client, by campaign, service and search, with what each qualified contact and each client cost. Each row opens the contact in the CRM."
           },
           {
-            "es": "Vigila cada hora: si hoy pasas de la cifra que pongas en Ajustes («Pausar si hoy se pasa de»), pausa las campañas y te avisa con las cifras. También avisa de un gasto fuera de lo normal y de cambios hechos fuera de Orchestra, incluidos los que Google aplica solo.",
-            "en": "It watches every hour: if today passes the figure you set in Settings («Pause if today goes over») it pauses the campaigns and tells you with the figures. It also tells you of unusual spend and of changes made outside Orchestra, including those Google applies on its own."
+            "es": "Vigila cada hora: si hoy pasas de la cifra que pongas en Ajustes («Pausar si hoy se pasa de»), tu agente pausa las campañas en unos minutos y te llega un aviso con las cifras. También avisa de un gasto fuera de lo normal y de cambios hechos fuera de Orchestra, incluidos los que Google aplica solo.",
+            "en": "It watches every hour: if today passes the figure you set in Settings («Pause if today goes over»), your agent pauses the campaigns within minutes and you get a notice with the figures. It also tells you of unusual spend and of changes made outside Orchestra, including those Google applies on its own."
           },
           {
             "es": "Las negativas traen sus datos (clics, gasto, contactos y clientes de esa búsqueda) y sus variantes en español: con y sin acento, singular y plural.",
@@ -6117,8 +6123,8 @@
             "en": "«Medición»: what Google counts as a conversion, whether the website's contacts are counted and carry their click and consent. «Historial»: everything that changed in the account and who did it."
           },
           {
-            "es": "Pide un permiso nuevo: pausar campañas. Lee tus anuncios; solo los pausa si hoy pasan tu tope, y te dice por qué. Un administrador lo permite en Ajustes › Conexiones; sin él, la pausa la aplica tu agente unos minutos después.",
-            "en": "It asks for one new permission: pausing campaigns. It reads your ads; it only pauses them if today they pass your cap, and tells you why. An admin permits it in Settings › Connections; without it, your agent applies the pause a few minutes later."
+            "es": "El módulo solo lee tu cuenta: la pausa por pasar tu tope la aplica tu agente unos minutos después, y queda en Historial como «Regla de Ajustes».",
+            "en": "The module only reads your account: the pause for passing your cap is applied by your agent a few minutes later, and stays in History as «A rule in Settings»."
           }
         ],
         "0.2.4": [
@@ -6208,31 +6214,11 @@
       },
       "whatsNew": [
         {
-          "es": "Abrir una campaña abre su página (antes llevaba a «Cómo va»): sus cifras, palabras clave, lo que buscó la gente y sus cambios.",
-          "en": "Opening a campaign opens its page (it used to land on «Cómo va»): its figures, keywords, what people searched and its changes."
-        },
-        {
-          "es": "«Búsquedas › Por revisar» respeta tu mínimo de Ajustes y lo dice encima de la tabla. Puedes marcar varias y excluirlas de una vez, buscar una, y ver quién excluyó cada una y cuándo.",
-          "en": "«Searches › To review» follows your minimum in Settings and says so above the table. You can tick several and exclude them at once, find one, and see who excluded each and when."
-        },
-        {
-          "es": "«Ritmo del plan» dibuja lo gastado desde el primer día, marca hoy y la previsión; con menos de 3 días no da ritmo ni previsión.",
-          "en": "«Plan pacing» draws the spend from the first day, marks today and the forecast; with fewer than 3 days it gives no pace or forecast."
-        },
-        {
-          "es": "Palabras llanas: «Veces visto», «Coste por clic», «Excluir búsqueda»… y «Qué significa cada cosa» plegado bajo cada tabla.",
-          "en": "Plain words: «Times seen», «Cost per click», «Exclude search»… and «What each thing means» folded under each table."
-        },
-        {
-          "es": "«Cómo va»: ocho cifras iguales con las de los mismos días anteriores, un solo aviso por periodo, y avisa si tu tope y tu presupuesto total no cuadran.",
-          "en": "«Cómo va»: eight like figures with those of the same days before, one notice per period, and it tells you when your cap and total budget do not add up."
-        },
-        {
-          "es": "«Cambios»: lo último arriba, textos completos, quién aprobó o descartó. «Campañas»: nombre entero, total de la cuenta y todas las cifras en el móvil.",
-          "en": "«Changes»: newest first, whole texts, who approved or dismissed. «Campaigns»: whole name, account total and every figure on a phone."
+          "es": "El módulo solo lee tu cuenta de Google Ads. Si hoy pasas tu tope, la pausa la aplica tu agente en unos minutos (queda en Historial como «Regla de Ajustes»); los textos lo dicen así.",
+          "en": "The module only reads your Google Ads account. If today passes your cap, your agent applies the pause within minutes (it stays in History as «A rule in Settings»); the texts say so."
         }
       ],
-      "version": "0.3.1",
+      "version": "0.3.2",
       "tables": [
         "anuncios_settings",
         "anuncios_campaigns",
@@ -6250,9 +6236,9 @@
         "anuncios_conversions"
       ],
       "package": {
-        "path": "apps/anuncios/anuncios-0.3.1.tgz",
-        "sha256": "8da488027ae040367220a01d37f54b1eaf22bb1b16d054a6dee6a48e6abece15",
-        "size": 522707,
+        "path": "apps/anuncios/anuncios-0.3.2.tgz",
+        "sha256": "e9be0197398a97640e5b19a9d14397f276c51240d0a758edb5286f64b080a432",
+        "size": 525822,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
@@ -6261,7 +6247,7 @@
             "id": "googleads",
             "integration": "googleads",
             "optional": true,
-            "why": "Lee tus anuncios; solo los pausa si hoy pasan tu tope, y te dice por qué. Tu agente aplica con esta cuenta los cambios que apruebas."
+            "why": "Con esta cuenta se leen tus anuncios y tu agente aplica los cambios que apruebas, y la pausa si hoy pasas tu tope."
           }
         ],
         "variables": [],
@@ -6275,7 +6261,7 @@
           "name": "Anuncios",
           "category": "Marketing",
           "summary": "Tus anuncios contra un plan: gasto, contactos, qué clics acabaron en clientes y cuánto costó cada uno, con cada cambio aprobado por una persona.",
-          "promise": "Lee tus anuncios; solo los pausa si hoy pasan tu tope, y te dice por qué. Tu agente propone cambios y tú los aplicas con un clic.",
+          "promise": "Lee tus anuncios y te avisa. Si hoy pasan tu tope, tu agente los pausa en minutos. Propone cambios y tú los apruebas con un clic.",
           "description": "Lee Google Ads cada mañana por sí solo: campañas, gasto, clics, conversiones, palabras clave y las búsquedas reales de la gente. Los contactos y las ventas salen de tu CRM, unidos a su campaña por su clic, sin copiarlos. Tu agente propone negativas, pausas y presupuestos con su porqué; tú aplicas o descartas cada uno, y ningún presupuesto pasa del tope diario que pones.",
           "brief": {
             "user": "Quien lleva los anuncios de pago de la empresa",
@@ -6308,11 +6294,11 @@
           ],
           "outward": [
             "Los cambios que apruebas (negativas, presupuestos, pausas) los aplica tu agente en tu cuenta de Google Ads.",
-            "Cuando lo gastado hoy pasa de la cifra que pongas («Pausar si hoy se pasa de»), el módulo pausa tus campañas activas en Google Ads. Nada más cambia sin tu sí."
+            "Cuando lo gastado hoy pasa de la cifra que pongas («Pausar si hoy se pasa de»), tu agente pausa tus campañas activas en Google Ads en unos minutos. Nada más cambia sin tu sí."
           ],
           "needs": {
             "integrations": {
-              "googleads": "Tu cuenta de Google Ads: el módulo la lee cada mañana y cada hora, y pausa las campañas solo si hoy pasan tu tope; tu agente aplica con ella los cambios que apruebas."
+              "googleads": "Tu cuenta de Google Ads: el módulo solo la lee, cada mañana y cada hora; tu agente aplica con ella los cambios que apruebas, y la pausa si hoy pasan tu tope."
             }
           },
           "captions": [
