@@ -508,6 +508,16 @@
         }
       ],
       "changelog": {
+        "0.13.2": [
+          {
+            "es": "En la ficha de un contacto o de una empresa, cada venta se lee entera: el título ocupa el ancho, el importe va debajo y el siguiente paso en dos líneas como mucho.",
+            "en": "On a contact's or a company's page each deal reads whole: the title takes the width, the amount goes under it and the next step takes two lines at most."
+          },
+          {
+            "es": "Cada lead dice de dónde vino («Anuncio de Google, campaña…, búsqueda…»), a qué página llegó y si aceptó que se midan los anuncios; el formulario de tu web puede mandarlo y Anuncios lo lee.",
+            "en": "Each lead says where it came from (“Google ad, campaign…, search…”), the page it landed on and whether it agreed to ad measurement; your website's form can send it and Ads reads it."
+          }
+        ],
         "0.13.1": [
           {
             "es": "Una propuesta de tu agente dice una sola antigüedad («Espera hace 14 días»), contada igual en Inicio y en Tareas; lo vencido dice «venció hace 4 días».",
@@ -927,15 +937,15 @@
       },
       "whatsNew": [
         {
-          "es": "Una propuesta de tu agente dice una sola antigüedad («Espera hace 14 días»), contada igual en Inicio y en Tareas; lo vencido dice «venció hace 4 días».",
-          "en": "A suggestion of your agent's says one age (“Waiting 14 days”), counted the same on Home and in Tasks; what is overdue says “was due 4 days ago”."
+          "es": "En la ficha de un contacto o de una empresa, cada venta se lee entera: el título ocupa el ancho, el importe va debajo y el siguiente paso en dos líneas como mucho.",
+          "en": "On a contact's or a company's page each deal reads whole: the title takes the width, the amount goes under it and the next step takes two lines at most."
         },
         {
-          "es": "Servicios y productos: al pasar por «Clientes» ves quién lo tiene y cuánto paga cada uno, y la fila nombra al que lo tiene sin importe.",
-          "en": "Services and products: hovering “Customers” shows who has it and what each pays, and the row names whoever has it at no amount."
+          "es": "Cada lead dice de dónde vino («Anuncio de Google, campaña…, búsqueda…»), a qué página llegó y si aceptó que se midan los anuncios; el formulario de tu web puede mandarlo y Anuncios lo lee.",
+          "en": "Each lead says where it came from (“Google ad, campaign…, search…”), the page it landed on and whether it agreed to ad measurement; your website's form can send it and Ads reads it."
         }
       ],
-      "version": "0.13.1",
+      "version": "0.13.2",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -954,9 +964,9 @@
         "crm_intake"
       ],
       "package": {
-        "path": "apps/crm/crm-0.13.1.tgz",
-        "sha256": "6258ac0a4bca48807986229af2255e9e63c5542a2c25eb6d5166b50d42d360b8",
-        "size": 910335,
+        "path": "apps/crm/crm-0.13.2.tgz",
+        "sha256": "0b6cce2b92e6351233c640ac335799a06f635201121fa52683cea9ab23b909e3",
+        "size": 910674,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
