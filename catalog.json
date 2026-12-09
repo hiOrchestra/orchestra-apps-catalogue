@@ -508,6 +508,20 @@
         }
       ],
       "changelog": {
+        "0.10.0": [
+          {
+            "es": "Propuestas de servicios: los precios salen de las líneas de la venta y las opcionales van aparte, sin sumar en el total. En inglés o en español, con tu logo, tu tipografía y tu color (Ajustes › Propuestas).",
+            "en": "Services proposals: prices come from the sale’s lines and optional ones are shown apart, not added to the total. In English or Spanish, with your logo, font and colour (Settings › Proposals)."
+          },
+          {
+            "es": "Una línea de una venta puede decir sus propias palabras y marcarse «Opcional».",
+            "en": "A sale’s line can say its own words and be marked “Optional”."
+          },
+          {
+            "es": "Al descartar un lead en Inicio desaparece al momento de «Leads sin responder».",
+            "en": "Discarding a lead on Home removes it from “Unanswered leads” at once."
+          }
+        ],
         "0.9.3": [
           {
             "es": "El Gmail con el que salen tus correos aparece en Ajustes › Conexiones. Si un correo aprobado no sale porque tu agente no tiene Gmail, lo dice arriba de la página, con el botón para conectarlo.",
@@ -769,11 +783,19 @@
       },
       "whatsNew": [
         {
-          "es": "El Gmail con el que salen tus correos aparece en Ajustes › Conexiones. Si un correo aprobado no sale porque tu agente no tiene Gmail, lo dice arriba de la página, con el botón para conectarlo.",
-          "en": "The Gmail your emails go out from shows in Settings › Connections. If an approved email does not go because your agent has no Gmail, the top of the page says so, with the button to connect it."
+          "es": "Propuestas de servicios: los precios salen de las líneas de la venta y las opcionales van aparte, sin sumar en el total. En inglés o en español, con tu logo, tu tipografía y tu color (Ajustes › Propuestas).",
+          "en": "Services proposals: prices come from the sale’s lines and optional ones are shown apart, not added to the total. In English or Spanish, with your logo, font and colour (Settings › Proposals)."
+        },
+        {
+          "es": "Una línea de una venta puede decir sus propias palabras y marcarse «Opcional».",
+          "en": "A sale’s line can say its own words and be marked “Optional”."
+        },
+        {
+          "es": "Al descartar un lead en Inicio desaparece al momento de «Leads sin responder».",
+          "en": "Discarding a lead on Home removes it from “Unanswered leads” at once."
         }
       ],
-      "version": "0.9.3",
+      "version": "0.10.0",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -791,9 +813,9 @@
         "crm_intake"
       ],
       "package": {
-        "path": "apps/crm/crm-0.9.3.tgz",
-        "sha256": "8706e4b6554b3b0dae51d43539878c7ba6261e6daef2983b47ce027669d459e8",
-        "size": 854339,
+        "path": "apps/crm/crm-0.10.0.tgz",
+        "sha256": "c2b3d115a76a95b567d58a1a2b4948c12f6631ef427678a0cec146b62a2e7ec2",
+        "size": 866793,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
