@@ -501,6 +501,12 @@
         }
       ],
       "changelog": {
+        "0.9.1": [
+          {
+            "es": "Los contactos que llegan del formulario de tu web desde su servidor ya no se cortan a cinco por minuto: el límite es el de la entrada (30 por minuto).",
+            "en": "Contacts your website's server sends from its form are no longer cut at five a minute: the limit is the door's own (30 a minute)."
+          }
+        ],
         "0.9.0": [
           {
             "es": "El CRM, como un CRM de verdad y con menos texto: Inicio con cuatro cifras y lo que espera tu decisión (con «Aprobar y enviar» en la misma línea); Leads en tabla, con origen, sector, cuánto lleva esperando y la primera respuesta ya escrita por tu agente; Ventas en tablero por etapas (arrastra para moverlas) o en lista; Empresas y Contactos con vistas, búsqueda y filtros; Tareas por fecha; Informes con el embudo por origen. Cada negocio, empresa y contacto con sus datos editables en el sitio, su actividad y lo relacionado. Tus datos siguen igual.",
@@ -744,11 +750,11 @@
       },
       "whatsNew": [
         {
-          "es": "El CRM, como un CRM de verdad y con menos texto: Inicio con cuatro cifras y lo que espera tu decisión (con «Aprobar y enviar» en la misma línea); Leads en tabla, con origen, sector, cuánto lleva esperando y la primera respuesta ya escrita por tu agente; Ventas en tablero por etapas (arrastra para moverlas) o en lista; Empresas y Contactos con vistas, búsqueda y filtros; Tareas por fecha; Informes con el embudo por origen. Cada negocio, empresa y contacto con sus datos editables en el sitio, su actividad y lo relacionado. Tus datos siguen igual.",
-          "en": "The CRM, like a real CRM and with less text: Home with four figures and what waits for your decision (with “Approve and send” on the same line); Leads as a table, with source, industry, how long each has waited and the first reply already drafted by your agent; Deals as a board by stage (drag to move) or a list; Companies and Contacts with views, search and filters; Tasks by date; Reports with the funnel by source. Each deal, company and contact with its details editable in place, its activity and what is related. Your data stays as it was."
+          "es": "Los contactos que llegan del formulario de tu web desde su servidor ya no se cortan a cinco por minuto: el límite es el de la entrada (30 por minuto).",
+          "en": "Contacts your website's server sends from its form are no longer cut at five a minute: the limit is the door's own (30 a minute)."
         }
       ],
-      "version": "0.9.0",
+      "version": "0.9.1",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -766,9 +772,9 @@
         "crm_intake"
       ],
       "package": {
-        "path": "apps/crm/crm-0.9.0.tgz",
-        "sha256": "e30a1061d31ecd6e22b82341971904445c6a146cd39369c77945205512017a9e",
-        "size": 858103,
+        "path": "apps/crm/crm-0.9.1.tgz",
+        "sha256": "e10f1190f324ad3986aa5ad753307ed0b06a5f8f3302a358510fc81b843a4e83",
+        "size": 853379,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
