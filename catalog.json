@@ -70,6 +70,24 @@
         }
       ],
       "changelog": {
+        "0.16.0": [
+          {
+            "es": "Un artículo se abre como un editor: su título y su texto desde arriba, y al lado «Revisión», «Google», «Encargo» y «Detalles». Los títulos de sección se leen más grandes que el texto, y la barra de formato se queda fija arriba sin tapar ninguna línea.",
+            "en": "An article opens as an editor: its title and its text from the top, with «Revisión», «Google», «Encargo» and «Detalles» beside it. Section headings read larger than the text, and the format bar stays at the top without covering a line."
+          },
+          {
+            "es": "La revisión dice un solo número, el mismo en el artículo y en la lista. El título se cambia en un sitio y es el mismo en todas partes, y un artículo publicado avisa si la web tiene un texto más antiguo.",
+            "en": "The review says one number, the same on the article and in the list. The title is changed in one place and is the same everywhere, and a published article says when the website has an older text."
+          },
+          {
+            "es": "La lista se llama «Artículos», con «Necesitan atención» al lado: una sola forma de filtrar por estado, los títulos enteros, quién lo escribió y fechas con un mismo formato. «Traer artículos de la web» explica lo que hace antes de hacerlo.",
+            "en": "The list is called «Artículos», with «Necesitan atención» beside it: one way to filter by state, whole titles, who wrote it and dates in one format. «Traer artículos de la web» says what it does before doing it."
+          },
+          {
+            "es": "Todo está en español llano: «Título en Google» y «Encargo» en lugar de «Meta title» y «Brief», y las instrucciones internas del agente ya no se enseñan como si fueran el encargo. Donde aún no hay texto, «Pídeselo a tu agente» lo encarga con un clic.",
+            "en": "Everything is in plain Spanish: «Título en Google» and «Encargo» instead of «Meta title» and «Brief», and the agent's internal instructions are no longer shown as the brief. Where there is no text yet, «Pídeselo a tu agente» asks for it in one click."
+          }
+        ],
         "0.15.9": [
           {
             "es": "Si una ejecución falla o la corta un reinicio, lo que quedó sin hacer se retoma solo en la siguiente comprobación. Los correos que se envían no se repiten nunca.",
@@ -271,11 +289,23 @@
       },
       "whatsNew": [
         {
-          "es": "Si una ejecución falla o la corta un reinicio, lo que quedó sin hacer se retoma solo en la siguiente comprobación. Los correos que se envían no se repiten nunca.",
-          "en": "When a run fails or a restart cuts it, what was left undone is taken up again by itself at the next check. Emails that go out are never repeated."
+          "es": "Un artículo se abre como un editor: su título y su texto desde arriba, y al lado «Revisión», «Google», «Encargo» y «Detalles». Los títulos de sección se leen más grandes que el texto, y la barra de formato se queda fija arriba sin tapar ninguna línea.",
+          "en": "An article opens as an editor: its title and its text from the top, with «Revisión», «Google», «Encargo» and «Detalles» beside it. Section headings read larger than the text, and the format bar stays at the top without covering a line."
+        },
+        {
+          "es": "La revisión dice un solo número, el mismo en el artículo y en la lista. El título se cambia en un sitio y es el mismo en todas partes, y un artículo publicado avisa si la web tiene un texto más antiguo.",
+          "en": "The review says one number, the same on the article and in the list. The title is changed in one place and is the same everywhere, and a published article says when the website has an older text."
+        },
+        {
+          "es": "La lista se llama «Artículos», con «Necesitan atención» al lado: una sola forma de filtrar por estado, los títulos enteros, quién lo escribió y fechas con un mismo formato. «Traer artículos de la web» explica lo que hace antes de hacerlo.",
+          "en": "The list is called «Artículos», with «Necesitan atención» beside it: one way to filter by state, whole titles, who wrote it and dates in one format. «Traer artículos de la web» says what it does before doing it."
+        },
+        {
+          "es": "Todo está en español llano: «Título en Google» y «Encargo» en lugar de «Meta title» y «Brief», y las instrucciones internas del agente ya no se enseñan como si fueran el encargo. Donde aún no hay texto, «Pídeselo a tu agente» lo encarga con un clic.",
+          "en": "Everything is in plain Spanish: «Título en Google» and «Encargo» instead of «Meta title» and «Brief», and the agent's internal instructions are no longer shown as the brief. Where there is no text yet, «Pídeselo a tu agente» asks for it in one click."
         }
       ],
-      "version": "0.15.9",
+      "version": "0.16.0",
       "tables": [
         "articles_articles",
         "articles_rules",
@@ -290,9 +320,9 @@
         "articles_links"
       ],
       "package": {
-        "path": "apps/articles/articles-0.15.9.tgz",
-        "sha256": "841c882a85db973ab0b73f41b733626de171067d7a84e8a5cc0753f6c3b88f6c",
-        "size": 692471,
+        "path": "apps/articles/articles-0.16.0.tgz",
+        "sha256": "b747cbf9e46d3cbf49c9be93bde9a0c5d51b6fb40e10c512443d8441aee02817",
+        "size": 698093,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
