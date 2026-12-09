@@ -508,6 +508,16 @@
         }
       ],
       "changelog": {
+        "0.11.2": [
+          {
+            "es": "La actividad va de lo más reciente a lo más antiguo según la hora de cada entrada, y cada una muestra la suya. Una hora que tu agente apunta sin zona es la de tu empresa.",
+            "en": "The activity runs newest to oldest by each entry's time, and each one shows it. A time your agent notes with no zone is your company's."
+          },
+          {
+            "es": "Una entrada que quitas de la actividad desaparece al momento; si no se pudo quitar, te lo dice.",
+            "en": "An entry you remove from the activity goes at once; if it could not be removed, it says so."
+          }
+        ],
         "0.11.1": [
           {
             "es": "Al marcar «Hecho» un siguiente paso, la misma ventana propone el que toca después, con su fecha: lo aceptas con un botón, lo cambias o lo dejas sin paso. Con una propuesta enviada, deja escrito el correo de seguimiento para que lo apruebes cuando toque y ofrece mover el negocio de etapa.",
@@ -843,19 +853,15 @@
       },
       "whatsNew": [
         {
-          "es": "Al marcar «Hecho» un siguiente paso, la misma ventana propone el que toca después, con su fecha: lo aceptas con un botón, lo cambias o lo dejas sin paso. Con una propuesta enviada, deja escrito el correo de seguimiento para que lo apruebes cuando toque y ofrece mover el negocio de etapa.",
-          "en": "When you mark a next step as done, the same window suggests what comes after it, with its date: accept it with one button, change it or leave no step. With a proposal sent, it leaves the follow-up email written for you to approve when the time comes and offers to move the deal to the next stage."
+          "es": "La actividad va de lo más reciente a lo más antiguo según la hora de cada entrada, y cada una muestra la suya. Una hora que tu agente apunta sin zona es la de tu empresa.",
+          "en": "The activity runs newest to oldest by each entry's time, and each one shows it. A time your agent notes with no zone is your company's."
         },
         {
-          "es": "La actividad va en orden, con lo último arriba y su hora. Cada entrada se puede quitar, y tu agente ya no apunta ahí notas sobre su propio trabajo: solo lo que pasa con el cliente.",
-          "en": "The activity is in order, the latest on top with its time. Any entry can be removed, and your agent no longer writes notes about its own work there: only what happens with the client."
-        },
-        {
-          "es": "Los nombres largos de las líneas de un negocio se leen enteros, y los títulos ya no llevan «·».",
-          "en": "Long names of a deal's lines are read whole, and titles no longer carry “·”."
+          "es": "Una entrada que quitas de la actividad desaparece al momento; si no se pudo quitar, te lo dice.",
+          "en": "An entry you remove from the activity goes at once; if it could not be removed, it says so."
         }
       ],
-      "version": "0.11.1",
+      "version": "0.11.2",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -874,9 +880,9 @@
         "crm_intake"
       ],
       "package": {
-        "path": "apps/crm/crm-0.11.1.tgz",
-        "sha256": "33f6d2ee52fcd01cbbda57ccbcf84f0b5b1d48c44a6b521f1eef2e98dbea321e",
-        "size": 888007,
+        "path": "apps/crm/crm-0.11.2.tgz",
+        "sha256": "640a979e26ca1818546e795ae5bbb3f040f274433ff344d0074d8fd748d98df1",
+        "size": 891454,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
