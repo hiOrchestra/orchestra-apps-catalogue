@@ -6055,6 +6055,20 @@
         }
       ],
       "changelog": {
+        "0.2.1": [
+          {
+            "es": "Cambios: varios a la vez. Marca las filas y «Aplicar seleccionados» o «Descartar seleccionados»; en el móvil, «Aplicar los N por aprobar».",
+            "en": "Changes: several at once. Tick the rows and «Apply selected» or «Dismiss selected»; on a phone, «Apply the N to approve»."
+          },
+          {
+            "es": "«Aprobó» enseña a la persona con su nombre y su foto, como el resto de la oficina. Ya no hay columna «Propuso».",
+            "en": "«Approved by» shows the person with their name and photo, as the rest of the office does. The «Proposed by» column is gone."
+          },
+          {
+            "es": "Si el filtro elegido se queda sin cambios, la lista vuelve a «Todos» en vez de quedar vacía.",
+            "en": "When the chosen filter runs out of changes, the list goes back to «All» instead of showing nothing."
+          }
+        ],
         "0.2.0": [
           {
             "es": "Las cifras son las de Google Ads o se dice por qué no: periodo «Hoy» (el que abre), y «7 días» y «30 días» acaban ayer como en Google Ads. Cada cifra dice de qué lectura sale y cuánto hace; al abrir la página se vuelve a leer si lo de hoy tiene más de media hora.",
@@ -6102,19 +6116,19 @@
       },
       "whatsNew": [
         {
-          "es": "Las cifras son las de Google Ads o se dice por qué no: periodo «Hoy» (el que abre), y «7 días» y «30 días» acaban ayer como en Google Ads. Cada cifra dice de qué lectura sale y cuánto hace; al abrir la página se vuelve a leer si lo de hoy tiene más de media hora.",
-          "en": "The figures are Google Ads' own or the page says why not: a «Today» period (the one it opens on), and «7 days» and «30 days» end yesterday as in Google Ads. Every figure says which read it comes from and how long ago; the page reads again on opening when today is over half an hour old."
+          "es": "Cambios: varios a la vez. Marca las filas y «Aplicar seleccionados» o «Descartar seleccionados»; en el móvil, «Aplicar los N por aprobar».",
+          "en": "Changes: several at once. Tick the rows and «Apply selected» or «Dismiss selected»; on a phone, «Apply the N to approve»."
         },
         {
-          "es": "Cada lectura se comprueba con el total de la cuenta en Google Ads: si no coincide, si la lectura falló o es antigua, o si una campaña con impresiones llegó sin detalle, la página lo dice y enseña «—», nunca un cero. Lo gastado antes de empezar el plan se enseña aparte y el plan puede empezar ese día.",
-          "en": "Each read is checked against the account total in Google Ads: when it does not match, the read failed or is old, or a campaign with impressions came with no detail, the page says so and shows «—», never a zero. What was spent before the plan starts is shown apart, and the plan can start that day."
+          "es": "«Aprobó» enseña a la persona con su nombre y su foto, como el resto de la oficina. Ya no hay columna «Propuso».",
+          "en": "«Approved by» shows the person with their name and photo, as the rest of the office does. The «Proposed by» column is gone."
         },
         {
-          "es": "Búsquedas con fechas: el periodo leído, cuándo se leyó y el último día de cada búsqueda; las de lecturas antiguas ya no cuentan.",
-          "en": "Searches with dates: the window read, when it was read and each search's last day; those of old reads no longer count."
+          "es": "Si el filtro elegido se queda sin cambios, la lista vuelve a «Todos» en vez de quedar vacía.",
+          "en": "When the chosen filter runs out of changes, the list goes back to «All» instead of showing nothing."
         }
       ],
-      "version": "0.2.0",
+      "version": "0.2.1",
       "tables": [
         "anuncios_settings",
         "anuncios_campaigns",
@@ -6128,9 +6142,9 @@
         "anuncios_customers"
       ],
       "package": {
-        "path": "apps/anuncios/anuncios-0.2.0.tgz",
-        "sha256": "772c2fba2fec5ec36ff41164bd3c3a54ed34abc3a58bcf81e2a8a4a449a3d543",
-        "size": 480421,
+        "path": "apps/anuncios/anuncios-0.2.1.tgz",
+        "sha256": "219b55bb354004241fded2da0f8f2331e823277ff47de7e3ad80c623cd12cdde",
+        "size": 484319,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
