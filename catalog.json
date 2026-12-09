@@ -6816,6 +6816,12 @@
         }
       ],
       "changelog": {
+        "0.2.2": [
+          {
+            "es": "Si la imagen de una publicación tarda, la pantalla lo dice y te deja pedírsela de nuevo a tu agente o poner una tuya, en vez de «la está haciendo» sin fin.",
+            "en": "If a post's picture takes long, the screen says so and lets you ask your agent again or add your own, instead of an endless «making it»."
+          }
+        ],
         "0.2.1": [
           {
             "es": "Recién instalado, «Cómo va» empieza con una sola petición a tu agente que lo deja todo preparado, y tus servicios y artículos aparecen en «Ideas» al momento.",
@@ -6853,15 +6859,11 @@
       },
       "whatsNew": [
         {
-          "es": "Recién instalado, «Cómo va» empieza con una sola petición a tu agente que lo deja todo preparado, y tus servicios y artículos aparecen en «Ideas» al momento.",
-          "en": "Just installed, «Cómo va» starts with one request to your agent that sets everything up, and your services and articles show in «Ideas» at once."
-        },
-        {
-          "es": "Una publicación que escribe tu agente ya llega con fecha (la siguiente hora libre), lista para aprobar. «Cifras leídas» solo aparece cuando de verdad se leyó una cuenta.",
-          "en": "A post your agent writes now arrives with a date (the next free time), ready to approve. «Figures read» only shows when an account was really read."
+          "es": "Si la imagen de una publicación tarda, la pantalla lo dice y te deja pedírsela de nuevo a tu agente o poner una tuya, en vez de «la está haciendo» sin fin.",
+          "en": "If a post's picture takes long, the screen says so and lets you ask your agent again or add your own, instead of an endless «making it»."
         }
       ],
-      "version": "0.2.1",
+      "version": "0.2.2",
       "tables": [
         "redes_settings",
         "redes_accounts",
@@ -6875,9 +6877,9 @@
         "redes_reports"
       ],
       "package": {
-        "path": "apps/redes/redes-0.2.1.tgz",
-        "sha256": "32f9e6f94178aa08b3cb74271bb7f632a1edd1d490e704e3419f65b039e33544",
-        "size": 406789,
+        "path": "apps/redes/redes-0.2.2.tgz",
+        "sha256": "eed56673fdd610fbc094e10290ef732b6e9628b0b53b8ce4864f79927402e24a",
+        "size": 406990,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
