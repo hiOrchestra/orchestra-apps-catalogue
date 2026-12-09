@@ -508,6 +508,12 @@
         }
       ],
       "changelog": {
+        "0.10.4": [
+          {
+            "es": "Un negocio se lee «Negocio con Talleres Norte: Web nueva», sin puntos entre medias, en cada pantalla.",
+            "en": "A deal reads «Deal with Talleres Norte: New website», with no dots in between, on every screen."
+          }
+        ],
         "0.10.3": [
           {
             "es": "En una propuesta, la vuelta a su venta es un enlace corto con el nombre del cliente.",
@@ -809,11 +815,11 @@
       },
       "whatsNew": [
         {
-          "es": "En una propuesta, la vuelta a su venta es un enlace corto con el nombre del cliente.",
-          "en": "On a proposal, the way back to its sale is a short link with the client's name."
+          "es": "Un negocio se lee «Negocio con Talleres Norte: Web nueva», sin puntos entre medias, en cada pantalla.",
+          "en": "A deal reads «Deal with Talleres Norte: New website», with no dots in between, on every screen."
         }
       ],
-      "version": "0.10.3",
+      "version": "0.10.4",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -831,9 +837,9 @@
         "crm_intake"
       ],
       "package": {
-        "path": "apps/crm/crm-0.10.3.tgz",
-        "sha256": "0af59455ab592cde262f74467224b25bd179c9f9828ed3389c1d401ff894c70d",
-        "size": 871372,
+        "path": "apps/crm/crm-0.10.4.tgz",
+        "sha256": "70cd8934d7cbe8074f140f22cc31f198b2e87cbad009522dd43dfb92dec0bc43",
+        "size": 871318,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
