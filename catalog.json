@@ -508,6 +508,16 @@
         }
       ],
       "changelog": {
+        "0.13.1": [
+          {
+            "es": "Una propuesta de tu agente dice una sola antigüedad («Espera hace 14 días»), contada igual en Inicio y en Tareas; lo vencido dice «venció hace 4 días».",
+            "en": "A suggestion of your agent's says one age (“Waiting 14 days”), counted the same on Home and in Tasks; what is overdue says “was due 4 days ago”."
+          },
+          {
+            "es": "Servicios y productos: al pasar por «Clientes» ves quién lo tiene y cuánto paga cada uno, y la fila nombra al que lo tiene sin importe.",
+            "en": "Services and products: hovering “Customers” shows who has it and what each pays, and the row names whoever has it at no amount."
+          }
+        ],
         "0.13.0": [
           {
             "es": "Servicios y productos y Tareas son ahora tablas: columnas reales, vistas con su recuento, búsqueda, orden, selección de varios y un solo menú por fila.",
@@ -917,39 +927,15 @@
       },
       "whatsNew": [
         {
-          "es": "Servicios y productos y Tareas son ahora tablas: columnas reales, vistas con su recuento, búsqueda, orden, selección de varios y un solo menú por fila.",
-          "en": "Services and products and Tasks are now tables: real columns, views with their counts, search, sorting, multi-select and one menu per row."
+          "es": "Una propuesta de tu agente dice una sola antigüedad («Espera hace 14 días»), contada igual en Inicio y en Tareas; lo vencido dice «venció hace 4 días».",
+          "en": "A suggestion of your agent's says one age (“Waiting 14 days”), counted the same on Home and in Tasks; what is overdue says “was due 4 days ago”."
         },
         {
-          "es": "La ficha de una venta enseña su etapa en la barra del embudo (pulsa otra para moverla) y sus cifras en una franja; la actividad se lee como un historial.",
-          "en": "A deal's page shows its stage on the pipeline bar (press another to move it) and its figures in one strip; the activity reads as a feed."
-        },
-        {
-          "es": "Todo lo que guardas, archivas o cambias se ve al momento, sin recargar la página.",
-          "en": "Everything you save, archive or change shows at once, without reloading the page."
-        },
-        {
-          "es": "Cada servicio guarda sus condiciones (plazo de entrega, forma de pago, qué va aparte) y las propuestas dicen esas.",
-          "en": "Each service keeps its terms (delivery time, payment split, what is apart) and proposals say those."
-        },
-        {
-          "es": "El catálogo avisa de un nombre parecido a otro que ya tienes, y tu agente ya no crea un servicio casi repetido sin decírtelo.",
-          "en": "The catalog warns of a name close to one you already have, and your agent no longer creates a near-duplicate service without telling you."
-        },
-        {
-          "es": "Las propuestas de tu agente que llevan una semana o más esperando lo dicen («Propuesta hace 13 días»).",
-          "en": "Your agent's suggestions that have waited a week or more say so (“Suggested 13 days ago”)."
-        },
-        {
-          "es": "Ajustes › Propuestas: «Tu web» se rellena con la web de la que se leyó el estilo, y los planes mensuales solo aparecen si tu empresa los vende.",
-          "en": "Settings › Proposals: “Your website” is filled with the site the look was read from, and monthly plans only show if your company sells them."
-        },
-        {
-          "es": "Los importes llevan punto de millar (9.000 €) y los botones de cada fila son discretos: un solo botón principal por página.",
-          "en": "Amounts group thousands (9,000 €) and row buttons are quiet: one main button per page."
+          "es": "Servicios y productos: al pasar por «Clientes» ves quién lo tiene y cuánto paga cada uno, y la fila nombra al que lo tiene sin importe.",
+          "en": "Services and products: hovering “Customers” shows who has it and what each pays, and the row names whoever has it at no amount."
         }
       ],
-      "version": "0.13.0",
+      "version": "0.13.1",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -968,9 +954,9 @@
         "crm_intake"
       ],
       "package": {
-        "path": "apps/crm/crm-0.13.0.tgz",
-        "sha256": "0e3af49147129a542dc03c9b0fe9d44c722ea828ecde1409c175b15e97607944",
-        "size": 909042,
+        "path": "apps/crm/crm-0.13.1.tgz",
+        "sha256": "6258ac0a4bca48807986229af2255e9e63c5542a2c25eb6d5166b50d42d360b8",
+        "size": 910335,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
