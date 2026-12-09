@@ -5159,6 +5159,12 @@
         }
       ],
       "changelog": {
+        "1.16.1": [
+          {
+            "es": "Recién instalado, «Resumen» trae la pregunta lista para que tu agente lo ponga en marcha contigo. «Descubrir» dice de cuántas búsquedas se sabe cuánto se buscan, sin jerga. Las páginas sin título ya no se llaman «/en/». «Coste de los datos» lista solo lo que conoces por su nombre.",
+            "en": "Just installed, «Resumen» carries the ready question for your agent to set it up with you. «Descubrir» says in plain words how many searches have figures. Pages with no title are no longer called «/en/». «Coste de los datos» lists only what you know by name."
+          }
+        ],
         "1.16.0": [
           {
             "es": "«Lo que ha traído tu web»: los contactos del CRM que entraron por cada página sin anuncio, las ventas que salieron de ellos y su importe. Las tablas de objetivos tienen clics, impresiones y contactos.",
@@ -5610,19 +5616,11 @@
       },
       "whatsNew": [
         {
-          "es": "«Lo que ha traído tu web»: los contactos del CRM que entraron por cada página sin anuncio, las ventas que salieron de ellos y su importe. Las tablas de objetivos tienen clics, impresiones y contactos.",
-          "en": "«Lo que ha traído tu web»: the CRM's contacts that came in through each page without an ad, the sales won from them and their amount. The goals tables show clicks, impressions and contacts."
-        },
-        {
-          "es": "El módulo lee lo que vendes en el CRM y te dice qué servicios no nombra ningún tema, con la pregunta lista para tu agente. Descubrir deja fuera las búsquedas de países y ciudades donde no trabajas y busca lo que vendes con tu zona.",
-          "en": "The module reads what you sell in the CRM and says which services no topic names, with the question ready for your agent. Descubrir leaves out searches of countries and cities you do not serve and looks for what you sell in your zone."
-        },
-        {
-          "es": "La comparación «que el anterior» usa los 28 días de antes, sin solaparse; si no los hay, lo dice. Artículos puede leer las visitas desde Google de cada página.",
-          "en": "«Than the one before» compares with the 28 days before, never overlapping; when there are none it says so. Artículos can read each page's visits from Google."
+          "es": "Recién instalado, «Resumen» trae la pregunta lista para que tu agente lo ponga en marcha contigo. «Descubrir» dice de cuántas búsquedas se sabe cuánto se buscan, sin jerga. Las páginas sin título ya no se llaman «/en/». «Coste de los datos» lista solo lo que conoces por su nombre.",
+          "en": "Just installed, «Resumen» carries the ready question for your agent to set it up with you. «Descubrir» says in plain words how many searches have figures. Pages with no title are no longer called «/en/». «Coste de los datos» lists only what you know by name."
         }
       ],
-      "version": "1.16.0",
+      "version": "1.16.1",
       "tables": [
         "oportunidadesseo_oportunidades",
         "oportunidadesseo_acciones",
@@ -5643,9 +5641,9 @@
         "oportunidadesseo_cache"
       ],
       "package": {
-        "path": "apps/oportunidadesseo/oportunidadesseo-1.16.0.tgz",
-        "sha256": "5f70908e0899bbb7749d63af68557e50eff5780de705727926d1460c07c83567",
-        "size": 667260,
+        "path": "apps/oportunidadesseo/oportunidadesseo-1.16.1.tgz",
+        "sha256": "a33c7f598954e705b254eaf34483ff979c235cc9c7bf098aad47f8a14e4ad4c8",
+        "size": 667558,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
