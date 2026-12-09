@@ -70,6 +70,12 @@
         }
       ],
       "changelog": {
+        "0.17.1": [
+          {
+            "es": "Las visitas desde Google dicen los días que cuentan (los del último periodo que leyó Oportunidades SEO), y si Search Console aún no se ha leído lo dice en vez de enseñar un cero.",
+            "en": "Visits from Google name the days they cover (the last period Oportunidades SEO read), and when Search Console was never read it says so instead of showing a zero."
+          }
+        ],
         "0.17.0": [
           {
             "es": "Cada artículo publicado dice lo que ha conseguido: los contactos que entraron a tu web por él y te escribieron, y las ventas que salieron de ahí (se leen del CRM), y sus visitas desde Google cuando Oportunidades SEO las comparta. Arriba, el total del blog. Si falta una fuente, lo dice: nunca un cero inventado.",
@@ -309,19 +315,11 @@
       },
       "whatsNew": [
         {
-          "es": "Cada artículo publicado dice lo que ha conseguido: los contactos que entraron a tu web por él y te escribieron, y las ventas que salieron de ahí (se leen del CRM), y sus visitas desde Google cuando Oportunidades SEO las comparta. Arriba, el total del blog. Si falta una fuente, lo dice: nunca un cero inventado.",
-          "en": "Each published article says what it achieved: the contacts that landed on your site through it and wrote to you, and the sales that came of them (read from the CRM), and its visits from Google once Oportunidades SEO shares them. On top, the blog's total. A missing source is said: never an invented zero."
-        },
-        {
-          "es": "Con el blog parado, la página dice cuánto hace del último artículo y te ofrece pedir a tu agente temas nuevos a partir de lo que vendes, sin repetir lo publicado.",
-          "en": "When the blog stands still, the page says how long since the last article and offers to ask your agent for new topics from what you sell, never repeating what is published."
-        },
-        {
-          "es": "«Necesitan atención» cuenta solo lo que espera una decisión tuya: lo ya publicado no enciende el contador. En el editor, las pestañas del panel se quedan arriba y el título en Google se lee entero.",
-          "en": "«Necesitan atención» counts only what waits for a decision of yours: what is already published no longer lights the counter. In the editor, the panel's tabs stay on top and the title in Google reads whole."
+          "es": "Las visitas desde Google dicen los días que cuentan (los del último periodo que leyó Oportunidades SEO), y si Search Console aún no se ha leído lo dice en vez de enseñar un cero.",
+          "en": "Visits from Google name the days they cover (the last period Oportunidades SEO read), and when Search Console was never read it says so instead of showing a zero."
         }
       ],
-      "version": "0.17.0",
+      "version": "0.17.1",
       "tables": [
         "articles_articles",
         "articles_rules",
@@ -336,9 +334,9 @@
         "articles_links"
       ],
       "package": {
-        "path": "apps/articles/articles-0.17.0.tgz",
-        "sha256": "912fb80b27341313ee68428483a8ca322430109ef7921195498439f9e0ac97a5",
-        "size": 706863,
+        "path": "apps/articles/articles-0.17.1.tgz",
+        "sha256": "b75ee11a72c99afd63578b2b9bcfb84e8fa15cca928fd79cb485a4a18fc7fe01",
+        "size": 705727,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
