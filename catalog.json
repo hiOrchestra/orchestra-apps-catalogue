@@ -70,6 +70,20 @@
         }
       ],
       "changelog": {
+        "0.17.0": [
+          {
+            "es": "Cada artículo publicado dice lo que ha conseguido: los contactos que entraron a tu web por él y te escribieron, y las ventas que salieron de ahí (se leen del CRM), y sus visitas desde Google cuando Oportunidades SEO las comparta. Arriba, el total del blog. Si falta una fuente, lo dice: nunca un cero inventado.",
+            "en": "Each published article says what it achieved: the contacts that landed on your site through it and wrote to you, and the sales that came of them (read from the CRM), and its visits from Google once Oportunidades SEO shares them. On top, the blog's total. A missing source is said: never an invented zero."
+          },
+          {
+            "es": "Con el blog parado, la página dice cuánto hace del último artículo y te ofrece pedir a tu agente temas nuevos a partir de lo que vendes, sin repetir lo publicado.",
+            "en": "When the blog stands still, the page says how long since the last article and offers to ask your agent for new topics from what you sell, never repeating what is published."
+          },
+          {
+            "es": "«Necesitan atención» cuenta solo lo que espera una decisión tuya: lo ya publicado no enciende el contador. En el editor, las pestañas del panel se quedan arriba y el título en Google se lee entero.",
+            "en": "«Necesitan atención» counts only what waits for a decision of yours: what is already published no longer lights the counter. In the editor, the panel's tabs stay on top and the title in Google reads whole."
+          }
+        ],
         "0.16.1": [
           {
             "es": "«Pídeselo a tu agente» está en cada paso de puesta en marcha: lo que falta para publicar en tu web, el título y la descripción en Google de un artículo, y las reglas de redacción de tu empresa. En el móvil la barra de formato cabe entera: lo menos usado está en «Más».",
@@ -295,11 +309,19 @@
       },
       "whatsNew": [
         {
-          "es": "«Pídeselo a tu agente» está en cada paso de puesta en marcha: lo que falta para publicar en tu web, el título y la descripción en Google de un artículo, y las reglas de redacción de tu empresa. En el móvil la barra de formato cabe entera: lo menos usado está en «Más».",
-          "en": "«Pídeselo a tu agente» is on every setup step: what publishing on your site still needs, an article's title and description in Google, and your company's writing rules. On a phone the format bar fits whole: what is used less is under «Más»."
+          "es": "Cada artículo publicado dice lo que ha conseguido: los contactos que entraron a tu web por él y te escribieron, y las ventas que salieron de ahí (se leen del CRM), y sus visitas desde Google cuando Oportunidades SEO las comparta. Arriba, el total del blog. Si falta una fuente, lo dice: nunca un cero inventado.",
+          "en": "Each published article says what it achieved: the contacts that landed on your site through it and wrote to you, and the sales that came of them (read from the CRM), and its visits from Google once Oportunidades SEO shares them. On top, the blog's total. A missing source is said: never an invented zero."
+        },
+        {
+          "es": "Con el blog parado, la página dice cuánto hace del último artículo y te ofrece pedir a tu agente temas nuevos a partir de lo que vendes, sin repetir lo publicado.",
+          "en": "When the blog stands still, the page says how long since the last article and offers to ask your agent for new topics from what you sell, never repeating what is published."
+        },
+        {
+          "es": "«Necesitan atención» cuenta solo lo que espera una decisión tuya: lo ya publicado no enciende el contador. En el editor, las pestañas del panel se quedan arriba y el título en Google se lee entero.",
+          "en": "«Necesitan atención» counts only what waits for a decision of yours: what is already published no longer lights the counter. In the editor, the panel's tabs stay on top and the title in Google reads whole."
         }
       ],
-      "version": "0.16.1",
+      "version": "0.17.0",
       "tables": [
         "articles_articles",
         "articles_rules",
@@ -314,9 +336,9 @@
         "articles_links"
       ],
       "package": {
-        "path": "apps/articles/articles-0.16.1.tgz",
-        "sha256": "0d5343899d6fd4bfc3306a7668e39c9acb0a76fc6c16b11aab159511e0d7b351",
-        "size": 697835,
+        "path": "apps/articles/articles-0.17.0.tgz",
+        "sha256": "912fb80b27341313ee68428483a8ca322430109ef7921195498439f9e0ac97a5",
+        "size": 706863,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
