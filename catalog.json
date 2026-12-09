@@ -2711,6 +2711,9 @@
       "id": "invoices",
       "name": "Invoices",
       "category": "Finance",
+      "core": [
+        "Finance"
+      ],
       "summary": "Quotes, invoices and recurring fees your clients accept and pay from a link.",
       "promise": "Quotes, invoices and recurring fees: clients accept and pay from a link, and every fee makes its own invoice on its day.",
       "description": "Write a quote (or ask your agent for it in one sentence), issue it with the next number, and the client accepts it from a link; it becomes an invoice with one button. Recurring fees (maintenance, a monthly plan, hosting each quarter) make their invoice on their day, as a draft for you or issued by itself if you choose. What you are owed, what is late and your income month by month, at a glance. Emails go out from your team's mailbox only when you press Send. Not certified fiscal software: it submits nothing to a tax authority (no Verifactu, SII or e-invoicing).",
@@ -2819,6 +2822,12 @@
         }
       ],
       "changelog": {
+        "0.9.3": [
+          {
+            "es": "En la página Módulos aparece el primero de su grupo: es el módulo principal de su área.",
+            "en": "On the Modules page it comes first in its group: it is the core module of its area."
+          }
+        ],
         "0.9.2": [
           {
             "es": "El Gmail con el que salen tus presupuestos, facturas y recordatorios aparece en Ajustes › Conexiones. Si un correo aprobado no sale porque tu agente no tiene Gmail, el Resumen lo dice arriba, con el botón para conectarlo.",
@@ -3122,11 +3131,11 @@
       },
       "whatsNew": [
         {
-          "es": "El Gmail con el que salen tus presupuestos, facturas y recordatorios aparece en Ajustes › Conexiones. Si un correo aprobado no sale porque tu agente no tiene Gmail, el Resumen lo dice arriba, con el botón para conectarlo.",
-          "en": "The Gmail your quotes, invoices and reminders go out from shows in Settings › Connections. If an approved email does not go because your agent has no Gmail, the top of Resumen says so, with the button to connect it."
+          "es": "En la página Módulos aparece el primero de su grupo: es el módulo principal de su área.",
+          "en": "On the Modules page it comes first in its group: it is the core module of its area."
         }
       ],
-      "version": "0.9.2",
+      "version": "0.9.3",
       "tables": [
         "inv_documents",
         "inv_clients",
@@ -3141,9 +3150,9 @@
         "inv_responses"
       ],
       "package": {
-        "path": "apps/invoices/invoices-0.9.2.tgz",
-        "sha256": "b9de8e408802efc1bdf0199cb2a1d90a19b1b15923e50d8ccce6080f9a5c119e",
-        "size": 687280,
+        "path": "apps/invoices/invoices-0.9.3.tgz",
+        "sha256": "8218d32ab18a4274c971bc3ee66ec70741cd7324f96430ef1a918a5ba74473d0",
+        "size": 685896,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
@@ -5816,6 +5825,9 @@
       "id": "obras",
       "name": "Obras",
       "category": "Operations",
+      "core": [
+        "Operations"
+      ],
       "summary": "Your building projects: incidents from site visits, procedures, hours and the monthly report for the client.",
       "promise": "Tell your agent what you saw on site: it opens the incidents, follows them up and drafts each project's monthly report on the 1st.",
       "like": "Ticketing for building works",
@@ -5886,6 +5898,12 @@
         }
       ],
       "changelog": {
+        "0.6.2": [
+          {
+            "es": "En la página Módulos aparece el primero de su grupo: es el módulo principal de su área.",
+            "en": "On the Modules page it comes first in its group: it is the core module of its area."
+          }
+        ],
         "0.6.1": [
           {
             "es": "Si una ejecución falla o la corta un reinicio, lo que quedó sin hacer se retoma solo en la siguiente comprobación. Los correos que se envían no se repiten nunca.",
@@ -6089,11 +6107,11 @@
       },
       "whatsNew": [
         {
-          "es": "Si una ejecución falla o la corta un reinicio, lo que quedó sin hacer se retoma solo en la siguiente comprobación. Los correos que se envían no se repiten nunca.",
-          "en": "When a run fails or a restart cuts it, what was left undone is taken up again by itself at the next check. Emails that go out are never repeated."
+          "es": "En la página Módulos aparece el primero de su grupo: es el módulo principal de su área.",
+          "en": "On the Modules page it comes first in its group: it is the core module of its area."
         }
       ],
-      "version": "0.6.1",
+      "version": "0.6.2",
       "tables": [
         "obras_projects",
         "obras_units",
@@ -6111,9 +6129,9 @@
         "obras_settings"
       ],
       "package": {
-        "path": "apps/obras/obras-0.6.1.tgz",
-        "sha256": "58657fb5cad7e6709637cb2992b79acdaed4ae6c0c18d660e00f56b5ae66fecb",
-        "size": 575781,
+        "path": "apps/obras/obras-0.6.2.tgz",
+        "sha256": "591a18f474e88fb7e9bb370ee366389f3b65c86b6e3c3ce8a50265e310320626",
+        "size": 577016,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
