@@ -508,6 +508,20 @@
         }
       ],
       "changelog": {
+        "0.10.2": [
+          {
+            "es": "En Ajustes › Propuestas las tipografías se eligen de una lista, cada una con su propia letra, y el color de tu marca con un selector de color. Si la tuya no está, escribes su nombre.",
+            "en": "In Settings › Proposals the typefaces are picked from a list, each shown in its own face, and your brand colour with a colour picker. If yours is not there, type its name."
+          },
+          {
+            "es": "Lo que tu agente no pudo saber para una propuesta te lo pregunta en tu idioma y por nombres, y lo respondes ahí mismo: él lo usa en la propuesta. Mientras quede algo por responder, la propuesta te lo recuerda antes de enviarla.",
+            "en": "What your agent could not find out for a proposal it asks you in your language and by names, and you answer right there: it uses it in the proposal. While something is unanswered, the proposal reminds you before you send it."
+          },
+          {
+            "es": "La vista de la propuesta se abre por arriba y ocupa su columna, y cada vez que generas el PDF se actualiza el mismo archivo en Archivos en vez de crear copias.",
+            "en": "The proposal's preview opens at the top and fills its column, and generating the PDF again updates the same file in Files instead of making copies."
+          }
+        ],
         "0.10.1": [
           {
             "es": "Una propuesta de servicios lleva el aspecto de tu web: en Ajustes › Propuestas eliges el peso de los titulares (Regular, Media o Seminegrita) y, si quieres, otra tipografía para las etiquetas pequeñas. Con titulares regulares, la página es ligera, con líneas finas.",
@@ -789,11 +803,19 @@
       },
       "whatsNew": [
         {
-          "es": "Una propuesta de servicios lleva el aspecto de tu web: en Ajustes › Propuestas eliges el peso de los titulares (Regular, Media o Seminegrita) y, si quieres, otra tipografía para las etiquetas pequeñas. Con titulares regulares, la página es ligera, con líneas finas.",
-          "en": "A services proposal carries your website's look: in Settings › Proposals choose the heading weight (Regular, Medium or Semibold) and, if you like, another typeface for the small labels. With regular headings the page is light, with thin rules."
+          "es": "En Ajustes › Propuestas las tipografías se eligen de una lista, cada una con su propia letra, y el color de tu marca con un selector de color. Si la tuya no está, escribes su nombre.",
+          "en": "In Settings › Proposals the typefaces are picked from a list, each shown in its own face, and your brand colour with a colour picker. If yours is not there, type its name."
+        },
+        {
+          "es": "Lo que tu agente no pudo saber para una propuesta te lo pregunta en tu idioma y por nombres, y lo respondes ahí mismo: él lo usa en la propuesta. Mientras quede algo por responder, la propuesta te lo recuerda antes de enviarla.",
+          "en": "What your agent could not find out for a proposal it asks you in your language and by names, and you answer right there: it uses it in the proposal. While something is unanswered, the proposal reminds you before you send it."
+        },
+        {
+          "es": "La vista de la propuesta se abre por arriba y ocupa su columna, y cada vez que generas el PDF se actualiza el mismo archivo en Archivos en vez de crear copias.",
+          "en": "The proposal's preview opens at the top and fills its column, and generating the PDF again updates the same file in Files instead of making copies."
         }
       ],
-      "version": "0.10.1",
+      "version": "0.10.2",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -811,9 +833,9 @@
         "crm_intake"
       ],
       "package": {
-        "path": "apps/crm/crm-0.10.1.tgz",
-        "sha256": "ab7e0d32dc37b17932d3c555d31e0f347cc7270faf2c54cf6d37fd94fa0fbf1d",
-        "size": 868148,
+        "path": "apps/crm/crm-0.10.2.tgz",
+        "sha256": "8b4e4323e283b39d954ac4277caa0f0d25b5e2236a031aca3a703325efea0791",
+        "size": 871385,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
