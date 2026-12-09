@@ -538,6 +538,32 @@
         }
       ],
       "changelog": {
+        "0.13.4": [
+          {
+            "es": "«Aprobar y enviar» solo se ofrece cuando el correo puede salir. Si tu equipo no tiene un Gmail conectado, la página lo dice y te deja pedírselo a tu agente; si aún no se sabe, el botón es «Aprobar» y explica qué pasará.",
+            "en": "“Approve and send” is offered only when the email can go out. If your team has no Gmail connected, the page says so and lets you ask your agent; while it cannot know, the button is “Approve” and says what will happen."
+          },
+          {
+            "es": "Lo que propone tu agente se ve igual en Inicio, Tareas y cada ficha: de quién es, qué es, cuánto espera en gris, el correo con Para y Asunto, y los botones siempre en el mismo sitio. Inicio y Tareas cuentan lo mismo que el menú.",
+            "en": "What your agent suggests looks the same on Home, Tasks and every record: whose it is, what it is, how long it has waited in grey, the email with To and Subject, and the buttons always in the same place. Home and Tasks count the same as the menu."
+          },
+          {
+            "es": "Una sola palabra, «venta», en todo el módulo, y su título sin «Negocio con…». Tareas separa tus tareas de las propuestas de tu agente. Las guías explican qué es un lead, una venta, la probabilidad y el previsto.",
+            "en": "One word, “venta”, across the Spanish module, and a deal’s title without the prefix. Tasks separates your tasks from your agent’s suggestions. The guides explain what a lead, a deal, the probability and the forecast are."
+          },
+          {
+            "es": "Informes: un solo «% ganadas» (ganadas de las cerradas), dónde están tus ventas abiertas, lo ganado cada mes, y columnas con nombre claro. Una venta sin importe dice «Sin importe» en todas partes, y una cuota de 0 € ya no se escribe.",
+            "en": "Reports: one “% won” (won out of closed), where your open deals stand, what was won each month, and clearly named columns. A deal with no amount says “No amount” everywhere, and a fee of 0 is no longer written."
+          },
+          {
+            "es": "Ventas: columnas de ancho fijo con las vacías estrechas, el siguiente paso entero y tres cifras con su explicación. En la ficha, la etapa se dice una vez, «Quitar» está en «Más», cada nota dice quién la escribió y los colores de alarma quedan para lo atrasado.",
+            "en": "Deals: fixed-width columns with empty ones narrow, the whole next step and three explained figures. On a record, the stage is said once, “Remove” is inside “More”, each note says who wrote it and alarm colours are kept for what is overdue."
+          },
+          {
+            "es": "Un lead tiene un solo estado, y su botón principal va con lo que leyó tu agente (si no encaja, «Descartar»). En la ficha de una empresa puedes pedir a tu agente que complete el logo, el NIF o la dirección.",
+            "en": "A lead has one state, and its main button follows your agent’s reading (if it does not fit, “Discard”). On a company’s page you can ask your agent to fill in the logo, tax id or address."
+          }
+        ],
         "0.13.3": [
           {
             "es": "Anuncios puede leer cómo acabó cada lead (lo que leyó el agente, quién lo aceptó o descartó, qué servicio era) y el catálogo de servicios, para decir cuánto cuesta cada cliente. Sin nombres ni correos.",
@@ -640,7 +666,7 @@
         ],
         "0.11.1": [
           {
-            "es": "Al marcar «Hecho» un siguiente paso, la misma ventana propone el que toca después, con su fecha: lo aceptas con un botón, lo cambias o lo dejas sin paso. Con una propuesta enviada, deja escrito el correo de seguimiento para que lo apruebes cuando toque y ofrece mover el negocio de etapa.",
+            "es": "Al marcar «Hecho» un siguiente paso, la misma ventana propone el que toca después, con su fecha: lo aceptas con un botón, lo cambias o lo dejas sin paso. Con una propuesta enviada, deja escrito el correo de seguimiento para que lo apruebes cuando toque y ofrece mover la venta de etapa.",
             "en": "When you mark a next step as done, the same window suggests what comes after it, with its date: accept it with one button, change it or leave no step. With a proposal sent, it leaves the follow-up email written for you to approve when the time comes and offers to move the deal to the next stage."
           },
           {
@@ -648,7 +674,7 @@
             "en": "The activity is in order, the latest on top with its time. Any entry can be removed, and your agent no longer writes notes about its own work there: only what happens with the client."
           },
           {
-            "es": "Los nombres largos de las líneas de un negocio se leen enteros, y los títulos ya no llevan «·».",
+            "es": "Los nombres largos de las líneas de una venta se leen enteros, y los títulos ya no llevan «·».",
             "en": "Long names of a deal's lines are read whole, and titles no longer carry “·”."
           }
         ],
@@ -668,7 +694,7 @@
         ],
         "0.10.4": [
           {
-            "es": "Un negocio se lee «Negocio con Talleres Norte: Web nueva», sin puntos entre medias, en cada pantalla.",
+            "es": "Una venta se lee «Venta con Talleres Norte: Web nueva», sin puntos entre medias, en cada pantalla.",
             "en": "A deal reads «Deal with Talleres Norte: New website», with no dots in between, on every screen."
           }
         ],
@@ -732,7 +758,7 @@
         ],
         "0.9.0": [
           {
-            "es": "El CRM, como un CRM de verdad y con menos texto: Inicio con cuatro cifras y lo que espera tu decisión (con «Aprobar y enviar» en la misma línea); Leads en tabla, con origen, sector, cuánto lleva esperando y la primera respuesta ya escrita por tu agente; Ventas en tablero por etapas (arrastra para moverlas) o en lista; Empresas y Contactos con vistas, búsqueda y filtros; Tareas por fecha; Informes con el embudo por origen. Cada negocio, empresa y contacto con sus datos editables en el sitio, su actividad y lo relacionado. Tus datos siguen igual.",
+            "es": "El CRM, como un CRM de verdad y con menos texto: Inicio con cuatro cifras y lo que espera tu decisión (con «Aprobar y enviar» en la misma línea); Leads en tabla, con origen, sector, cuánto lleva esperando y la primera respuesta ya escrita por tu agente; Ventas en tablero por etapas (arrastra para moverlas) o en lista; Empresas y Contactos con vistas, búsqueda y filtros; Tareas por fecha; Informes con el embudo por origen. Cada venta, empresa y contacto con sus datos editables en el sitio, su actividad y lo relacionado. Tus datos siguen igual.",
             "en": "The CRM, like a real CRM and with less text: Home with four figures and what waits for your decision (with “Approve and send” on the same line); Leads as a table, with source, industry, how long each has waited and the first reply already drafted by your agent; Deals as a board by stage (drag to move) or a list; Companies and Contacts with views, search and filters; Tasks by date; Reports with the funnel by source. Each deal, company and contact with its details editable in place, its activity and what is related. Your data stays as it was."
           }
         ],
@@ -794,7 +820,7 @@
             "en": "The menu on the left stays on every page: a record's page highlights the section it belongs to, and its title says how you got there («Clientes › …»), each part a link."
           },
           {
-            "es": "«Proponer el siguiente paso», «Cliente en riesgo» y «Abrir el proyecto de un negocio ganado» son opcionales: apagados hasta que los enciendas en Ajustes › Lo que tu equipo hace solo. Lo demás viene con el módulo y está siempre encendido.",
+            "es": "«Proponer el siguiente paso», «Cliente en riesgo» y «Abrir el proyecto de una venta ganado» son opcionales: apagados hasta que los enciendas en Ajustes › Lo que tu equipo hace solo. Lo demás viene con el módulo y está siempre encendido.",
             "en": "«Propose the next step», «Customer at risk» and «Open a won deal's project» are optional: off until you turn them on in Settings › What your team does on its own. The rest comes with the module and is always on."
           }
         ],
@@ -834,35 +860,35 @@
         ],
         "0.4.10": [
           {
-            "es": "Un negocio perdido ya no suma su cuota en ningún total; los negocios se ordenan por las etapas tal como están en Ajustes; y buscar sin escribir nada vuelve a listar todos.",
+            "es": "Una venta perdido ya no suma su cuota en ningún total; los ventas se ordenan por las etapas tal como están en Ajustes; y buscar sin escribir nada vuelve a listar todos.",
             "en": "A lost deal no longer adds its fee to any total; deals follow the stages as they are in Ajustes; and a search with nothing typed lists them all again."
           }
         ],
         "0.4.9": [
           {
-            "es": "«Nuevo negocio» pregunta en orden: ¿con quién?, ¿qué vendes?, ¿cómo va? La empresa y el contacto se eligen de los que ya tienes (o se crean ahí mismo, y si se parece a uno que ya está te pregunta «¿Es esta?»); el contacto muestra primero los de esa empresa.",
+            "es": "«Nuevo venta» pregunta en orden: ¿con quién?, ¿qué vendes?, ¿cómo va? La empresa y el contacto se eligen de los que ya tienes (o se crean ahí mismo, y si se parece a uno que ya está te pregunta «¿Es esta?»); el contacto muestra primero los de esa empresa.",
             "en": "«Nuevo negocio» asks in order: who with, what you sell, how it is going. The company and the contact are picked from the ones you have (or made right there, asking «¿Es esta?» when one looks the same); the contact lists that company's people first."
           },
           {
-            "es": "Cada formulario dice qué hace falta: lo que no es obligatorio dice «opcional», y si el botón no se puede pulsar, una línea dice qué falta. La cuota solo aparece si el negocio tiene una.",
+            "es": "Cada formulario dice qué hace falta: lo que no es obligatorio dice «opcional», y si el botón no se puede pulsar, una línea dice qué falta. La cuota solo aparece si la venta tiene una.",
             "en": "Every form says what it needs: what is not required says «opcional», and when the button cannot be pressed, one line says what is missing. The fee only shows when the deal has one."
           }
         ],
         "0.4.8": [
           {
-            "es": "Contactos va por la última vez que hablaste con cada uno, el más reciente primero; quien aún no tiene actividad, al final. Y la cabecera de cada sitio dice lo suyo: en Contactos, cuántos hay y cuántos no tienen correo; en Empresas, cuántas tienen negocios abiertos.",
+            "es": "Contactos va por la última vez que hablaste con cada uno, el más reciente primero; quien aún no tiene actividad, al final. Y la cabecera de cada sitio dice lo suyo: en Contactos, cuántos hay y cuántos no tienen correo; en Empresas, cuántas tienen ventas abiertos.",
             "en": "Contactos follows the last time you spoke with each one, the latest first; those with no activity yet go last. And each place's header says its own fact: in Contactos, how many and how many have no email; in Empresas, how many have open deals."
           }
         ],
         "0.4.7": [
           {
-            "es": "En «Lo que tu equipo hace solo» solo ves lo que puede pasar: abrir el proyecto de un negocio ganado aparece cuando tienes Proyectos, y preparar un presupuesto cuando tienes Facturas.",
+            "es": "En «Lo que tu equipo hace solo» solo ves lo que puede pasar: abrir el proyecto de una venta ganado aparece cuando tienes Proyectos, y preparar un presupuesto cuando tienes Facturas.",
             "en": "In «Lo que tu equipo hace solo» you only see what can happen: opening a won deal's project shows when you have Proyectos, and making a quote when you have Invoices."
           }
         ],
         "0.4.6": [
           {
-            "es": "Los negocios guardan su historia: el día en que se ganaron o se perdieron, aunque los añadas hoy; y un siguiente paso sin fecha queda «sin fecha», nunca atrasado.",
+            "es": "Los ventas guardan su historia: el día en que se ganaron o se perdieron, aunque los añadas hoy; y un siguiente paso sin fecha queda «sin fecha», nunca atrasado.",
             "en": "Deals keep their history: the day they were won or lost, even when added today; and a next step with no date stays «no date», never late."
           },
           {
@@ -870,17 +896,17 @@
             "en": "Each company has its main contact, who is billed and written to. With one contact, it is set by itself."
           },
           {
-            "es": "Una cuota puede terminar («Cuota hasta») y deja de contar; un negocio puede estar «Ganado · si llega la subvención»; y cada negocio tiene su moneda, sin mezclarla nunca en los totales.",
+            "es": "Una cuota puede terminar («Cuota hasta») y deja de contar; una venta puede estar «Ganado · si llega la subvención»; y cada venta tiene su moneda, sin mezclarla nunca en los totales.",
             "en": "A fee can end («Fee until») and stops counting; a deal can be «Won · if the grant comes»; and each deal has its currency, never mixed into the totals."
           },
           {
-            "es": "En Negocios ves los ganados debajo de los abiertos, y en Datos todos.",
+            "es": "En Ventas ves los ganados debajo de los abiertos, y en Datos todos.",
             "en": "In Deals you see the won ones below the open ones, and every one in Data."
           }
         ],
         "0.4.5": [
           {
-            "es": "Ajustes, rehecho: las etapas del pipeline son una tabla —nombre, probabilidad con − y +, y si cierra el negocio (ganado o perdido)—, que ordenas arrastrando o con las flechas, y te dice qué significa cada una («Un negocio en «Propuesta» cuenta el 60 % de su valor en el previsto»).",
+            "es": "Ajustes, rehecho: las etapas del pipeline son una tabla —nombre, probabilidad con − y +, y si cierra la venta (ganado o perdido)—, que ordenas arrastrando o con las flechas, y te dice qué significa cada una («Una venta en «Propuesta» cuenta el 60 % de su valor en el previsto»).",
             "en": "Settings, remade: the pipeline stages are a table — name, probability with − and +, and whether it closes the deal (won or lost) — reordered by dragging or with the arrows, saying what each means."
           },
           {
@@ -900,7 +926,7 @@
         ],
         "0.4.3": [
           {
-            "es": "Cada negocio muestra su presupuesto y sus facturas al momento, con su número, su estado y su importe; un borrador se lee «Borrador · su concepto».",
+            "es": "Cada venta muestra su presupuesto y sus facturas al momento, con su número, su estado y su importe; un borrador se lee «Borrador · su concepto».",
             "en": "Each deal shows its quote and invoices live, with their number, state and amount; a draft reads «Borrador · its title»."
           },
           {
@@ -908,7 +934,7 @@
             "en": "Companies have a legal name, the one their invoices carry."
           },
           {
-            "es": "El pipeline, de un vistazo: todas las etapas en una sola tira, cada una con cuántos negocios tiene y lo que valen, y al final ganados y perdidos.",
+            "es": "El pipeline, de un vistazo: todas las etapas en una sola tira, cada una con cuántos ventas tiene y lo que valen, y al final ganados y perdidos.",
             "en": "The pipeline at a glance: every stage in one strip, each with how many deals and their value, and won and lost at the end."
           },
           {
@@ -918,11 +944,11 @@
         ],
         "0.4.2": [
           {
-            "es": "Nombres de siempre: Entradas ahora es Leads, y Clientes son dos sitios, Empresas y Contactos, cada uno con su lista. El historial de cada negocio, empresa y contacto es su Cronología, y se añade con «Registrar actividad».",
+            "es": "Nombres de siempre: Entradas ahora es Leads, y Clientes son dos sitios, Empresas y Contactos, cada uno con su lista. El historial de cada venta, empresa y contacto es su Cronología, y se añade con «Registrar actividad».",
             "en": "The usual names: Entradas is now Leads, and Clientes is two places, Empresas and Contactos, each with its own list. Each deal's, company's and contact's history is its Cronología, added to with «Registrar actividad»."
           },
           {
-            "es": "Un negocio siempre dice de quién es: «Negocio con Reformas Ribera · Web + 2 landings», en su página, en cada lista y en Facturas. Las etapas forman el pipeline.",
+            "es": "Una venta siempre dice de quién es: «Venta con Reformas Ribera · Web + 2 landings», en su página, en cada lista y en Facturas. Las etapas forman el pipeline.",
             "en": "A deal always says whose it is: «Negocio con Reformas Ribera · Web + 2 landings», on its page, in every list and in Invoices. The stages make the pipeline."
           },
           {
@@ -936,7 +962,7 @@
             "en": "Your clients in one place: Invoices no longer keeps its own list; its quotes and invoices point at the companies here. Rename one and it changes everywhere."
           },
           {
-            "es": "Cada empresa muestra sus presupuestos, facturas y facturas recurrentes, y cada negocio su presupuesto, leídos al momento de Facturas.",
+            "es": "Cada empresa muestra sus presupuestos, facturas y facturas recurrentes, y cada venta su presupuesto, leídos al momento de Facturas.",
             "en": "Each company shows its quotes, invoices and recurring fees, and each deal its quote, read live from Invoices."
           },
           {
@@ -946,23 +972,23 @@
         ],
         "0.4.0": [
           {
-            "es": "El CRM funciona dentro de la oficina: cuatro sitios en el menú de la izquierda —Hoy, Entradas, Negocios y Clientes— y cada negocio, empresa y persona con su página. Tus datos siguen ahí: empresas, personas, negocios, historial y correos.",
+            "es": "El CRM funciona dentro de la oficina: cuatro sitios en el menú de la izquierda —Hoy, Entradas, Ventas y Clientes— y cada venta, empresa y persona con su página. Tus datos siguen ahí: empresas, personas, ventas, historial y correos.",
             "en": "The CRM works inside the office: four places in the menu on the left —Hoy, Entradas, Negocios and Clientes— and each deal, company and person with its page. Your data is all there: companies, people, deals, timeline and emails."
           },
           {
-            "es": "Entradas: quien te escribe desde tu web, una reserva o un correo llega aquí, nunca a Trabajo. Tu agente la lee y te dice si encaja; tú la conviertes en negocio o la descartas.",
+            "es": "Entradas: quien te escribe desde tu web, una reserva o un correo llega aquí, nunca a Trabajo. Tu agente la lee y te dice si encaja; tú la conviertes en venta o la descartas.",
             "en": "Entradas: whoever writes from your website, a booking or an email lands here, never in Trabajo. Your agent reads it and tells you whether it fits; you make it a deal or discard it."
           },
           {
-            "es": "Cada negocio dice su tipo de servicio (consultoría, desarrollo…) y lo que vale una vez y cada mes. Tus etapas están en español; si las habías cambiado, se quedan como estaban.",
+            "es": "Cada venta dice su tipo de servicio (consultoría, desarrollo…) y lo que vale una vez y cada mes. Tus etapas están en español; si las habías cambiado, se quedan como estaban.",
             "en": "Each deal says its kind of service (consulting, development…) and what it is worth once and per month. Your stages are in Spanish; if you had changed them, they stay as they were."
           },
           {
-            "es": "Tu agente propone el siguiente paso de cada negocio con el correo ya escrito, y lo envía desde su Gmail cuando lo apruebas. Ya no hay sincronización automática de Gmail y Calendar: tu agente apunta en el historial los correos y reuniones que lee.",
+            "es": "Tu agente propone el siguiente paso de cada venta con el correo ya escrito, y lo envía desde su Gmail cuando lo apruebas. Ya no hay sincronización automática de Gmail y Calendar: tu agente apunta en el historial los correos y reuniones que lee.",
             "en": "Your agent proposes each deal's next step with the email already written, and sends it from its Gmail once you approve it. Gmail and Calendar no longer sync by themselves: your agent notes the emails and meetings it reads on the timeline."
           },
           {
-            "es": "Con Facturas, pides el presupuesto de un negocio y tu agente lo prepara allí; con Proyectos, cada negocio ganado abrirá su proyecto.",
+            "es": "Con Facturas, pides el presupuesto de una venta y tu agente lo prepara allí; con Proyectos, cada venta ganado abrirá su proyecto.",
             "en": "With Invoices, you ask for a deal's quote and your agent makes it there; with Proyectos, each won deal will open its project."
           },
           {
@@ -973,11 +999,31 @@
       },
       "whatsNew": [
         {
-          "es": "Anuncios puede leer cómo acabó cada lead (lo que leyó el agente, quién lo aceptó o descartó, qué servicio era) y el catálogo de servicios, para decir cuánto cuesta cada cliente. Sin nombres ni correos.",
-          "en": "Ads can read how each lead ended (the agent's read, who accepted or discarded it, which service it was) and the catalogue of services, to say what each client costs. No names or emails."
+          "es": "«Aprobar y enviar» solo se ofrece cuando el correo puede salir. Si tu equipo no tiene un Gmail conectado, la página lo dice y te deja pedírselo a tu agente; si aún no se sabe, el botón es «Aprobar» y explica qué pasará.",
+          "en": "“Approve and send” is offered only when the email can go out. If your team has no Gmail connected, the page says so and lets you ask your agent; while it cannot know, the button is “Approve” and says what will happen."
+        },
+        {
+          "es": "Lo que propone tu agente se ve igual en Inicio, Tareas y cada ficha: de quién es, qué es, cuánto espera en gris, el correo con Para y Asunto, y los botones siempre en el mismo sitio. Inicio y Tareas cuentan lo mismo que el menú.",
+          "en": "What your agent suggests looks the same on Home, Tasks and every record: whose it is, what it is, how long it has waited in grey, the email with To and Subject, and the buttons always in the same place. Home and Tasks count the same as the menu."
+        },
+        {
+          "es": "Una sola palabra, «venta», en todo el módulo, y su título sin «Negocio con…». Tareas separa tus tareas de las propuestas de tu agente. Las guías explican qué es un lead, una venta, la probabilidad y el previsto.",
+          "en": "One word, “venta”, across the Spanish module, and a deal’s title without the prefix. Tasks separates your tasks from your agent’s suggestions. The guides explain what a lead, a deal, the probability and the forecast are."
+        },
+        {
+          "es": "Informes: un solo «% ganadas» (ganadas de las cerradas), dónde están tus ventas abiertas, lo ganado cada mes, y columnas con nombre claro. Una venta sin importe dice «Sin importe» en todas partes, y una cuota de 0 € ya no se escribe.",
+          "en": "Reports: one “% won” (won out of closed), where your open deals stand, what was won each month, and clearly named columns. A deal with no amount says “No amount” everywhere, and a fee of 0 is no longer written."
+        },
+        {
+          "es": "Ventas: columnas de ancho fijo con las vacías estrechas, el siguiente paso entero y tres cifras con su explicación. En la ficha, la etapa se dice una vez, «Quitar» está en «Más», cada nota dice quién la escribió y los colores de alarma quedan para lo atrasado.",
+          "en": "Deals: fixed-width columns with empty ones narrow, the whole next step and three explained figures. On a record, the stage is said once, “Remove” is inside “More”, each note says who wrote it and alarm colours are kept for what is overdue."
+        },
+        {
+          "es": "Un lead tiene un solo estado, y su botón principal va con lo que leyó tu agente (si no encaja, «Descartar»). En la ficha de una empresa puedes pedir a tu agente que complete el logo, el NIF o la dirección.",
+          "en": "A lead has one state, and its main button follows your agent’s reading (if it does not fit, “Discard”). On a company’s page you can ask your agent to fill in the logo, tax id or address."
         }
       ],
-      "version": "0.13.3",
+      "version": "0.13.4",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -996,9 +1042,9 @@
         "crm_intake"
       ],
       "package": {
-        "path": "apps/crm/crm-0.13.3.tgz",
-        "sha256": "7561eab957f161a97fe1cad925f517c940059b0973b6ab08d84cd22a49af77ab",
-        "size": 912017,
+        "path": "apps/crm/crm-0.13.4.tgz",
+        "sha256": "a664adce30729de6d509ea30ea34adfcabb702a4350e0e49e0b97a119654f52a",
+        "size": 917875,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
