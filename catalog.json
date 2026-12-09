@@ -443,7 +443,14 @@
         "agent": {
           "required": true,
           "why": "The team's agent reads each lead, proposes each deal's next step with its email, sends the emails you approve and notes what is said."
-        }
+        },
+        "integrations": [
+          {
+            "slug": "gmail",
+            "why": "The Gmail your approved emails go out from: your team's agent sends them with it.",
+            "optional": true
+          }
+        ]
       },
       "outward": [
         "Emails you approve, sent by your agent from its Gmail."
@@ -501,6 +508,12 @@
         }
       ],
       "changelog": {
+        "0.9.3": [
+          {
+            "es": "El Gmail con el que salen tus correos aparece en Ajustes › Conexiones. Si un correo aprobado no sale porque tu agente no tiene Gmail, lo dice arriba de la página, con el botón para conectarlo.",
+            "en": "The Gmail your emails go out from shows in Settings › Connections. If an approved email does not go because your agent has no Gmail, the top of the page says so, with the button to connect it."
+          }
+        ],
         "0.9.2": [
           {
             "es": "Al abrir un lead, su panel ocupa toda la altura y se desplaza entero; sus botones quedan arriba. Lo que lee tu agente dice qué propone («Encaja con lo que vendes», con la venta que propone) y su botón lo hace; «Descartar lead» y «Descartar la respuesta» ya no se confunden. Menos adornos: sin líneas de datos separadas por puntos.",
@@ -756,11 +769,11 @@
       },
       "whatsNew": [
         {
-          "es": "Al abrir un lead, su panel ocupa toda la altura y se desplaza entero; sus botones quedan arriba. Lo que lee tu agente dice qué propone («Encaja con lo que vendes», con la venta que propone) y su botón lo hace; «Descartar lead» y «Descartar la respuesta» ya no se confunden. Menos adornos: sin líneas de datos separadas por puntos.",
-          "en": "Opening a lead, its panel takes the whole height and scrolls to the end; its buttons stay at the top. What your agent reads says what it suggests (“Fits what you sell”, with the deal it suggests) and its button does it; “Discard lead” and “Dismiss the reply” are no longer confused. Less decoration: no lines of facts strung with dots."
+          "es": "El Gmail con el que salen tus correos aparece en Ajustes › Conexiones. Si un correo aprobado no sale porque tu agente no tiene Gmail, lo dice arriba de la página, con el botón para conectarlo.",
+          "en": "The Gmail your emails go out from shows in Settings › Connections. If an approved email does not go because your agent has no Gmail, the top of the page says so, with the button to connect it."
         }
       ],
-      "version": "0.9.2",
+      "version": "0.9.3",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -778,13 +791,20 @@
         "crm_intake"
       ],
       "package": {
-        "path": "apps/crm/crm-0.9.2.tgz",
-        "sha256": "84c68d22bf105cffed8a95c133d462c7a5b04f8b7f2d28b36e0b96344cd19af5",
-        "size": 854708,
+        "path": "apps/crm/crm-0.9.3.tgz",
+        "sha256": "8706e4b6554b3b0dae51d43539878c7ba6261e6daef2983b47ce027669d459e8",
+        "size": 854339,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
-        "connections": [],
+        "connections": [
+          {
+            "id": "gmail",
+            "integration": "gmail",
+            "optional": true,
+            "why": "Los correos que apruebas salen de este Gmail: lo envía el agente del equipo con su cuenta conectada. Sin él, el CRM funciona igual, pero los correos no salen."
+          }
+        ],
         "variables": [],
         "channels": [],
         "processes": 1,
@@ -830,6 +850,9 @@
           "needs": {
             "agent": {
               "why": "El agente del equipo lee cada lead, propone el siguiente paso de cada negocio con su correo, envía los que apruebas y registra lo que se habla en la cronología."
+            },
+            "integrations": {
+              "gmail": "El Gmail con el que salen los correos que apruebas: el agente de tu equipo los envía con él."
             }
           },
           "outward": [
@@ -2424,7 +2447,14 @@
         "agent": {
           "required": true,
           "why": "The team's agent drafts quotes and fees when asked, and sends the emails you approve from the team's mailbox."
-        }
+        },
+        "integrations": [
+          {
+            "slug": "gmail",
+            "why": "The Gmail your approved quotes, invoices and reminders go out from: your team's agent sends them with it.",
+            "optional": true
+          }
+        ]
       },
       "outward": [
         "Emails your agent sends from the team's mailbox, only the ones you approve.",
@@ -2466,6 +2496,12 @@
         }
       ],
       "changelog": {
+        "0.9.2": [
+          {
+            "es": "El Gmail con el que salen tus presupuestos, facturas y recordatorios aparece en Ajustes › Conexiones. Si un correo aprobado no sale porque tu agente no tiene Gmail, el Resumen lo dice arriba, con el botón para conectarlo.",
+            "en": "The Gmail your quotes, invoices and reminders go out from shows in Settings › Connections. If an approved email does not go because your agent has no Gmail, the top of Resumen says so, with the button to connect it."
+          }
+        ],
         "0.9.1": [
           {
             "es": "El cuadro para escribir a tu agente se centra en el documento, sin tapar sus datos.",
@@ -2763,11 +2799,11 @@
       },
       "whatsNew": [
         {
-          "es": "El cuadro para escribir a tu agente se centra en el documento, sin tapar sus datos.",
-          "en": "The box to write to your agent is centred on the document, over none of its details."
+          "es": "El Gmail con el que salen tus presupuestos, facturas y recordatorios aparece en Ajustes › Conexiones. Si un correo aprobado no sale porque tu agente no tiene Gmail, el Resumen lo dice arriba, con el botón para conectarlo.",
+          "en": "The Gmail your quotes, invoices and reminders go out from shows in Settings › Connections. If an approved email does not go because your agent has no Gmail, the top of Resumen says so, with the button to connect it."
         }
       ],
-      "version": "0.9.1",
+      "version": "0.9.2",
       "tables": [
         "inv_documents",
         "inv_clients",
@@ -2782,13 +2818,20 @@
         "inv_responses"
       ],
       "package": {
-        "path": "apps/invoices/invoices-0.9.1.tgz",
-        "sha256": "f47aa78389e8d0d833d7a17b095fc8adaa3b328fafba5bbfd88338c42437bdac",
-        "size": 683618,
+        "path": "apps/invoices/invoices-0.9.2.tgz",
+        "sha256": "b9de8e408802efc1bdf0199cb2a1d90a19b1b15923e50d8ccce6080f9a5c119e",
+        "size": 687280,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
-        "connections": [],
+        "connections": [
+          {
+            "id": "gmail",
+            "integration": "gmail",
+            "optional": true,
+            "why": "Los presupuestos, las facturas y los recordatorios de pago que apruebas salen de este Gmail: los envía el agente del equipo con su cuenta conectada. Sin él, Facturas funciona igual, pero los correos no salen."
+          }
+        ],
         "variables": [],
         "channels": [],
         "processes": 1,
@@ -2852,6 +2895,9 @@
           "needs": {
             "agent": {
               "why": "El agente del equipo prepara presupuestos y cuotas cuando se lo pides, y envía los correos que apruebas desde el correo del equipo."
+            },
+            "integrations": {
+              "gmail": "El Gmail con el que salen los presupuestos, facturas y recordatorios que apruebas: el agente de tu equipo los envía con él."
             }
           },
           "outward": [
@@ -4814,6 +4860,12 @@
         }
       ],
       "changelog": {
+        "1.14.0": [
+          {
+            "es": "Qué cuenta de Search Console usa el módulo se elige en un solo sitio, Ajustes › Conexiones, como en los demás módulos. En «Tu web» solo eliges qué sitio de esa cuenta se lee, de una lista (si la cuenta tiene uno solo, sale elegido). Si ya habías elegido una cuenta aquí, se pasa sola a Conexiones.",
+            "en": "Which Search Console account the module uses is chosen in one place, Settings › Connections, as in every other module. In «Tu web» you only choose which site of that account is read, from a list (with only one, it comes chosen). If you had chosen an account here, it moves to Connections by itself."
+          }
+        ],
         "1.13.9": [
           {
             "es": "Cuando la cuenta de DataForSEO se queda sin saldo, el módulo lo dice con palabras y dice dónde se recarga. Los demás errores de DataForSEO dicen también qué hacer.",
@@ -5207,11 +5259,11 @@
       },
       "whatsNew": [
         {
-          "es": "Cuando la cuenta de DataForSEO se queda sin saldo, el módulo lo dice con palabras y dice dónde se recarga. Los demás errores de DataForSEO dicen también qué hacer.",
-          "en": "When the DataForSEO account runs out of money, the module says so in words and where to top it up. DataForSEO's other errors say what to do too."
+          "es": "Qué cuenta de Search Console usa el módulo se elige en un solo sitio, Ajustes › Conexiones, como en los demás módulos. En «Tu web» solo eliges qué sitio de esa cuenta se lee, de una lista (si la cuenta tiene uno solo, sale elegido). Si ya habías elegido una cuenta aquí, se pasa sola a Conexiones.",
+          "en": "Which Search Console account the module uses is chosen in one place, Settings › Connections, as in every other module. In «Tu web» you only choose which site of that account is read, from a list (with only one, it comes chosen). If you had chosen an account here, it moves to Connections by itself."
         }
       ],
-      "version": "1.13.9",
+      "version": "1.14.0",
       "tables": [
         "oportunidadesseo_oportunidades",
         "oportunidadesseo_acciones",
@@ -5232,9 +5284,9 @@
         "oportunidadesseo_cache"
       ],
       "package": {
-        "path": "apps/oportunidadesseo/oportunidadesseo-1.13.9.tgz",
-        "sha256": "2edacb720c7971cc2fb2200f10e61d0d09abce1a5abdb5b932291b48755f4b2b",
-        "size": 656520,
+        "path": "apps/oportunidadesseo/oportunidadesseo-1.14.0.tgz",
+        "sha256": "f06573ed21195e4a5d452be443932a65804ca9c297c6727e222af0ad6dedb761",
+        "size": 656701,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
@@ -5243,13 +5295,13 @@
             "id": "searchconsole",
             "integration": "google_search_console",
             "optional": true,
-            "why": "Las consultas reales del dominio de Ajustes: el módulo las lee él mismo con la conexión de Search Console del agente del equipo (un administrador lo permite en Módulos). Si el equipo tiene más de una cuenta conectada, se elige cuál en «Tu web» › «Cuenta de Search Console»."
+            "why": "Las consultas reales del dominio de Ajustes: el módulo las lee él mismo con la cuenta de Search Console del agente del equipo, una vez que un administrador lo permite en Ajustes › Conexiones (solo lee); si el equipo tiene varias, se elige allí cuál. En el módulo solo se elige qué sitio de esa cuenta se lee."
           },
           {
             "id": "ahrefs",
             "integration": "ahrefs",
             "optional": true,
-            "why": "Opcional: si la empresa trabaja con Ahrefs, el módulo lee con la conexión del agente del equipo cuántas unidades quedan (un administrador lo permite en Módulos)."
+            "why": "Opcional: si la empresa trabaja con Ahrefs, el módulo lee con la conexión del agente del equipo cuántas unidades quedan (un administrador lo permite en Ajustes › Conexiones)."
           }
         ],
         "variables": [],
