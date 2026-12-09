@@ -508,6 +508,12 @@
         }
       ],
       "changelog": {
+        "0.10.1": [
+          {
+            "es": "Una propuesta de servicios lleva el aspecto de tu web: en Ajustes › Propuestas eliges el peso de los titulares (Regular, Media o Seminegrita) y, si quieres, otra tipografía para las etiquetas pequeñas. Con titulares regulares, la página es ligera, con líneas finas.",
+            "en": "A services proposal carries your website's look: in Settings › Proposals choose the heading weight (Regular, Medium or Semibold) and, if you like, another typeface for the small labels. With regular headings the page is light, with thin rules."
+          }
+        ],
         "0.10.0": [
           {
             "es": "Propuestas de servicios: los precios salen de las líneas de la venta y las opcionales van aparte, sin sumar en el total. En inglés o en español, con tu logo, tu tipografía y tu color (Ajustes › Propuestas).",
@@ -783,19 +789,11 @@
       },
       "whatsNew": [
         {
-          "es": "Propuestas de servicios: los precios salen de las líneas de la venta y las opcionales van aparte, sin sumar en el total. En inglés o en español, con tu logo, tu tipografía y tu color (Ajustes › Propuestas).",
-          "en": "Services proposals: prices come from the sale’s lines and optional ones are shown apart, not added to the total. In English or Spanish, with your logo, font and colour (Settings › Proposals)."
-        },
-        {
-          "es": "Una línea de una venta puede decir sus propias palabras y marcarse «Opcional».",
-          "en": "A sale’s line can say its own words and be marked “Optional”."
-        },
-        {
-          "es": "Al descartar un lead en Inicio desaparece al momento de «Leads sin responder».",
-          "en": "Discarding a lead on Home removes it from “Unanswered leads” at once."
+          "es": "Una propuesta de servicios lleva el aspecto de tu web: en Ajustes › Propuestas eliges el peso de los titulares (Regular, Media o Seminegrita) y, si quieres, otra tipografía para las etiquetas pequeñas. Con titulares regulares, la página es ligera, con líneas finas.",
+          "en": "A services proposal carries your website's look: in Settings › Proposals choose the heading weight (Regular, Medium or Semibold) and, if you like, another typeface for the small labels. With regular headings the page is light, with thin rules."
         }
       ],
-      "version": "0.10.0",
+      "version": "0.10.1",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -813,9 +811,9 @@
         "crm_intake"
       ],
       "package": {
-        "path": "apps/crm/crm-0.10.0.tgz",
-        "sha256": "c2b3d115a76a95b567d58a1a2b4948c12f6631ef427678a0cec146b62a2e7ec2",
-        "size": 866793,
+        "path": "apps/crm/crm-0.10.1.tgz",
+        "sha256": "ab7e0d32dc37b17932d3c555d31e0f347cc7270faf2c54cf6d37fd94fa0fbf1d",
+        "size": 868148,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
