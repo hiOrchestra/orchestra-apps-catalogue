@@ -5159,6 +5159,20 @@
         }
       ],
       "changelog": {
+        "1.16.0": [
+          {
+            "es": "«Lo que ha traído tu web»: los contactos del CRM que entraron por cada página sin anuncio, las ventas que salieron de ellos y su importe. Las tablas de objetivos tienen clics, impresiones y contactos.",
+            "en": "«Lo que ha traído tu web»: the CRM's contacts that came in through each page without an ad, the sales won from them and their amount. The goals tables show clicks, impressions and contacts."
+          },
+          {
+            "es": "El módulo lee lo que vendes en el CRM y te dice qué servicios no nombra ningún tema, con la pregunta lista para tu agente. Descubrir deja fuera las búsquedas de países y ciudades donde no trabajas y busca lo que vendes con tu zona.",
+            "en": "The module reads what you sell in the CRM and says which services no topic names, with the question ready for your agent. Descubrir leaves out searches of countries and cities you do not serve and looks for what you sell in your zone."
+          },
+          {
+            "es": "La comparación «que el anterior» usa los 28 días de antes, sin solaparse; si no los hay, lo dice. Artículos puede leer las visitas desde Google de cada página.",
+            "en": "«Than the one before» compares with the 28 days before, never overlapping; when there are none it says so. Artículos can read each page's visits from Google."
+          }
+        ],
         "1.15.0": [
           {
             "es": "Las cifras de Google son las mismas en «Resumen» y en «Tu web», con su periodo dicho («24 oct – 20 nov») y comparadas con el periodo anterior. El diagnóstico ya no dice que solo apareces por tu nombre cuando tus objetivos ya tienen posición.",
@@ -5596,43 +5610,19 @@
       },
       "whatsNew": [
         {
-          "es": "Las cifras de Google son las mismas en «Resumen» y en «Tu web», con su periodo dicho («24 oct – 20 nov») y comparadas con el periodo anterior. El diagnóstico ya no dice que solo apareces por tu nombre cuando tus objetivos ya tienen posición.",
-          "en": "Google's figures are the same in «Resumen» and «Tu web», with their period said and compared with the one before. The diagnosis no longer says you only show for your name when your goals already have a position."
+          "es": "«Lo que ha traído tu web»: los contactos del CRM que entraron por cada página sin anuncio, las ventas que salieron de ellos y su importe. Las tablas de objetivos tienen clics, impresiones y contactos.",
+          "en": "«Lo que ha traído tu web»: the CRM's contacts that came in through each page without an ad, the sales won from them and their amount. The goals tables show clicks, impressions and contacts."
         },
         {
-          "es": "Cada posición lleva su fecha y cuánto ha cambiado desde la lectura anterior. «Subiendo» solo cuando la última lectura mejora la anterior. Un objetivo aprobado sin ninguna acción dice «Sin acciones», no «En marcha».",
-          "en": "Every position carries its date and how much it changed since the reading before. «Subiendo» only when the last reading beats the previous one. An approved goal with no action says «Sin acciones», not «En marcha»."
+          "es": "El módulo lee lo que vendes en el CRM y te dice qué servicios no nombra ningún tema, con la pregunta lista para tu agente. Descubrir deja fuera las búsquedas de países y ciudades donde no trabajas y busca lo que vendes con tu zona.",
+          "en": "The module reads what you sell in the CRM and says which services no topic names, with the question ready for your agent. Descubrir leaves out searches of countries and cities you do not serve and looks for what you sell in your zone."
         },
         {
-          "es": "«Objetivos» y «Descubrir» son tablas que se ordenan: búsquedas al mes, posición con su variación, dificultad y si se puede ganar. En «Descubrir» se marcan varias para convertirlas, medirlas o descartarlas de una vez, y solo hay búsquedas reales; lo que publica tu competencia está en «Competencia».",
-          "en": "«Objetivos» and «Descubrir» are sortable tables: monthly searches, position with its change, difficulty and whether it can be won. In «Descubrir» you select several to convert, measure or discard at once, and it only lists real searches; what competitors publish is in «Competencia»."
-        },
-        {
-          "es": "La página de un objetivo: un solo «Añadir acción», «Descartar» aparte al pie, quién lo aprobó con su nombre y su foto, la leyenda de colores de quién sale en Google y una gráfica con su eje explicado.",
-          "en": "A goal's page: one «Añadir acción», «Descartar» apart at the foot, who approved it by name and photo, the colour legend of who ranks in Google and a chart with its axis explained."
-        },
-        {
-          "es": "«Competencia»: tus competidores se abren y se quitan desde ahí, y las webs propuestas caben en una tabla con la decisión en cada fila. «Tu web»: un solo «Actualizar todo».",
-          "en": "«Competencia»: your competitors open and are removed from there, and the proposed sites fit in one table with the decision on each row. «Tu web»: a single «Actualizar todo»."
-        },
-        {
-          "es": "«Búsqueda con IA»: el titular y la cifra cuentan lo mismo («Apareces en 3 de 7 preguntas con respuesta») y se compara con la revisión anterior.",
-          "en": "«Búsqueda con IA»: the headline and the figure count the same thing and it is compared with the previous review."
-        },
-        {
-          "es": "Sin nombres de proveedores ni palabras en inglés en las pantallas, cada cifra explicada en «Cómo leer estas cifras», y los costes en euros en un solo sitio: «Tu web» → «Coste de los datos», que dice quién los paga y el cambio usado (el proveedor factura en dólares).",
-          "en": "No provider names or English words on screen, each figure explained in «Cómo leer estas cifras», and costs in euros in one place: «Tu web» → «Coste de los datos», which says who pays and the exchange rate used (the provider bills in dollars)."
-        },
-        {
-          "es": "Ajustes: país e idioma se eligen una vez de una lista, los valores por defecto vienen ya puestos y los límites dicen lo que hay. En «Tu web», «Configurarlo hablando con tu agente» tiene una pregunta lista por cada grupo de ajustes.",
-          "en": "Settings: country and language are chosen once from a list, defaults come filled in and limits say what there is. In «Tu web», «Configurarlo hablando con tu agente» has a ready question per group of settings."
-        },
-        {
-          "es": "Cada sitio lleva por título su nombre. En el móvil, el nombre del sitio sale una vez, las filas de objetivos caben en dos líneas con su posición y «Ajustes» está en el selector.",
-          "en": "Every place is titled by its name. On a phone the place's name shows once, goal rows fit in two lines with their position and «Ajustes» is in the selector."
+          "es": "La comparación «que el anterior» usa los 28 días de antes, sin solaparse; si no los hay, lo dice. Artículos puede leer las visitas desde Google de cada página.",
+          "en": "«Than the one before» compares with the 28 days before, never overlapping; when there are none it says so. Artículos can read each page's visits from Google."
         }
       ],
-      "version": "1.15.0",
+      "version": "1.16.0",
       "tables": [
         "oportunidadesseo_oportunidades",
         "oportunidadesseo_acciones",
@@ -5653,9 +5643,9 @@
         "oportunidadesseo_cache"
       ],
       "package": {
-        "path": "apps/oportunidadesseo/oportunidadesseo-1.15.0.tgz",
-        "sha256": "5b8954695db57a41461ac172f4cc1c7d170b063b8b98c09589239b2e895462ab",
-        "size": 661504,
+        "path": "apps/oportunidadesseo/oportunidadesseo-1.16.0.tgz",
+        "sha256": "5f70908e0899bbb7749d63af68557e50eff5780de705727926d1460c07c83567",
+        "size": 667260,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
