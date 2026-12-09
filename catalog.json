@@ -5840,6 +5840,12 @@
         }
       ],
       "changelog": {
+        "0.1.4": [
+          {
+            "es": "Qué cuenta de Google Ads usa se elige en Ajustes › Conexiones, entre las del equipo; la cuenta de anunciante, de una lista leída de Google Ads (si la conexión alcanza una sola, se elige sola). Ya no se escribe a mano.",
+            "en": "Which Google Ads account it uses is chosen in Settings › Connections, among the team's; the advertiser account, from a list read from Google Ads (with only one, it is chosen by itself). Nothing is typed by hand any more."
+          }
+        ],
         "0.1.3": [
           {
             "es": "Se instala sin elegir cuenta: lee Google Ads con la del agente del equipo en cuanto un administrador lo permite.",
@@ -5867,11 +5873,11 @@
       },
       "whatsNew": [
         {
-          "es": "Se instala sin elegir cuenta: lee Google Ads con la del agente del equipo en cuanto un administrador lo permite.",
-          "en": "Installs without choosing an account: it reads Google Ads with the team agent's one as soon as an admin allows it."
+          "es": "Qué cuenta de Google Ads usa se elige en Ajustes › Conexiones, entre las del equipo; la cuenta de anunciante, de una lista leída de Google Ads (si la conexión alcanza una sola, se elige sola). Ya no se escribe a mano.",
+          "en": "Which Google Ads account it uses is chosen in Settings › Connections, among the team's; the advertiser account, from a list read from Google Ads (with only one, it is chosen by itself). Nothing is typed by hand any more."
         }
       ],
-      "version": "0.1.3",
+      "version": "0.1.4",
       "tables": [
         "anuncios_settings",
         "anuncios_campaigns",
@@ -5880,12 +5886,13 @@
         "anuncios_keywords",
         "anuncios_terms",
         "anuncios_clicks",
-        "anuncios_changes"
+        "anuncios_changes",
+        "anuncios_customers"
       ],
       "package": {
-        "path": "apps/anuncios/anuncios-0.1.3.tgz",
-        "sha256": "7e68e31af7f5a949378de231feb70ddab6e27c655392f0b047b32f3292ed2d7a",
-        "size": 468630,
+        "path": "apps/anuncios/anuncios-0.1.4.tgz",
+        "sha256": "a3a6af50c615f805c85b0aa0f6f3d241059696b27dd58fb55ca7b4b16e38a822",
+        "size": 471731,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
@@ -5894,7 +5901,7 @@
             "id": "googleads",
             "integration": "googleads",
             "optional": true,
-            "why": "Opcional al instalar: el módulo lee Google Ads con la cuenta conectada del agente del equipo, una vez que un administrador lo permite en Módulos › Anuncios (solo lee), y el agente aplica con ella los cambios que una persona aprueba."
+            "why": "Opcional al instalar: el módulo lee Google Ads con la cuenta conectada del agente del equipo, una vez que un administrador lo permite en Ajustes › Conexiones (solo lee); si el equipo tiene varias, se elige allí. El agente aplica con ella los cambios que una persona aprueba."
           }
         ],
         "variables": [],
