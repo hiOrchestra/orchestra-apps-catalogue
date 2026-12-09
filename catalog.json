@@ -508,6 +508,20 @@
         }
       ],
       "changelog": {
+        "0.11.0": [
+          {
+            "es": "Tu agente hace la propuesta con el estilo de tu empresa y el logo del cliente, la revisa página a página y la deja en la propuesta. Cada cambio que le pidas es una versión nueva; todas se guardan y se descargan desde la propuesta.",
+            "en": "Your agent makes the proposal in your company's own style with the client's logo, checks it page by page and leaves it on the proposal. Each change you ask for is a new version; all are kept and can be downloaded from the proposal."
+          },
+          {
+            "es": "Cada empresa tiene su logo y sus documentos (su guía de marca, un brief, un pedido firmado), que tu agente usa en lo que hace para ellos.",
+            "en": "Each company has its logo and its documents (its brand guide, a brief, a signed order), which your agent uses in what it makes for them."
+          },
+          {
+            "es": "Al marcar una propuesta como enviada queda el PDF que salió y, en la actividad de la venta, a quién y cómo, una sola vez.",
+            "en": "Marking a proposal as sent keeps the PDF that went out and, once, in the sale's activity, to whom and how."
+          }
+        ],
         "0.10.4": [
           {
             "es": "Un negocio se lee «Negocio con Talleres Norte: Web nueva», sin puntos entre medias, en cada pantalla.",
@@ -815,11 +829,19 @@
       },
       "whatsNew": [
         {
-          "es": "Un negocio se lee «Negocio con Talleres Norte: Web nueva», sin puntos entre medias, en cada pantalla.",
-          "en": "A deal reads «Deal with Talleres Norte: New website», with no dots in between, on every screen."
+          "es": "Tu agente hace la propuesta con el estilo de tu empresa y el logo del cliente, la revisa página a página y la deja en la propuesta. Cada cambio que le pidas es una versión nueva; todas se guardan y se descargan desde la propuesta.",
+          "en": "Your agent makes the proposal in your company's own style with the client's logo, checks it page by page and leaves it on the proposal. Each change you ask for is a new version; all are kept and can be downloaded from the proposal."
+        },
+        {
+          "es": "Cada empresa tiene su logo y sus documentos (su guía de marca, un brief, un pedido firmado), que tu agente usa en lo que hace para ellos.",
+          "en": "Each company has its logo and its documents (its brand guide, a brief, a signed order), which your agent uses in what it makes for them."
+        },
+        {
+          "es": "Al marcar una propuesta como enviada queda el PDF que salió y, en la actividad de la venta, a quién y cómo, una sola vez.",
+          "en": "Marking a proposal as sent keeps the PDF that went out and, once, in the sale's activity, to whom and how."
         }
       ],
-      "version": "0.10.4",
+      "version": "0.11.0",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -827,6 +849,7 @@
         "crm_lines",
         "crm_services",
         "crm_companies",
+        "crm_company_files",
         "crm_contacts",
         "crm_leads",
         "crm_activities",
@@ -837,9 +860,9 @@
         "crm_intake"
       ],
       "package": {
-        "path": "apps/crm/crm-0.10.4.tgz",
-        "sha256": "70cd8934d7cbe8074f140f22cc31f198b2e87cbad009522dd43dfb92dec0bc43",
-        "size": 871318,
+        "path": "apps/crm/crm-0.11.0.tgz",
+        "sha256": "6b52c26216a564d7f76ffde72b055b6f338474b9ebafe1916c86c974647fdd13",
+        "size": 880840,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
