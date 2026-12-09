@@ -458,25 +458,55 @@
       "icon": "crm",
       "screenshots": [
         {
-          "url": "https://raw.githubusercontent.com/hiOrchestra/orchestra-apps-catalogue/dev/apps/crm/screens/1-hoy.png",
-          "caption": "Today: what waits for you, in order, with each decision on its line",
+          "url": "https://raw.githubusercontent.com/hiOrchestra/orchestra-apps-catalogue/dev/apps/crm/screens/1-inicio.png",
+          "caption": "Home: four figures and what waits for your decision, each with its button",
           "surface": "desk",
           "device": "desktop"
         },
         {
           "url": "https://raw.githubusercontent.com/hiOrchestra/orchestra-apps-catalogue/dev/apps/crm/screens/2-leads.png",
-          "caption": "Leads: what they wrote, what your agent reads in it, and your decision",
+          "caption": "Leads: source, industry, how long each has waited and your agent's reading",
           "surface": "desk",
           "device": "desktop"
         },
         {
-          "url": "https://raw.githubusercontent.com/hiOrchestra/orchestra-apps-catalogue/dev/apps/crm/screens/3-negocio.png",
-          "caption": "A deal: its value, the next step your agent proposes with its email, and the whole timeline",
+          "url": "https://raw.githubusercontent.com/hiOrchestra/orchestra-apps-catalogue/dev/apps/crm/screens/3-ventas.png",
+          "caption": "Deals as a board by stage, with what each stage is worth",
           "surface": "desk",
           "device": "desktop"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hiOrchestra/orchestra-apps-catalogue/dev/apps/crm/screens/4-negocio.png",
+          "caption": "A deal: details edited in place, next step, activity and what is related",
+          "surface": "desk",
+          "device": "desktop"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hiOrchestra/orchestra-apps-catalogue/dev/apps/crm/screens/5-informes.png",
+          "caption": "Reports: the funnel by source",
+          "surface": "desk",
+          "device": "desktop"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hiOrchestra/orchestra-apps-catalogue/dev/apps/crm/screens/6-inicio-movil.png",
+          "caption": "Home on a phone",
+          "surface": "desk",
+          "device": "mobile"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hiOrchestra/orchestra-apps-catalogue/dev/apps/crm/screens/7-leads-movil.png",
+          "caption": "Leads on a phone",
+          "surface": "desk",
+          "device": "mobile"
         }
       ],
       "changelog": {
+        "0.9.0": [
+          {
+            "es": "El CRM, como un CRM de verdad y con menos texto: Inicio con cuatro cifras y lo que espera tu decisión (con «Aprobar y enviar» en la misma línea); Leads en tabla, con origen, sector, cuánto lleva esperando y la primera respuesta ya escrita por tu agente; Ventas en tablero por etapas (arrastra para moverlas) o en lista; Empresas y Contactos con vistas, búsqueda y filtros; Tareas por fecha; Informes con el embudo por origen. Cada negocio, empresa y contacto con sus datos editables en el sitio, su actividad y lo relacionado. Tus datos siguen igual.",
+            "en": "The CRM, like a real CRM and with less text: Home with four figures and what waits for your decision (with “Approve and send” on the same line); Leads as a table, with source, industry, how long each has waited and the first reply already drafted by your agent; Deals as a board by stage (drag to move) or a list; Companies and Contacts with views, search and filters; Tasks by date; Reports with the funnel by source. Each deal, company and contact with its details editable in place, its activity and what is related. Your data stays as it was."
+          }
+        ],
         "0.8.1": [
           {
             "es": "Los contactos de tu web llegan solos a Leads: el formulario de tu web (o de una landing de un anuncio) envía cada contacto al CRM, con de dónde viene —«Google Ads» si llegó por un anuncio, con su campaña y lo que buscó—, y tu agente lo lee como cualquier otro lead. Si no tienes formulario, el CRM trae una página de contacto propia.",
@@ -714,11 +744,11 @@
       },
       "whatsNew": [
         {
-          "es": "Los contactos de tu web llegan solos a Leads: el formulario de tu web (o de una landing de un anuncio) envía cada contacto al CRM, con de dónde viene —«Google Ads» si llegó por un anuncio, con su campaña y lo que buscó—, y tu agente lo lee como cualquier otro lead. Si no tienes formulario, el CRM trae una página de contacto propia.",
-          "en": "Contacts from your website reach Leads by themselves: your site's form (or an ad's landing page) sends each one to the CRM with where it came from — «Google Ads» when it came from an ad, with its campaign and what was searched — and your agent reads it like any other lead. With no form of your own, the CRM brings a contact page."
+          "es": "El CRM, como un CRM de verdad y con menos texto: Inicio con cuatro cifras y lo que espera tu decisión (con «Aprobar y enviar» en la misma línea); Leads en tabla, con origen, sector, cuánto lleva esperando y la primera respuesta ya escrita por tu agente; Ventas en tablero por etapas (arrastra para moverlas) o en lista; Empresas y Contactos con vistas, búsqueda y filtros; Tareas por fecha; Informes con el embudo por origen. Cada negocio, empresa y contacto con sus datos editables en el sitio, su actividad y lo relacionado. Tus datos siguen igual.",
+          "en": "The CRM, like a real CRM and with less text: Home with four figures and what waits for your decision (with “Approve and send” on the same line); Leads as a table, with source, industry, how long each has waited and the first reply already drafted by your agent; Deals as a board by stage (drag to move) or a list; Companies and Contacts with views, search and filters; Tasks by date; Reports with the funnel by source. Each deal, company and contact with its details editable in place, its activity and what is related. Your data stays as it was."
         }
       ],
-      "version": "0.8.1",
+      "version": "0.9.0",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -736,9 +766,9 @@
         "crm_intake"
       ],
       "package": {
-        "path": "apps/crm/crm-0.8.1.tgz",
-        "sha256": "5338dc57ebfc0f8c994c50818878bb9e5b3277a4512e91ebb426e0ddca365c42",
-        "size": 697669,
+        "path": "apps/crm/crm-0.9.0.tgz",
+        "sha256": "e30a1061d31ecd6e22b82341971904445c6a146cd39369c77945205512017a9e",
+        "size": 858103,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
@@ -794,9 +824,13 @@
             "Los correos que apruebas, enviados por tu agente desde su Gmail."
           ],
           "captions": [
-            "Hoy: lo que te espera, por orden, con cada decisión en su línea",
-            "Leads: lo que escribieron, lo que ve tu agente y tu decisión",
-            "Un negocio con su empresa: lo que vale, el paso que propone tu agente con su correo y toda la cronología"
+            "Inicio: cuatro cifras y lo que espera tu decisión, cada cosa con su botón",
+            "Leads: origen, sector, cuánto lleva esperando y lo que ve tu agente",
+            "Ventas en tablero por etapas, con lo que vale cada una",
+            "Un negocio: sus datos editables, su siguiente paso, su actividad y lo relacionado",
+            "Informes: el embudo por origen",
+            "Inicio en el móvil",
+            "Leads en el móvil"
           ]
         }
       },
