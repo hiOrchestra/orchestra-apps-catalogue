@@ -6251,6 +6251,12 @@
         }
       ],
       "changelog": {
+        "0.4.5": [
+          {
+            "es": "Si un cambio que aprobaste (o una pausa por tu tope de pausa) lleva media hora sin aplicarse en Google Ads, o tu agente lo apuntó como aplicado y Google dice lo contrario, te llega un aviso con qué sigue gastando y qué revisar.",
+            "en": "If a change you approved (or a pause by your pause cap) has gone half an hour without being applied in Google Ads, or your agent recorded it as applied and Google says otherwise, you get a notice with what is still spending and what to check."
+          }
+        ],
         "0.4.4": [
           {
             "es": "«Informes» abre con «Semana a semana»: gasto, contactos, clientes, lo que costó cada cliente frente a tu máximo y lo que se hizo en tu cuenta cada semana. Lo calcula el módulo con sus cifras; una semana sin leer entera dice «Sin datos».",
@@ -6476,11 +6482,11 @@
       },
       "whatsNew": [
         {
-          "es": "«Informes» abre con «Semana a semana»: gasto, contactos, clientes, lo que costó cada cliente frente a tu máximo y lo que se hizo en tu cuenta cada semana. Lo calcula el módulo con sus cifras; una semana sin leer entera dice «Sin datos».",
-          "en": "«Reports» opens with «Week by week»: spend, contacts, clients, what each client cost against your maximum and what was done to your account each week. The module works it out from its own figures; a week not wholly read says «No data»."
+          "es": "Si un cambio que aprobaste (o una pausa por tu tope de pausa) lleva media hora sin aplicarse en Google Ads, o tu agente lo apuntó como aplicado y Google dice lo contrario, te llega un aviso con qué sigue gastando y qué revisar.",
+          "en": "If a change you approved (or a pause by your pause cap) has gone half an hour without being applied in Google Ads, or your agent recorded it as applied and Google says otherwise, you get a notice with what is still spending and what to check."
         }
       ],
-      "version": "0.4.4",
+      "version": "0.4.5",
       "tables": [
         "anuncios_settings",
         "anuncios_campaigns",
@@ -6500,9 +6506,9 @@
         "anuncios_datacalls"
       ],
       "package": {
-        "path": "apps/anuncios/anuncios-0.4.4.tgz",
-        "sha256": "b0242067cc3449ad90124314fb567c7556684adb21e62933357ff5cddfe7bd5a",
-        "size": 561732,
+        "path": "apps/anuncios/anuncios-0.4.5.tgz",
+        "sha256": "732a3b82047d5570a46b20fceb4a69864dbb4d2c32ebc4c582ccc42c74643881",
+        "size": 563174,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
