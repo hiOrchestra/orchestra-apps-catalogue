@@ -6139,6 +6139,24 @@
         }
       ],
       "changelog": {
+        "0.3.3": [
+          {
+            "es": "«Medición» habla en palabras, dice qué acción guía las pujas y ofrece el arreglo con «Pídeselo a tu agente» cuando un contacto cuenta dos veces o una visita cuenta como contacto. Sin gasto dice «Sin datos», no «Bien».",
+            "en": "«Measurement» speaks in words, says which action guides bidding and offers the fix with «Ask your agent» when a contact counts twice or a visit counts as a contact. With no spend it says «No data», not «Fine»."
+          },
+          {
+            "es": "Ningún «Error 502»: si Orchestra no responde, la página lo dice en claro. Mientras se lee Google Ads hay un solo «Leyendo…», sin «Lectura antigua».",
+            "en": "No more «Error 502»: when Orchestra does not answer, the page says so plainly. While Google Ads is read there is one «Reading…», no «Old read»."
+          },
+          {
+            "es": "Campaña: las palabras sin clics se pliegan, cada una dice su concordancia, y queda claro que son de los últimos 30 días. «Cómo va»: el punto de hoy con su cifra y «ayer …» en vez de «antes 0,00 €».",
+            "en": "Campaign: keywords with no clicks fold, each says its match type, and it is clear they are of the last 30 days. «Cómo va»: today's point with its figure and «yesterday …» instead of «before €0.00»."
+          },
+          {
+            "es": "«Informes» vacío ofrece activarlo con tu agente; en el móvil, el «Por qué» de cada cambio se lee entero.",
+            "en": "An empty «Reviews» offers turning it on with your agent; on a phone, each change's «Why» reads whole."
+          }
+        ],
         "0.3.2": [
           {
             "es": "El módulo solo lee tu cuenta de Google Ads. Si hoy pasas tu tope, la pausa la aplica tu agente en unos minutos (queda en Historial como «Regla de Ajustes»); los textos lo dicen así.",
@@ -6284,11 +6302,23 @@
       },
       "whatsNew": [
         {
-          "es": "El módulo solo lee tu cuenta de Google Ads. Si hoy pasas tu tope, la pausa la aplica tu agente en unos minutos (queda en Historial como «Regla de Ajustes»); los textos lo dicen así.",
-          "en": "The module only reads your Google Ads account. If today passes your cap, your agent applies the pause within minutes (it stays in History as «A rule in Settings»); the texts say so."
+          "es": "«Medición» habla en palabras, dice qué acción guía las pujas y ofrece el arreglo con «Pídeselo a tu agente» cuando un contacto cuenta dos veces o una visita cuenta como contacto. Sin gasto dice «Sin datos», no «Bien».",
+          "en": "«Measurement» speaks in words, says which action guides bidding and offers the fix with «Ask your agent» when a contact counts twice or a visit counts as a contact. With no spend it says «No data», not «Fine»."
+        },
+        {
+          "es": "Ningún «Error 502»: si Orchestra no responde, la página lo dice en claro. Mientras se lee Google Ads hay un solo «Leyendo…», sin «Lectura antigua».",
+          "en": "No more «Error 502»: when Orchestra does not answer, the page says so plainly. While Google Ads is read there is one «Reading…», no «Old read»."
+        },
+        {
+          "es": "Campaña: las palabras sin clics se pliegan, cada una dice su concordancia, y queda claro que son de los últimos 30 días. «Cómo va»: el punto de hoy con su cifra y «ayer …» en vez de «antes 0,00 €».",
+          "en": "Campaign: keywords with no clicks fold, each says its match type, and it is clear they are of the last 30 days. «Cómo va»: today's point with its figure and «yesterday …» instead of «before €0.00»."
+        },
+        {
+          "es": "«Informes» vacío ofrece activarlo con tu agente; en el móvil, el «Por qué» de cada cambio se lee entero.",
+          "en": "An empty «Reviews» offers turning it on with your agent; on a phone, each change's «Why» reads whole."
         }
       ],
-      "version": "0.3.2",
+      "version": "0.3.3",
       "tables": [
         "anuncios_settings",
         "anuncios_campaigns",
@@ -6306,9 +6336,9 @@
         "anuncios_conversions"
       ],
       "package": {
-        "path": "apps/anuncios/anuncios-0.3.2.tgz",
-        "sha256": "e9be0197398a97640e5b19a9d14397f276c51240d0a758edb5286f64b080a432",
-        "size": 525822,
+        "path": "apps/anuncios/anuncios-0.3.3.tgz",
+        "sha256": "deee8ab7a9590e2f42ae9dd2223267ff0cbf72d472e7e2de8ddd1fa47899afc4",
+        "size": 526264,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
