@@ -501,6 +501,12 @@
         }
       ],
       "changelog": {
+        "0.9.2": [
+          {
+            "es": "Al abrir un lead, su panel ocupa toda la altura y se desplaza entero; sus botones quedan arriba. Lo que lee tu agente dice qué propone («Encaja con lo que vendes», con la venta que propone) y su botón lo hace; «Descartar lead» y «Descartar la respuesta» ya no se confunden. Menos adornos: sin líneas de datos separadas por puntos.",
+            "en": "Opening a lead, its panel takes the whole height and scrolls to the end; its buttons stay at the top. What your agent reads says what it suggests (“Fits what you sell”, with the deal it suggests) and its button does it; “Discard lead” and “Dismiss the reply” are no longer confused. Less decoration: no lines of facts strung with dots."
+          }
+        ],
         "0.9.1": [
           {
             "es": "Los contactos que llegan del formulario de tu web desde su servidor ya no se cortan a cinco por minuto: el límite es el de la entrada (30 por minuto).",
@@ -750,11 +756,11 @@
       },
       "whatsNew": [
         {
-          "es": "Los contactos que llegan del formulario de tu web desde su servidor ya no se cortan a cinco por minuto: el límite es el de la entrada (30 por minuto).",
-          "en": "Contacts your website's server sends from its form are no longer cut at five a minute: the limit is the door's own (30 a minute)."
+          "es": "Al abrir un lead, su panel ocupa toda la altura y se desplaza entero; sus botones quedan arriba. Lo que lee tu agente dice qué propone («Encaja con lo que vendes», con la venta que propone) y su botón lo hace; «Descartar lead» y «Descartar la respuesta» ya no se confunden. Menos adornos: sin líneas de datos separadas por puntos.",
+          "en": "Opening a lead, its panel takes the whole height and scrolls to the end; its buttons stay at the top. What your agent reads says what it suggests (“Fits what you sell”, with the deal it suggests) and its button does it; “Discard lead” and “Dismiss the reply” are no longer confused. Less decoration: no lines of facts strung with dots."
         }
       ],
-      "version": "0.9.1",
+      "version": "0.9.2",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -772,9 +778,9 @@
         "crm_intake"
       ],
       "package": {
-        "path": "apps/crm/crm-0.9.1.tgz",
-        "sha256": "e10f1190f324ad3986aa5ad753307ed0b06a5f8f3302a358510fc81b843a4e83",
-        "size": 853379,
+        "path": "apps/crm/crm-0.9.2.tgz",
+        "sha256": "84c68d22bf105cffed8a95c133d462c7a5b04f8b7f2d28b36e0b96344cd19af5",
+        "size": 854708,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
