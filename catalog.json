@@ -6069,6 +6069,32 @@
         }
       ],
       "changelog": {
+        "0.3.1": [
+          {
+            "es": "Abrir una campaña abre su página (antes llevaba a «Cómo va»): sus cifras, palabras clave, lo que buscó la gente y sus cambios.",
+            "en": "Opening a campaign opens its page (it used to land on «Cómo va»): its figures, keywords, what people searched and its changes."
+          },
+          {
+            "es": "«Búsquedas › Por revisar» respeta tu mínimo de Ajustes y lo dice encima de la tabla. Puedes marcar varias y excluirlas de una vez, buscar una, y ver quién excluyó cada una y cuándo.",
+            "en": "«Searches › To review» follows your minimum in Settings and says so above the table. You can tick several and exclude them at once, find one, and see who excluded each and when."
+          },
+          {
+            "es": "«Ritmo del plan» dibuja lo gastado desde el primer día, marca hoy y la previsión; con menos de 3 días no da ritmo ni previsión.",
+            "en": "«Plan pacing» draws the spend from the first day, marks today and the forecast; with fewer than 3 days it gives no pace or forecast."
+          },
+          {
+            "es": "Palabras llanas: «Veces visto», «Coste por clic», «Excluir búsqueda»… y «Qué significa cada cosa» plegado bajo cada tabla.",
+            "en": "Plain words: «Times seen», «Cost per click», «Exclude search»… and «What each thing means» folded under each table."
+          },
+          {
+            "es": "«Cómo va»: ocho cifras iguales con las de los mismos días anteriores, un solo aviso por periodo, y avisa si tu tope y tu presupuesto total no cuadran.",
+            "en": "«Cómo va»: eight like figures with those of the same days before, one notice per period, and it tells you when your cap and total budget do not add up."
+          },
+          {
+            "es": "«Cambios»: lo último arriba, textos completos, quién aprobó o descartó. «Campañas»: nombre entero, total de la cuenta y todas las cifras en el móvil.",
+            "en": "«Changes»: newest first, whole texts, who approved or dismissed. «Campaigns»: whole name, account total and every figure on a phone."
+          }
+        ],
         "0.3.0": [
           {
             "es": "«Clientes»: de cada clic a cada cliente, por campaña, servicio y búsqueda, con lo que costó cada contacto cualificado y cada cliente. Cada fila abre el contacto en el CRM.",
@@ -6182,31 +6208,31 @@
       },
       "whatsNew": [
         {
-          "es": "«Clientes»: de cada clic a cada cliente, por campaña, servicio y búsqueda, con lo que costó cada contacto cualificado y cada cliente. Cada fila abre el contacto en el CRM.",
-          "en": "«Clientes»: from each click to each client, by campaign, service and search, with what each qualified contact and each client cost. Each row opens the contact in the CRM."
+          "es": "Abrir una campaña abre su página (antes llevaba a «Cómo va»): sus cifras, palabras clave, lo que buscó la gente y sus cambios.",
+          "en": "Opening a campaign opens its page (it used to land on «Cómo va»): its figures, keywords, what people searched and its changes."
         },
         {
-          "es": "Vigila cada hora: si hoy pasas de la cifra que pongas en Ajustes («Pausar si hoy se pasa de»), pausa las campañas y te avisa con las cifras. También avisa de un gasto fuera de lo normal y de cambios hechos fuera de Orchestra, incluidos los que Google aplica solo.",
-          "en": "It watches every hour: if today passes the figure you set in Settings («Pause if today goes over») it pauses the campaigns and tells you with the figures. It also tells you of unusual spend and of changes made outside Orchestra, including those Google applies on its own."
+          "es": "«Búsquedas › Por revisar» respeta tu mínimo de Ajustes y lo dice encima de la tabla. Puedes marcar varias y excluirlas de una vez, buscar una, y ver quién excluyó cada una y cuándo.",
+          "en": "«Searches › To review» follows your minimum in Settings and says so above the table. You can tick several and exclude them at once, find one, and see who excluded each and when."
         },
         {
-          "es": "Las negativas traen sus datos (clics, gasto, contactos y clientes de esa búsqueda) y sus variantes en español: con y sin acento, singular y plural.",
-          "en": "Negatives carry their evidence (clicks, spend, contacts and clients of that search) and their Spanish variants: with and without accents, singular and plural."
+          "es": "«Ritmo del plan» dibuja lo gastado desde el primer día, marca hoy y la previsión; con menos de 3 días no da ritmo ni previsión.",
+          "en": "«Plan pacing» draws the spend from the first day, marks today and the forecast; with fewer than 3 days it gives no pace or forecast."
         },
         {
-          "es": "«Informes»: cada lunes, qué pasó, cuánto costó cada cliente y de tres a cinco propuestas que apruebas de una vez.",
-          "en": "«Informes»: every Monday, what happened, what each client cost and three to five proposals you approve in one go."
+          "es": "Palabras llanas: «Veces visto», «Coste por clic», «Excluir búsqueda»… y «Qué significa cada cosa» plegado bajo cada tabla.",
+          "en": "Plain words: «Times seen», «Cost per click», «Exclude search»… and «What each thing means» folded under each table."
         },
         {
-          "es": "«Medición»: qué cuenta Google como conversión, si los contactos de la web se cuentan y si llevan su clic y su consentimiento. «Historial»: todo lo que cambió en la cuenta y quién lo hizo.",
-          "en": "«Medición»: what Google counts as a conversion, whether the website's contacts are counted and carry their click and consent. «Historial»: everything that changed in the account and who did it."
+          "es": "«Cómo va»: ocho cifras iguales con las de los mismos días anteriores, un solo aviso por periodo, y avisa si tu tope y tu presupuesto total no cuadran.",
+          "en": "«Cómo va»: eight like figures with those of the same days before, one notice per period, and it tells you when your cap and total budget do not add up."
         },
         {
-          "es": "Pide un permiso nuevo: pausar campañas. Lee tus anuncios; solo los pausa si hoy pasan tu tope, y te dice por qué. Un administrador lo permite en Ajustes › Conexiones; sin él, la pausa la aplica tu agente unos minutos después.",
-          "en": "It asks for one new permission: pausing campaigns. It reads your ads; it only pauses them if today they pass your cap, and tells you why. An admin permits it in Settings › Connections; without it, your agent applies the pause a few minutes later."
+          "es": "«Cambios»: lo último arriba, textos completos, quién aprobó o descartó. «Campañas»: nombre entero, total de la cuenta y todas las cifras en el móvil.",
+          "en": "«Changes»: newest first, whole texts, who approved or dismissed. «Campaigns»: whole name, account total and every figure on a phone."
         }
       ],
-      "version": "0.3.0",
+      "version": "0.3.1",
       "tables": [
         "anuncios_settings",
         "anuncios_campaigns",
@@ -6224,9 +6250,9 @@
         "anuncios_conversions"
       ],
       "package": {
-        "path": "apps/anuncios/anuncios-0.3.0.tgz",
-        "sha256": "184b473c41eebd45b489ea2c1b953d74fb67cfdaee13c80ecd1186b1f482063e",
-        "size": 514930,
+        "path": "apps/anuncios/anuncios-0.3.1.tgz",
+        "sha256": "8da488027ae040367220a01d37f54b1eaf22bb1b16d054a6dee6a48e6abece15",
+        "size": 522707,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
@@ -6235,7 +6261,7 @@
             "id": "googleads",
             "integration": "googleads",
             "optional": true,
-            "why": "Opcional al instalar: el módulo lee Google Ads con la cuenta conectada del agente del equipo, una vez que un administrador lo permite en Ajustes › Conexiones; si el equipo tiene varias, se elige allí. Lee tus anuncios; solo los pausa si hoy pasan tu tope, y te dice por qué. El agente aplica con ella los cambios que una persona aprueba."
+            "why": "Lee tus anuncios; solo los pausa si hoy pasan tu tope, y te dice por qué. Tu agente aplica con esta cuenta los cambios que apruebas."
           }
         ],
         "variables": [],
