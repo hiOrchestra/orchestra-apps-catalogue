@@ -5105,6 +5105,44 @@
         }
       ],
       "changelog": {
+        "1.15.0": [
+          {
+            "es": "Las cifras de Google son las mismas en «Resumen» y en «Tu web», con su periodo dicho («24 oct – 20 nov») y comparadas con el periodo anterior. El diagnóstico ya no dice que solo apareces por tu nombre cuando tus objetivos ya tienen posición.",
+            "en": "Google's figures are the same in «Resumen» and «Tu web», with their period said and compared with the one before. The diagnosis no longer says you only show for your name when your goals already have a position."
+          },
+          {
+            "es": "Cada posición lleva su fecha y cuánto ha cambiado desde la lectura anterior. «Subiendo» solo cuando la última lectura mejora la anterior. Un objetivo aprobado sin ninguna acción dice «Sin acciones», no «En marcha».",
+            "en": "Every position carries its date and how much it changed since the reading before. «Subiendo» only when the last reading beats the previous one. An approved goal with no action says «Sin acciones», not «En marcha»."
+          },
+          {
+            "es": "«Objetivos» y «Descubrir» son tablas que se ordenan: búsquedas al mes, posición con su variación, dificultad y si se puede ganar. En «Descubrir» se marcan varias para convertirlas, medirlas o descartarlas de una vez, y solo hay búsquedas reales; lo que publica tu competencia está en «Competencia».",
+            "en": "«Objetivos» and «Descubrir» are sortable tables: monthly searches, position with its change, difficulty and whether it can be won. In «Descubrir» you select several to convert, measure or discard at once, and it only lists real searches; what competitors publish is in «Competencia»."
+          },
+          {
+            "es": "La página de un objetivo: un solo «Añadir acción», «Descartar» aparte al pie, quién lo aprobó con su nombre y su foto, la leyenda de colores de quién sale en Google y una gráfica con su eje explicado.",
+            "en": "A goal's page: one «Añadir acción», «Descartar» apart at the foot, who approved it by name and photo, the colour legend of who ranks in Google and a chart with its axis explained."
+          },
+          {
+            "es": "«Competencia»: tus competidores se abren y se quitan desde ahí, y las webs propuestas caben en una tabla con la decisión en cada fila. «Tu web»: un solo «Actualizar todo».",
+            "en": "«Competencia»: your competitors open and are removed from there, and the proposed sites fit in one table with the decision on each row. «Tu web»: a single «Actualizar todo»."
+          },
+          {
+            "es": "«Búsqueda con IA»: el titular y la cifra cuentan lo mismo («Apareces en 3 de 7 preguntas con respuesta») y se compara con la revisión anterior.",
+            "en": "«Búsqueda con IA»: the headline and the figure count the same thing and it is compared with the previous review."
+          },
+          {
+            "es": "Sin nombres de proveedores ni palabras en inglés en las pantallas, cada cifra explicada en «Cómo leer estas cifras», y los costes en euros en un solo sitio: «Tu web» → «Coste de los datos», que dice quién los paga y el cambio usado (el proveedor factura en dólares).",
+            "en": "No provider names or English words on screen, each figure explained in «Cómo leer estas cifras», and costs in euros in one place: «Tu web» → «Coste de los datos», which says who pays and the exchange rate used (the provider bills in dollars)."
+          },
+          {
+            "es": "Ajustes: país e idioma se eligen una vez de una lista, los valores por defecto vienen ya puestos y los límites dicen lo que hay. En «Tu web», «Configurarlo hablando con tu agente» tiene una pregunta lista por cada grupo de ajustes.",
+            "en": "Settings: country and language are chosen once from a list, defaults come filled in and limits say what there is. In «Tu web», «Configurarlo hablando con tu agente» has a ready question per group of settings."
+          },
+          {
+            "es": "Cada sitio lleva por título su nombre. En el móvil, el nombre del sitio sale una vez, las filas de objetivos caben en dos líneas con su posición y «Ajustes» está en el selector.",
+            "en": "Every place is titled by its name. On a phone the place's name shows once, goal rows fit in two lines with their position and «Ajustes» is in the selector."
+          }
+        ],
         "1.14.0": [
           {
             "es": "Qué cuenta de Search Console usa el módulo se elige en un solo sitio, Ajustes › Conexiones, como en los demás módulos. En «Tu web» solo eliges qué sitio de esa cuenta se lee, de una lista (si la cuenta tiene uno solo, sale elegido). Si ya habías elegido una cuenta aquí, se pasa sola a Conexiones.",
@@ -5504,11 +5542,43 @@
       },
       "whatsNew": [
         {
-          "es": "Qué cuenta de Search Console usa el módulo se elige en un solo sitio, Ajustes › Conexiones, como en los demás módulos. En «Tu web» solo eliges qué sitio de esa cuenta se lee, de una lista (si la cuenta tiene uno solo, sale elegido). Si ya habías elegido una cuenta aquí, se pasa sola a Conexiones.",
-          "en": "Which Search Console account the module uses is chosen in one place, Settings › Connections, as in every other module. In «Tu web» you only choose which site of that account is read, from a list (with only one, it comes chosen). If you had chosen an account here, it moves to Connections by itself."
+          "es": "Las cifras de Google son las mismas en «Resumen» y en «Tu web», con su periodo dicho («24 oct – 20 nov») y comparadas con el periodo anterior. El diagnóstico ya no dice que solo apareces por tu nombre cuando tus objetivos ya tienen posición.",
+          "en": "Google's figures are the same in «Resumen» and «Tu web», with their period said and compared with the one before. The diagnosis no longer says you only show for your name when your goals already have a position."
+        },
+        {
+          "es": "Cada posición lleva su fecha y cuánto ha cambiado desde la lectura anterior. «Subiendo» solo cuando la última lectura mejora la anterior. Un objetivo aprobado sin ninguna acción dice «Sin acciones», no «En marcha».",
+          "en": "Every position carries its date and how much it changed since the reading before. «Subiendo» only when the last reading beats the previous one. An approved goal with no action says «Sin acciones», not «En marcha»."
+        },
+        {
+          "es": "«Objetivos» y «Descubrir» son tablas que se ordenan: búsquedas al mes, posición con su variación, dificultad y si se puede ganar. En «Descubrir» se marcan varias para convertirlas, medirlas o descartarlas de una vez, y solo hay búsquedas reales; lo que publica tu competencia está en «Competencia».",
+          "en": "«Objetivos» and «Descubrir» are sortable tables: monthly searches, position with its change, difficulty and whether it can be won. In «Descubrir» you select several to convert, measure or discard at once, and it only lists real searches; what competitors publish is in «Competencia»."
+        },
+        {
+          "es": "La página de un objetivo: un solo «Añadir acción», «Descartar» aparte al pie, quién lo aprobó con su nombre y su foto, la leyenda de colores de quién sale en Google y una gráfica con su eje explicado.",
+          "en": "A goal's page: one «Añadir acción», «Descartar» apart at the foot, who approved it by name and photo, the colour legend of who ranks in Google and a chart with its axis explained."
+        },
+        {
+          "es": "«Competencia»: tus competidores se abren y se quitan desde ahí, y las webs propuestas caben en una tabla con la decisión en cada fila. «Tu web»: un solo «Actualizar todo».",
+          "en": "«Competencia»: your competitors open and are removed from there, and the proposed sites fit in one table with the decision on each row. «Tu web»: a single «Actualizar todo»."
+        },
+        {
+          "es": "«Búsqueda con IA»: el titular y la cifra cuentan lo mismo («Apareces en 3 de 7 preguntas con respuesta») y se compara con la revisión anterior.",
+          "en": "«Búsqueda con IA»: the headline and the figure count the same thing and it is compared with the previous review."
+        },
+        {
+          "es": "Sin nombres de proveedores ni palabras en inglés en las pantallas, cada cifra explicada en «Cómo leer estas cifras», y los costes en euros en un solo sitio: «Tu web» → «Coste de los datos», que dice quién los paga y el cambio usado (el proveedor factura en dólares).",
+          "en": "No provider names or English words on screen, each figure explained in «Cómo leer estas cifras», and costs in euros in one place: «Tu web» → «Coste de los datos», which says who pays and the exchange rate used (the provider bills in dollars)."
+        },
+        {
+          "es": "Ajustes: país e idioma se eligen una vez de una lista, los valores por defecto vienen ya puestos y los límites dicen lo que hay. En «Tu web», «Configurarlo hablando con tu agente» tiene una pregunta lista por cada grupo de ajustes.",
+          "en": "Settings: country and language are chosen once from a list, defaults come filled in and limits say what there is. In «Tu web», «Configurarlo hablando con tu agente» has a ready question per group of settings."
+        },
+        {
+          "es": "Cada sitio lleva por título su nombre. En el móvil, el nombre del sitio sale una vez, las filas de objetivos caben en dos líneas con su posición y «Ajustes» está en el selector.",
+          "en": "Every place is titled by its name. On a phone the place's name shows once, goal rows fit in two lines with their position and «Ajustes» is in the selector."
         }
       ],
-      "version": "1.14.0",
+      "version": "1.15.0",
       "tables": [
         "oportunidadesseo_oportunidades",
         "oportunidadesseo_acciones",
@@ -5529,9 +5599,9 @@
         "oportunidadesseo_cache"
       ],
       "package": {
-        "path": "apps/oportunidadesseo/oportunidadesseo-1.14.0.tgz",
-        "sha256": "f06573ed21195e4a5d452be443932a65804ca9c297c6727e222af0ad6dedb761",
-        "size": 656701,
+        "path": "apps/oportunidadesseo/oportunidadesseo-1.15.0.tgz",
+        "sha256": "5b8954695db57a41461ac172f4cc1c7d170b063b8b98c09589239b2e895462ab",
+        "size": 661504,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
