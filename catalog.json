@@ -6729,7 +6729,7 @@
       "summary": "Your social networks run from your business: a calendar your agent prepares, posts in your voice that you approve, and the contacts each one brings.",
       "promise": "Your agent prepares the month from what you sell and publish; you say yes. Nothing reaches a network without your approval, and it starts in rehearsal.",
       "like": "Buffer, with a social media manager",
-      "description": "Your agent proposes your voice and three to five themes from your website, your services and your articles. From them it prepares the calendar: each post with its text for its network, when it goes out and why it exists. You approve, ask for another version with a note, or change the words yourself. At its time, your agent publishes what the network allows (Instagram, Facebook pages, LinkedIn, YouTube) and leaves ready what must be uploaded by hand (TikTok, X). Your agent makes each post's picture and puts it on the post for you to see; ask for another with a note. Comments on your posts are read every hour and arrive in «Respuestas» with a proposed reply: only what you approve is sent. Every link carries a mark, so the CRM contacts that came from a post are counted for that post. Each morning the module reads followers and each post's figures; a figure it could not read says «Sin leer», never zero. It starts in rehearsal: nothing reaches your networks until you turn it off.",
+      "description": "Your agent proposes your voice and three to five themes from your website, your services and your articles. From them it prepares the calendar: each post with its text for its network, when it goes out and why it exists. You approve, ask for another version with a note, or change the words yourself. At its time, your agent publishes what the network allows (Instagram, Facebook pages, LinkedIn, YouTube) and leaves ready what must be uploaded by hand (TikTok, X). Your agent makes each post's picture and puts it on the post for you to see; ask for another with a note. It also makes short videos (Reels, Shorts) from an idea: you approve the script first, then watch the video on the post. Comments on your posts are read every hour and arrive in «Respuestas» with a proposed reply: only what you approve is sent. Every link carries a mark, so the CRM contacts that came from a post are counted for that post. Each morning the module reads followers and each post's figures; a figure it could not read says «Sin leer», never zero. It starts in rehearsal: nothing reaches your networks until you turn it off.",
       "brief": {
         "user": "Whoever looks after the company's social networks",
         "frequency": "Twice a week",
@@ -6842,6 +6842,16 @@
         }
       ],
       "changelog": {
+        "0.3.0": [
+          {
+            "es": "Vídeos cortos (Reels, Shorts): pídele a tu agente un vídeo a partir de una idea. Primero te enseña el guion; cuando lo apruebas, lo monta con subtítulos, música y sonido, y lo ves en la publicación antes de aprobarla.",
+            "en": "Short videos (Reels, Shorts): ask your agent for a video from an idea. It shows you the script first; once you approve it, it makes the video with captions, music and sound, and you watch it on the post before approving."
+          },
+          {
+            "es": "«Otro guion» y «Otro vídeo» con una nota, o escribe tú el guion. Una idea para varias redes es un solo guion y un solo vídeo. Solo usa material real de tu negocio.",
+            "en": "«Another script» and «Another video» with a note, or write the script yourself. One idea for several networks is one script and one video. Only your business's real material is used."
+          }
+        ],
         "0.2.2": [
           {
             "es": "Si la imagen de una publicación tarda, la pantalla lo dice y te deja pedírsela de nuevo a tu agente o poner una tuya, en vez de «la está haciendo» sin fin.",
@@ -6885,11 +6895,15 @@
       },
       "whatsNew": [
         {
-          "es": "Si la imagen de una publicación tarda, la pantalla lo dice y te deja pedírsela de nuevo a tu agente o poner una tuya, en vez de «la está haciendo» sin fin.",
-          "en": "If a post's picture takes long, the screen says so and lets you ask your agent again or add your own, instead of an endless «making it»."
+          "es": "Vídeos cortos (Reels, Shorts): pídele a tu agente un vídeo a partir de una idea. Primero te enseña el guion; cuando lo apruebas, lo monta con subtítulos, música y sonido, y lo ves en la publicación antes de aprobarla.",
+          "en": "Short videos (Reels, Shorts): ask your agent for a video from an idea. It shows you the script first; once you approve it, it makes the video with captions, music and sound, and you watch it on the post before approving."
+        },
+        {
+          "es": "«Otro guion» y «Otro vídeo» con una nota, o escribe tú el guion. Una idea para varias redes es un solo guion y un solo vídeo. Solo usa material real de tu negocio.",
+          "en": "«Another script» and «Another video» with a note, or write the script yourself. One idea for several networks is one script and one video. Only your business's real material is used."
         }
       ],
-      "version": "0.2.2",
+      "version": "0.3.0",
       "tables": [
         "redes_settings",
         "redes_accounts",
@@ -6899,13 +6913,14 @@
         "redes_events",
         "redes_days",
         "redes_pictures",
+        "redes_videos",
         "redes_replies",
         "redes_reports"
       ],
       "package": {
-        "path": "apps/redes/redes-0.2.2.tgz",
-        "sha256": "eed56673fdd610fbc094e10290ef732b6e9628b0b53b8ce4864f79927402e24a",
-        "size": 406990,
+        "path": "apps/redes/redes-0.3.0.tgz",
+        "sha256": "b2bc8822ae74164453bd253d776611dbde84a979aa2c509960feab19acd237c2",
+        "size": 420748,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
@@ -6947,7 +6962,7 @@
           "category": "Marketing",
           "summary": "Tus redes llevadas desde tu negocio: un calendario que prepara tu agente, publicaciones con vuestra voz que apruebas tú, y los contactos que trae cada una.",
           "promise": "Tu agente prepara el mes a partir de lo que vendes y publicas; tú dices que sí. Nada llega a una red sin tu aprobación, y empieza en modo ensayo.",
-          "description": "Tu agente propone vuestra voz y de tres a cinco temas a partir de tu web, tus servicios y tus artículos. Con ellos prepara el calendario: cada publicación con su texto para su red, cuándo sale y por qué existe. Tú apruebas, pides otra versión con una nota o cambias las palabras. A su hora, tu agente publica lo que la red permite (Instagram, páginas de Facebook, LinkedIn, YouTube) y deja listo lo que hay que subir a mano (TikTok, X). Tu agente hace la imagen de cada publicación y la deja puesta para que la veas; pídele otra con una nota. Los comentarios de tus publicaciones se leen cada hora y llegan a «Respuestas» con una respuesta propuesta: solo se envía lo que apruebas. Cada enlace lleva una marca, así que los contactos del CRM que llegaron desde una publicación se cuentan en ella. Cada mañana se leen los seguidores y las cifras de cada publicación; una cifra que no se pudo leer dice «Sin leer», nunca cero. Empieza en modo ensayo: nada llega a tus redes hasta que lo apagas.",
+          "description": "Tu agente propone vuestra voz y de tres a cinco temas a partir de tu web, tus servicios y tus artículos. Con ellos prepara el calendario: cada publicación con su texto para su red, cuándo sale y por qué existe. Tú apruebas, pides otra versión con una nota o cambias las palabras. A su hora, tu agente publica lo que la red permite (Instagram, páginas de Facebook, LinkedIn, YouTube) y deja listo lo que hay que subir a mano (TikTok, X). Tu agente hace la imagen de cada publicación y la deja puesta para que la veas; pídele otra con una nota. También hace vídeos cortos (Reels, Shorts) a partir de una idea: primero apruebas el guion y luego ves el vídeo en la publicación. Los comentarios de tus publicaciones se leen cada hora y llegan a «Respuestas» con una respuesta propuesta: solo se envía lo que apruebas. Cada enlace lleva una marca, así que los contactos del CRM que llegaron desde una publicación se cuentan en ella. Cada mañana se leen los seguidores y las cifras de cada publicación; una cifra que no se pudo leer dice «Sin leer», nunca cero. Empieza en modo ensayo: nada llega a tus redes hasta que lo apagas.",
           "brief": {
             "user": "Quien lleva las redes sociales de la empresa",
             "frequency": "Dos veces por semana",
