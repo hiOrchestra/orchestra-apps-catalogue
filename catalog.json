@@ -6791,6 +6791,16 @@
         }
       ],
       "changelog": {
+        "0.2.1": [
+          {
+            "es": "Recién instalado, «Cómo va» empieza con una sola petición a tu agente que lo deja todo preparado, y tus servicios y artículos aparecen en «Ideas» al momento.",
+            "en": "Just installed, «Cómo va» starts with one request to your agent that sets everything up, and your services and articles show in «Ideas» at once."
+          },
+          {
+            "es": "Una publicación que escribe tu agente ya llega con fecha (la siguiente hora libre), lista para aprobar. «Cifras leídas» solo aparece cuando de verdad se leyó una cuenta.",
+            "en": "A post your agent writes now arrives with a date (the next free time), ready to approve. «Figures read» only shows when an account was really read."
+          }
+        ],
         "0.2.0": [
           {
             "es": "Las imágenes las hace tu agente: cada publicación con imagen llega con ella puesta, la ves antes de aprobar y puedes pedir «Otra imagen» con una nota. También puedes poner una tuya.",
@@ -6818,19 +6828,15 @@
       },
       "whatsNew": [
         {
-          "es": "Las imágenes las hace tu agente: cada publicación con imagen llega con ella puesta, la ves antes de aprobar y puedes pedir «Otra imagen» con una nota. También puedes poner una tuya.",
-          "en": "Your agent makes the pictures: each picture post arrives with it attached, you see it before approving and can ask for «Another picture» with a note. You can also use your own."
+          "es": "Recién instalado, «Cómo va» empieza con una sola petición a tu agente que lo deja todo preparado, y tus servicios y artículos aparecen en «Ideas» al momento.",
+          "en": "Just installed, «Cómo va» starts with one request to your agent that sets everything up, and your services and articles show in «Ideas» at once."
         },
         {
-          "es": "Nuevo lugar «Respuestas»: los comentarios de tus publicaciones en Instagram, Facebook y YouTube se leen cada hora y tu agente propone la respuesta. Tú apruebas, la cambias o dices que no hace falta; en modo ensayo no se envía nada.",
-          "en": "New place «Respuestas»: comments on your Instagram, Facebook and YouTube posts are read every hour and your agent proposes the reply. You approve, change it or say there is no need; in rehearsal nothing is sent."
-        },
-        {
-          "es": "Las cifras se leen como cada red las da hoy: de una publicación de LinkedIn y de los clics de Facebook no hay cifra, y lo dice («Sin leer») en vez de mostrar otra.",
-          "en": "Figures are read as each network gives them today: a LinkedIn post and Facebook clicks have no figure, and it says so («Sin leer») instead of showing another."
+          "es": "Una publicación que escribe tu agente ya llega con fecha (la siguiente hora libre), lista para aprobar. «Cifras leídas» solo aparece cuando de verdad se leyó una cuenta.",
+          "en": "A post your agent writes now arrives with a date (the next free time), ready to approve. «Figures read» only shows when an account was really read."
         }
       ],
-      "version": "0.2.0",
+      "version": "0.2.1",
       "tables": [
         "redes_settings",
         "redes_accounts",
@@ -6844,9 +6850,9 @@
         "redes_reports"
       ],
       "package": {
-        "path": "apps/redes/redes-0.2.0.tgz",
-        "sha256": "7155bb73ca428f70c2ddb889e7b91f9399c6c35a10428716ee7479ac8954c8aa",
-        "size": 405555,
+        "path": "apps/redes/redes-0.2.1.tgz",
+        "sha256": "32f9e6f94178aa08b3cb74271bb7f632a1edd1d490e704e3419f65b039e33544",
+        "size": 406789,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
