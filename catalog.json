@@ -508,6 +508,12 @@
         }
       ],
       "changelog": {
+        "0.10.3": [
+          {
+            "es": "En una propuesta, la vuelta a su venta es un enlace corto con el nombre del cliente.",
+            "en": "On a proposal, the way back to its sale is a short link with the client's name."
+          }
+        ],
         "0.10.2": [
           {
             "es": "En Ajustes › Propuestas las tipografías se eligen de una lista, cada una con su propia letra, y el color de tu marca con un selector de color. Si la tuya no está, escribes su nombre.",
@@ -803,19 +809,11 @@
       },
       "whatsNew": [
         {
-          "es": "En Ajustes › Propuestas las tipografías se eligen de una lista, cada una con su propia letra, y el color de tu marca con un selector de color. Si la tuya no está, escribes su nombre.",
-          "en": "In Settings › Proposals the typefaces are picked from a list, each shown in its own face, and your brand colour with a colour picker. If yours is not there, type its name."
-        },
-        {
-          "es": "Lo que tu agente no pudo saber para una propuesta te lo pregunta en tu idioma y por nombres, y lo respondes ahí mismo: él lo usa en la propuesta. Mientras quede algo por responder, la propuesta te lo recuerda antes de enviarla.",
-          "en": "What your agent could not find out for a proposal it asks you in your language and by names, and you answer right there: it uses it in the proposal. While something is unanswered, the proposal reminds you before you send it."
-        },
-        {
-          "es": "La vista de la propuesta se abre por arriba y ocupa su columna, y cada vez que generas el PDF se actualiza el mismo archivo en Archivos en vez de crear copias.",
-          "en": "The proposal's preview opens at the top and fills its column, and generating the PDF again updates the same file in Files instead of making copies."
+          "es": "En una propuesta, la vuelta a su venta es un enlace corto con el nombre del cliente.",
+          "en": "On a proposal, the way back to its sale is a short link with the client's name."
         }
       ],
-      "version": "0.10.2",
+      "version": "0.10.3",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -833,9 +831,9 @@
         "crm_intake"
       ],
       "package": {
-        "path": "apps/crm/crm-0.10.2.tgz",
-        "sha256": "8b4e4323e283b39d954ac4277caa0f0d25b5e2236a031aca3a703325efea0791",
-        "size": 871385,
+        "path": "apps/crm/crm-0.10.3.tgz",
+        "sha256": "0af59455ab592cde262f74467224b25bd179c9f9828ed3389c1d401ff894c70d",
+        "size": 871372,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
