@@ -559,6 +559,16 @@
         "Marketing"
       ],
       "changelog": {
+        "0.17.0": [
+          {
+            "es": "Un lead que encaja llega ya con su primera respuesta escrita, lista para que la apruebes: tu agente la escribe al leerlo, no después.",
+            "en": "A lead that fits now arrives with its first reply written, ready for your approval: your agent writes it as it reads the lead, not later."
+          },
+          {
+            "es": "En cada venta abierta, «Pídeselo a tu agente»: escribir el seguimiento, preparar la llamada o hacer la propuesta, con un botón cada uno.",
+            "en": "On every open deal, “Ask your agent”: write the follow-up, prepare the call or make the proposal, one button each."
+          }
+        ],
         "0.16.0": [
           {
             "es": "«Ventas» es ahora «Oportunidades»: un solo tablero desde el primer contacto. Los leads por responder son su primera columna; arrastra uno a una etapa y se le abre la venta.",
@@ -1098,15 +1108,15 @@
       },
       "whatsNew": [
         {
-          "es": "«Ventas» es ahora «Oportunidades»: un solo tablero desde el primer contacto. Los leads por responder son su primera columna; arrastra uno a una etapa y se le abre la venta.",
-          "en": "“Deals” is now “Opportunities”: one board from the first contact. The leads to answer are its first column; drag one onto a stage and its deal opens."
+          "es": "Un lead que encaja llega ya con su primera respuesta escrita, lista para que la apruebes: tu agente la escribe al leerlo, no después.",
+          "en": "A lead that fits now arrives with its first reply written, ready for your approval: your agent writes it as it reads the lead, not later."
         },
         {
-          "es": "Cada tarjeta dice de dónde vino, cuánto encaja según tu agente (en los leads) y «Tu turno» cuando espera algo de ti.",
-          "en": "Each card says where it came from, how well it fits according to your agent (on leads) and “Your turn” when it waits on you."
+          "es": "En cada venta abierta, «Pídeselo a tu agente»: escribir el seguimiento, preparar la llamada o hacer la propuesta, con un botón cada uno.",
+          "en": "On every open deal, “Ask your agent”: write the follow-up, prepare the call or make the proposal, one button each."
         }
       ],
-      "version": "0.16.0",
+      "version": "0.17.0",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -1125,9 +1135,9 @@
         "crm_intake"
       ],
       "package": {
-        "path": "apps/crm/crm-0.16.0.tgz",
-        "sha256": "d3d3b77a695242a138b5737cb8edf55bb069ccb080c555d1e2c4cc1fa9958a76",
-        "size": 928817,
+        "path": "apps/crm/crm-0.17.0.tgz",
+        "sha256": "d91669f1c7aa2f79d7acde8a88189a37a6977a62b0f3f1d2371d493d82922315",
+        "size": 928233,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
