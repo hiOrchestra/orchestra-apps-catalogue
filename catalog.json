@@ -559,6 +559,12 @@
         "Marketing"
       ],
       "changelog": {
+        "0.17.1": [
+          {
+            "es": "En el móvil las cifras ya no se cortan con «…»: su nombre y su detalle ocupan dos líneas si hace falta. Y el eje de «Ganado cada mes» enseña sus importes enteros.",
+            "en": "On a phone the figures are no longer cut with “…”: their name and detail take two lines when needed. And the axis of “Won each month” shows its amounts whole."
+          }
+        ],
         "0.17.0": [
           {
             "es": "Un lead que encaja llega ya con su primera respuesta escrita, lista para que la apruebes: tu agente la escribe al leerlo, no después.",
@@ -1108,15 +1114,11 @@
       },
       "whatsNew": [
         {
-          "es": "Un lead que encaja llega ya con su primera respuesta escrita, lista para que la apruebes: tu agente la escribe al leerlo, no después.",
-          "en": "A lead that fits now arrives with its first reply written, ready for your approval: your agent writes it as it reads the lead, not later."
-        },
-        {
-          "es": "En cada venta abierta, «Pídeselo a tu agente»: escribir el seguimiento, preparar la llamada o hacer la propuesta, con un botón cada uno.",
-          "en": "On every open deal, “Ask your agent”: write the follow-up, prepare the call or make the proposal, one button each."
+          "es": "En el móvil las cifras ya no se cortan con «…»: su nombre y su detalle ocupan dos líneas si hace falta. Y el eje de «Ganado cada mes» enseña sus importes enteros.",
+          "en": "On a phone the figures are no longer cut with “…”: their name and detail take two lines when needed. And the axis of “Won each month” shows its amounts whole."
         }
       ],
-      "version": "0.17.0",
+      "version": "0.17.1",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -1135,9 +1137,9 @@
         "crm_intake"
       ],
       "package": {
-        "path": "apps/crm/crm-0.17.0.tgz",
-        "sha256": "d91669f1c7aa2f79d7acde8a88189a37a6977a62b0f3f1d2371d493d82922315",
-        "size": 928233,
+        "path": "apps/crm/crm-0.17.1.tgz",
+        "sha256": "93f517e9ab7ca798ab3fd461199c51506b9150f8bde076cebdee6aeb8b872b5d",
+        "size": 929906,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
