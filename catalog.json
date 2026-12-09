@@ -6310,6 +6310,16 @@
         }
       ],
       "changelog": {
+        "0.4.6": [
+          {
+            "es": "«Clientes» dice qué ventas ganadas que vinieron de un anuncio se pueden enviar a Google (para que puje por clientes y no solo por contactos), por qué las demás no, y si tu cuenta tiene dónde recibirlas. El módulo sigue sin enviar nada: lo hace el agente de tu equipo con tu aprobación.",
+            "en": "«Clients» says which won sales that came from an ad can be sent to Google (so it bids for clients, not just contacts), why the others cannot, and whether your account has where to receive them. The module still sends nothing: your team's agent does, with your approval."
+          },
+          {
+            "es": "Un aviso de gasto de un día ya pasado habla de ese día («El 9 dic se gastaron…»), llama a cada cifra por su nombre (presupuesto diario, tope de pausa) y solo aconseja poner un tope de pausa si no tienes ninguno. En «Semana a semana», lo que se hizo se lee en una línea.",
+            "en": "A spend notice about a day that is over speaks of that day («On 9 Dec … was spent»), names each figure by its name (daily budget, pause cap) and advises a pause cap only when you have none. In «Week by week», what was done reads on one line."
+          }
+        ],
         "0.4.5": [
           {
             "es": "Si un cambio que aprobaste (o una pausa por tu tope de pausa) lleva media hora sin aplicarse en Google Ads, o tu agente lo apuntó como aplicado y Google dice lo contrario, te llega un aviso con qué sigue gastando y qué revisar.",
@@ -6541,11 +6551,15 @@
       },
       "whatsNew": [
         {
-          "es": "Si un cambio que aprobaste (o una pausa por tu tope de pausa) lleva media hora sin aplicarse en Google Ads, o tu agente lo apuntó como aplicado y Google dice lo contrario, te llega un aviso con qué sigue gastando y qué revisar.",
-          "en": "If a change you approved (or a pause by your pause cap) has gone half an hour without being applied in Google Ads, or your agent recorded it as applied and Google says otherwise, you get a notice with what is still spending and what to check."
+          "es": "«Clientes» dice qué ventas ganadas que vinieron de un anuncio se pueden enviar a Google (para que puje por clientes y no solo por contactos), por qué las demás no, y si tu cuenta tiene dónde recibirlas. El módulo sigue sin enviar nada: lo hace el agente de tu equipo con tu aprobación.",
+          "en": "«Clients» says which won sales that came from an ad can be sent to Google (so it bids for clients, not just contacts), why the others cannot, and whether your account has where to receive them. The module still sends nothing: your team's agent does, with your approval."
+        },
+        {
+          "es": "Un aviso de gasto de un día ya pasado habla de ese día («El 9 dic se gastaron…»), llama a cada cifra por su nombre (presupuesto diario, tope de pausa) y solo aconseja poner un tope de pausa si no tienes ninguno. En «Semana a semana», lo que se hizo se lee en una línea.",
+          "en": "A spend notice about a day that is over speaks of that day («On 9 Dec … was spent»), names each figure by its name (daily budget, pause cap) and advises a pause cap only when you have none. In «Week by week», what was done reads on one line."
         }
       ],
-      "version": "0.4.5",
+      "version": "0.4.6",
       "tables": [
         "anuncios_settings",
         "anuncios_campaigns",
@@ -6565,9 +6579,9 @@
         "anuncios_datacalls"
       ],
       "package": {
-        "path": "apps/anuncios/anuncios-0.4.5.tgz",
-        "sha256": "732a3b82047d5570a46b20fceb4a69864dbb4d2c32ebc4c582ccc42c74643881",
-        "size": 563174,
+        "path": "apps/anuncios/anuncios-0.4.6.tgz",
+        "sha256": "7514be59d95e59430ab5be048ff03da47e2fe59b53ae6ba1c36f26c2c2fbc3ad",
+        "size": 569073,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
