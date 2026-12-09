@@ -6644,7 +6644,7 @@
       "summary": "Your social networks run from your business: a calendar your agent prepares, posts in your voice that you approve, and the contacts each one brings.",
       "promise": "Your agent prepares the month from what you sell and publish; you say yes. Nothing reaches a network without your approval, and it starts in rehearsal.",
       "like": "Buffer, with a social media manager",
-      "description": "Your agent proposes your voice and three to five themes from your website, your services and your articles. From them it prepares the calendar: each post with its text for its network, when it goes out and why it exists. You approve, ask for another version with a note, or change the words yourself. At its time, your agent publishes what the network allows (Instagram, Facebook pages, LinkedIn, YouTube) and leaves ready what must be uploaded by hand (TikTok, X). Every link carries a mark, so the CRM contacts that came from a post are counted for that post. Each morning the module reads followers and each post's figures; a figure it could not read says «Sin leer», never zero. It starts in rehearsal: nothing reaches your networks until you turn it off.",
+      "description": "Your agent proposes your voice and three to five themes from your website, your services and your articles. From them it prepares the calendar: each post with its text for its network, when it goes out and why it exists. You approve, ask for another version with a note, or change the words yourself. At its time, your agent publishes what the network allows (Instagram, Facebook pages, LinkedIn, YouTube) and leaves ready what must be uploaded by hand (TikTok, X). Your agent makes each post's picture and puts it on the post for you to see; ask for another with a note. Comments on your posts are read every hour and arrive in «Respuestas» with a proposed reply: only what you approve is sent. Every link carries a mark, so the CRM contacts that came from a post are counted for that post. Each morning the module reads followers and each post's figures; a figure it could not read says «Sin leer», never zero. It starts in rehearsal: nothing reaches your networks until you turn it off.",
       "brief": {
         "user": "Whoever looks after the company's social networks",
         "frequency": "Twice a week",
@@ -6748,9 +6748,29 @@
           "caption": "Voz y temas: how you write and what you talk about, proposed by your agent and confirmed by you",
           "surface": "desk",
           "device": "desktop"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hiOrchestra/orchestra-apps-catalogue/dev/apps/redes/screens/5-respuestas.png",
+          "caption": "Respuestas: each comment with the reply your agent proposes, to approve, change or leave",
+          "surface": "desk",
+          "device": "desktop"
         }
       ],
       "changelog": {
+        "0.2.0": [
+          {
+            "es": "Las imágenes las hace tu agente: cada publicación con imagen llega con ella puesta, la ves antes de aprobar y puedes pedir «Otra imagen» con una nota. También puedes poner una tuya.",
+            "en": "Your agent makes the pictures: each picture post arrives with it attached, you see it before approving and can ask for «Another picture» with a note. You can also use your own."
+          },
+          {
+            "es": "Nuevo lugar «Respuestas»: los comentarios de tus publicaciones en Instagram, Facebook y YouTube se leen cada hora y tu agente propone la respuesta. Tú apruebas, la cambias o dices que no hace falta; en modo ensayo no se envía nada.",
+            "en": "New place «Respuestas»: comments on your Instagram, Facebook and YouTube posts are read every hour and your agent proposes the reply. You approve, change it or say there is no need; in rehearsal nothing is sent."
+          },
+          {
+            "es": "Las cifras se leen como cada red las da hoy: de una publicación de LinkedIn y de los clics de Facebook no hay cifra, y lo dice («Sin leer») en vez de mostrar otra.",
+            "en": "Figures are read as each network gives them today: a LinkedIn post and Facebook clicks have no figure, and it says so («Sin leer») instead of showing another."
+          }
+        ],
         "0.1.0": [
           {
             "es": "Primera versión: voz y temas propuestos por tu agente, calendario, publicaciones con su porqué para aprobar, pedir otra versión o cambiar tú, y publicación a su hora en Instagram, Facebook, LinkedIn y YouTube. Empieza en modo ensayo.",
@@ -6764,15 +6784,19 @@
       },
       "whatsNew": [
         {
-          "es": "Primera versión: voz y temas propuestos por tu agente, calendario, publicaciones con su porqué para aprobar, pedir otra versión o cambiar tú, y publicación a su hora en Instagram, Facebook, LinkedIn y YouTube. Empieza en modo ensayo.",
-          "en": "First version: voice and themes proposed by your agent, a calendar, posts with their reason to approve, ask for another version or change yourself, and publishing at their time on Instagram, Facebook, LinkedIn and YouTube. It starts in rehearsal."
+          "es": "Las imágenes las hace tu agente: cada publicación con imagen llega con ella puesta, la ves antes de aprobar y puedes pedir «Otra imagen» con una nota. También puedes poner una tuya.",
+          "en": "Your agent makes the pictures: each picture post arrives with it attached, you see it before approving and can ask for «Another picture» with a note. You can also use your own."
         },
         {
-          "es": "Cada enlace lleva una marca: los contactos de tu CRM que llegaron desde una publicación se cuentan en ella. Una cifra que no se pudo leer dice «Sin leer», nunca cero.",
-          "en": "Every link carries a mark: the CRM contacts that came from a post are counted on it. A figure that could not be read says «Sin leer», never zero."
+          "es": "Nuevo lugar «Respuestas»: los comentarios de tus publicaciones en Instagram, Facebook y YouTube se leen cada hora y tu agente propone la respuesta. Tú apruebas, la cambias o dices que no hace falta; en modo ensayo no se envía nada.",
+          "en": "New place «Respuestas»: comments on your Instagram, Facebook and YouTube posts are read every hour and your agent proposes the reply. You approve, change it or say there is no need; in rehearsal nothing is sent."
+        },
+        {
+          "es": "Las cifras se leen como cada red las da hoy: de una publicación de LinkedIn y de los clics de Facebook no hay cifra, y lo dice («Sin leer») en vez de mostrar otra.",
+          "en": "Figures are read as each network gives them today: a LinkedIn post and Facebook clicks have no figure, and it says so («Sin leer») instead of showing another."
         }
       ],
-      "version": "0.1.0",
+      "version": "0.2.0",
       "tables": [
         "redes_settings",
         "redes_accounts",
@@ -6781,12 +6805,14 @@
         "redes_posts",
         "redes_events",
         "redes_days",
+        "redes_pictures",
+        "redes_replies",
         "redes_reports"
       ],
       "package": {
-        "path": "apps/redes/redes-0.1.0.tgz",
-        "sha256": "f081fdf73494e0ce78cc8c3343b1e02a2d52a5875209ac40503097b3cea6f39b",
-        "size": 390611,
+        "path": "apps/redes/redes-0.2.0.tgz",
+        "sha256": "7155bb73ca428f70c2ddb889e7b91f9399c6c35a10428716ee7479ac8954c8aa",
+        "size": 405555,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
@@ -6828,7 +6854,7 @@
           "category": "Marketing",
           "summary": "Tus redes llevadas desde tu negocio: un calendario que prepara tu agente, publicaciones con vuestra voz que apruebas tú, y los contactos que trae cada una.",
           "promise": "Tu agente prepara el mes a partir de lo que vendes y publicas; tú dices que sí. Nada llega a una red sin tu aprobación, y empieza en modo ensayo.",
-          "description": "Tu agente propone vuestra voz y de tres a cinco temas a partir de tu web, tus servicios y tus artículos. Con ellos prepara el calendario: cada publicación con su texto para su red, cuándo sale y por qué existe. Tú apruebas, pides otra versión con una nota o cambias las palabras. A su hora, tu agente publica lo que la red permite (Instagram, páginas de Facebook, LinkedIn, YouTube) y deja listo lo que hay que subir a mano (TikTok, X). Cada enlace lleva una marca, así que los contactos del CRM que llegaron desde una publicación se cuentan en ella. Cada mañana se leen los seguidores y las cifras de cada publicación; una cifra que no se pudo leer dice «Sin leer», nunca cero. Empieza en modo ensayo: nada llega a tus redes hasta que lo apagas.",
+          "description": "Tu agente propone vuestra voz y de tres a cinco temas a partir de tu web, tus servicios y tus artículos. Con ellos prepara el calendario: cada publicación con su texto para su red, cuándo sale y por qué existe. Tú apruebas, pides otra versión con una nota o cambias las palabras. A su hora, tu agente publica lo que la red permite (Instagram, páginas de Facebook, LinkedIn, YouTube) y deja listo lo que hay que subir a mano (TikTok, X). Tu agente hace la imagen de cada publicación y la deja puesta para que la veas; pídele otra con una nota. Los comentarios de tus publicaciones se leen cada hora y llegan a «Respuestas» con una respuesta propuesta: solo se envía lo que apruebas. Cada enlace lleva una marca, así que los contactos del CRM que llegaron desde una publicación se cuentan en ella. Cada mañana se leen los seguidores y las cifras de cada publicación; una cifra que no se pudo leer dice «Sin leer», nunca cero. Empieza en modo ensayo: nada llega a tus redes hasta que lo apagas.",
           "brief": {
             "user": "Quien lleva las redes sociales de la empresa",
             "frequency": "Dos veces por semana",
@@ -6873,7 +6899,8 @@
             "Cómo va: lo que espera tu sí, el mes contra tu objetivo, cada red y lo que mejor ha funcionado",
             "Calendario: el mes, con lo que te espera resaltado",
             "Una publicación: cómo saldrá, por qué existe y la decisión arriba",
-            "Voz y temas: cómo escribís y de qué habláis, propuesto por tu agente y confirmado por ti"
+            "Voz y temas: cómo escribís y de qué habláis, propuesto por tu agente y confirmado por ti",
+            "Respuestas: cada comentario con la respuesta que propone tu agente, para aprobar, cambiar o dejar"
           ]
         }
       },
