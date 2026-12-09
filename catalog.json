@@ -532,6 +532,28 @@
         }
       ],
       "changelog": {
+        "0.14.0": [
+          {
+            "es": "Cada lead dice qué puedes hacer: responderle (el correo ya escrito), llamarle con lo que decir —cómo empezar, qué preguntar y qué ofrecer con su precio— y abrirle la venta con los servicios de tu catálogo que propone tu agente, a su precio de hoy.",
+            "en": "Every lead says what you can do: answer (the email already written), call with what to say — how to open, what to ask and what to offer with its price — and open the deal with the services of your catalogue your agent suggests, at today's price."
+          },
+          {
+            "es": "«Cualificar» abre la venta con esas líneas ya puestas: nace con su importe, y Anuncios puede contar lo que vale cada cliente.",
+            "en": "“Qualify” opens the deal with those lines already in: it starts with its amount, and Ads can count what each client is worth."
+          },
+          {
+            "es": "El CRM sabe de verdad si tu equipo tiene un Gmail: «Aprobar y enviar» dice de qué dirección saldrá; si falta, ha caducado o hay varios, lo dice y te deja pedírselo a tu agente.",
+            "en": "The CRM really knows whether your team has a Gmail: “Approve and send” says which address it goes out from; if it is missing, expired or there are several, it says so and lets you ask your agent."
+          },
+          {
+            "es": "Recién instalado, Inicio abre con «Para empezar»: qué vendes, tus clientes, los contactos de tu web y el Gmail, cada paso con «Pídeselo a tu agente». La firma también se la puedes dictar.",
+            "en": "Freshly installed, Home opens with “Getting started”: what you sell, your customers, your website's contacts and the Gmail, each step with “Ask your agent”. You can dictate the signature too."
+          },
+          {
+            "es": "Un lead descartado ya no sale como «Respondido», y lo que sugiere tu agente se lee sin cajas de color.",
+            "en": "A discarded lead no longer reads “Answered”, and what your agent suggests reads without tinted boxes."
+          }
+        ],
         "0.13.5": [
           {
             "es": "Si alguien envía el formulario dos veces el mismo día, sigue siendo un lead, y lo que el segundo envío dice de su origen (el consentimiento de anuncios, la página, el clic) ya no se pierde.",
@@ -1007,19 +1029,27 @@
       },
       "whatsNew": [
         {
-          "es": "Si alguien envía el formulario dos veces el mismo día, sigue siendo un lead, y lo que el segundo envío dice de su origen (el consentimiento de anuncios, la página, el clic) ya no se pierde.",
-          "en": "If someone sends the form twice the same day it is still one lead, and what the second one says of its origin (ads consent, page, click) is no longer lost."
+          "es": "Cada lead dice qué puedes hacer: responderle (el correo ya escrito), llamarle con lo que decir —cómo empezar, qué preguntar y qué ofrecer con su precio— y abrirle la venta con los servicios de tu catálogo que propone tu agente, a su precio de hoy.",
+          "en": "Every lead says what you can do: answer (the email already written), call with what to say — how to open, what to ask and what to offer with its price — and open the deal with the services of your catalogue your agent suggests, at today's price."
         },
         {
-          "es": "Lo que tu agente escribió hace días ya no dice «hoy» ni «ayer»: lleva su fecha.",
-          "en": "What your agent wrote days ago no longer says “today” or “yesterday”: it carries its date."
+          "es": "«Cualificar» abre la venta con esas líneas ya puestas: nace con su importe, y Anuncios puede contar lo que vale cada cliente.",
+          "en": "“Qualify” opens the deal with those lines already in: it starts with its amount, and Ads can count what each client is worth."
         },
         {
-          "es": "En Leads, una cola vacía dice que estás al día («Nada por responder»), no que cambies de filtro.",
-          "en": "In Leads, an empty queue says you are up to date (“Nothing to answer”), not to change a filter."
+          "es": "El CRM sabe de verdad si tu equipo tiene un Gmail: «Aprobar y enviar» dice de qué dirección saldrá; si falta, ha caducado o hay varios, lo dice y te deja pedírselo a tu agente.",
+          "en": "The CRM really knows whether your team has a Gmail: “Approve and send” says which address it goes out from; if it is missing, expired or there are several, it says so and lets you ask your agent."
+        },
+        {
+          "es": "Recién instalado, Inicio abre con «Para empezar»: qué vendes, tus clientes, los contactos de tu web y el Gmail, cada paso con «Pídeselo a tu agente». La firma también se la puedes dictar.",
+          "en": "Freshly installed, Home opens with “Getting started”: what you sell, your customers, your website's contacts and the Gmail, each step with “Ask your agent”. You can dictate the signature too."
+        },
+        {
+          "es": "Un lead descartado ya no sale como «Respondido», y lo que sugiere tu agente se lee sin cajas de color.",
+          "en": "A discarded lead no longer reads “Answered”, and what your agent suggests reads without tinted boxes."
         }
       ],
-      "version": "0.13.5",
+      "version": "0.14.0",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -1038,9 +1068,9 @@
         "crm_intake"
       ],
       "package": {
-        "path": "apps/crm/crm-0.13.5.tgz",
-        "sha256": "8e74e62a9e26c5311b6168e808c65fc2c6af6eb09f07560ed51055bdc1b25f44",
-        "size": 918965,
+        "path": "apps/crm/crm-0.14.0.tgz",
+        "sha256": "400e7bc9a5b7768e1b04136bb79d919160ad93350741dbd294ad90c6ddaa5123",
+        "size": 924479,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
