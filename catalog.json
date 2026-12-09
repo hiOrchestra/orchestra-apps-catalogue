@@ -6630,6 +6630,248 @@
         }
       },
       "office": true
+    },
+    {
+      "id": "redes",
+      "name": "Social media",
+      "category": "Marketing",
+      "summary": "Your social networks run from your business: a calendar your agent prepares, posts in your voice that you approve, and the contacts each one brings.",
+      "promise": "Your agent prepares the month from what you sell and publish; you say yes. Nothing reaches a network without your approval, and it starts in rehearsal.",
+      "like": "Buffer, with a social media manager",
+      "description": "Your agent proposes your voice and three to five themes from your website, your services and your articles. From them it prepares the calendar: each post with its text for its network, when it goes out and why it exists. You approve, ask for another version with a note, or change the words yourself. At its time, your agent publishes what the network allows (Instagram, Facebook pages, LinkedIn, YouTube) and leaves ready what must be uploaded by hand (TikTok, X). Every link carries a mark, so the CRM contacts that came from a post are counted for that post. Each morning the module reads followers and each post's figures; a figure it could not read says «Sin leer», never zero. It starts in rehearsal: nothing reaches your networks until you turn it off.",
+      "brief": {
+        "user": "Whoever looks after the company's social networks",
+        "frequency": "Twice a week",
+        "questions": [
+          "What waits for my yes, and what goes out this week?",
+          "Does each post sound like us, and why does it exist?",
+          "Is social bringing contacts, and which posts work?"
+        ],
+        "answers": [
+          "«Cómo va» opens with what waits for your decision; «Calendario» shows the month and «Publicaciones» approves several at once.",
+          "A post shows its text as it will go out, where it comes from and what its network would refuse; «Voz y temas» holds how you write.",
+          "«Cómo va» gives reach, followers and the CRM contacts that came from social against your target, per network and per post; «Informes» tells each month."
+        ],
+        "primaryAction": "Approve a post your agent prepared"
+      },
+      "how": [
+        {
+          "actor": "app",
+          "title": "Your agent prepares the month",
+          "text": "It proposes your voice and themes from your website, your services and your articles, and writes posts for each network with their reason."
+        },
+        {
+          "actor": "person",
+          "title": "You approve",
+          "text": "Aprobar, Otra versión with a note, or your own words. Several at once from the table."
+        },
+        {
+          "actor": "app",
+          "title": "It publishes and measures",
+          "text": "At its time your agent publishes; each morning the figures are read and the contacts from each post counted from your CRM.",
+          "via": [
+            "instagram",
+            "facebook",
+            "linkedin",
+            "youtube"
+          ]
+        }
+      ],
+      "surfaces": [
+        {
+          "id": "redes",
+          "title": "Redes sociales",
+          "audience": "members",
+          "role": "desk"
+        }
+      ],
+      "needs": {
+        "agent": {
+          "required": true,
+          "why": "The team's agent owns the network accounts, writes the posts and publishes the ones a person approved."
+        },
+        "integrations": [
+          {
+            "slug": "instagram",
+            "why": "Your professional Instagram account: the module only reads followers and each post's figures; your agent publishes what you approve."
+          },
+          {
+            "slug": "facebook",
+            "why": "Your Facebook page: the module reads its figures; your agent publishes what you approve."
+          },
+          {
+            "slug": "linkedin",
+            "why": "Your LinkedIn profile or company page: your agent publishes what you approve; figures are read for company pages only."
+          },
+          {
+            "slug": "youtube",
+            "why": "Your YouTube channel: the module reads subscribers and each video's figures; your agent uploads the Shorts you approve."
+          }
+        ]
+      },
+      "outward": [
+        "The posts you approve are published on your networks by your team's agent, at the time you see on each one. In rehearsal (on by default) nothing is published."
+      ],
+      "outwardVia": [
+        "instagram"
+      ],
+      "by": "Orchestra",
+      "price": "included",
+      "icon": "megaphone",
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/hiOrchestra/orchestra-apps-catalogue/dev/apps/redes/screens/1-como-va.png",
+          "caption": "Cómo va: what waits for your yes, the month against your target, each network and what worked best",
+          "surface": "desk",
+          "device": "desktop"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hiOrchestra/orchestra-apps-catalogue/dev/apps/redes/screens/2-calendario.png",
+          "caption": "Calendario: the month, with what waits for you tinted",
+          "surface": "desk",
+          "device": "desktop"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hiOrchestra/orchestra-apps-catalogue/dev/apps/redes/screens/3-publicacion.png",
+          "caption": "A post: how it will go out, why it exists and the decision on top",
+          "surface": "desk",
+          "device": "desktop"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hiOrchestra/orchestra-apps-catalogue/dev/apps/redes/screens/4-voz-y-temas.png",
+          "caption": "Voz y temas: how you write and what you talk about, proposed by your agent and confirmed by you",
+          "surface": "desk",
+          "device": "desktop"
+        }
+      ],
+      "changelog": {
+        "0.1.0": [
+          {
+            "es": "Primera versión: voz y temas propuestos por tu agente, calendario, publicaciones con su porqué para aprobar, pedir otra versión o cambiar tú, y publicación a su hora en Instagram, Facebook, LinkedIn y YouTube. Empieza en modo ensayo.",
+            "en": "First version: voice and themes proposed by your agent, a calendar, posts with their reason to approve, ask for another version or change yourself, and publishing at their time on Instagram, Facebook, LinkedIn and YouTube. It starts in rehearsal."
+          },
+          {
+            "es": "Cada enlace lleva una marca: los contactos de tu CRM que llegaron desde una publicación se cuentan en ella. Una cifra que no se pudo leer dice «Sin leer», nunca cero.",
+            "en": "Every link carries a mark: the CRM contacts that came from a post are counted on it. A figure that could not be read says «Sin leer», never zero."
+          }
+        ]
+      },
+      "whatsNew": [
+        {
+          "es": "Primera versión: voz y temas propuestos por tu agente, calendario, publicaciones con su porqué para aprobar, pedir otra versión o cambiar tú, y publicación a su hora en Instagram, Facebook, LinkedIn y YouTube. Empieza en modo ensayo.",
+          "en": "First version: voice and themes proposed by your agent, a calendar, posts with their reason to approve, ask for another version or change yourself, and publishing at their time on Instagram, Facebook, LinkedIn and YouTube. It starts in rehearsal."
+        },
+        {
+          "es": "Cada enlace lleva una marca: los contactos de tu CRM que llegaron desde una publicación se cuentan en ella. Una cifra que no se pudo leer dice «Sin leer», nunca cero.",
+          "en": "Every link carries a mark: the CRM contacts that came from a post are counted on it. A figure that could not be read says «Sin leer», never zero."
+        }
+      ],
+      "version": "0.1.0",
+      "tables": [
+        "redes_settings",
+        "redes_accounts",
+        "redes_pillars",
+        "redes_ideas",
+        "redes_posts",
+        "redes_events",
+        "redes_days",
+        "redes_reports"
+      ],
+      "package": {
+        "path": "apps/redes/redes-0.1.0.tgz",
+        "sha256": "f081fdf73494e0ce78cc8c3343b1e02a2d52a5875209ac40503097b3cea6f39b",
+        "size": 390611,
+        "installer": "install.js",
+        "manifest": "app.json",
+        "roles": [],
+        "connections": [
+          {
+            "id": "instagram",
+            "integration": "instagram",
+            "optional": true,
+            "why": "Con esta cuenta de Instagram tu agente publica lo que apruebas, y el módulo lee sus cifras. Sin ella, todo funciona en ensayo y nada sale."
+          },
+          {
+            "id": "facebook",
+            "integration": "facebook",
+            "optional": true,
+            "why": "Con esta cuenta de Facebook tu agente publica lo que apruebas, y el módulo lee sus cifras. Sin ella, todo funciona en ensayo y nada sale."
+          },
+          {
+            "id": "linkedin",
+            "integration": "linkedin",
+            "optional": true,
+            "why": "Con esta cuenta de LinkedIn tu agente publica lo que apruebas, y el módulo lee sus cifras. Sin ella, todo funciona en ensayo y nada sale."
+          },
+          {
+            "id": "youtube",
+            "integration": "youtube",
+            "optional": true,
+            "why": "Con esta cuenta de YouTube tu agente publica lo que apruebas, y el módulo lee sus cifras. Sin ella, todo funciona en ensayo y nada sale."
+          }
+        ],
+        "variables": [],
+        "channels": [],
+        "processes": 0,
+        "skills": []
+      },
+      "emoji": "📱",
+      "i18n": {
+        "es": {
+          "name": "Redes sociales",
+          "category": "Marketing",
+          "summary": "Tus redes llevadas desde tu negocio: un calendario que prepara tu agente, publicaciones con vuestra voz que apruebas tú, y los contactos que trae cada una.",
+          "promise": "Tu agente prepara el mes a partir de lo que vendes y publicas; tú dices que sí. Nada llega a una red sin tu aprobación, y empieza en modo ensayo.",
+          "description": "Tu agente propone vuestra voz y de tres a cinco temas a partir de tu web, tus servicios y tus artículos. Con ellos prepara el calendario: cada publicación con su texto para su red, cuándo sale y por qué existe. Tú apruebas, pides otra versión con una nota o cambias las palabras. A su hora, tu agente publica lo que la red permite (Instagram, páginas de Facebook, LinkedIn, YouTube) y deja listo lo que hay que subir a mano (TikTok, X). Cada enlace lleva una marca, así que los contactos del CRM que llegaron desde una publicación se cuentan en ella. Cada mañana se leen los seguidores y las cifras de cada publicación; una cifra que no se pudo leer dice «Sin leer», nunca cero. Empieza en modo ensayo: nada llega a tus redes hasta que lo apagas.",
+          "brief": {
+            "user": "Quien lleva las redes sociales de la empresa",
+            "frequency": "Dos veces por semana",
+            "questions": [
+              "¿Qué espera mi sí, y qué sale esta semana?",
+              "¿Suena cada publicación a nosotros, y por qué existe?",
+              "¿Traen contactos las redes, y qué publicaciones funcionan?"
+            ],
+            "answers": [
+              "«Cómo va» empieza por lo que espera tu decisión; «Calendario» enseña el mes y «Publicaciones» aprueba varias a la vez.",
+              "Una publicación enseña su texto tal como saldrá, de dónde viene y lo que su red rechazaría; «Voz y temas» guarda cómo escribís.",
+              "«Cómo va» da el alcance, los seguidores y los contactos del CRM que llegaron desde las redes contra tu objetivo, por red y por publicación; «Informes» cuenta cada mes."
+            ],
+            "primaryAction": "Aprobar una publicación que preparó tu agente"
+          },
+          "how": [
+            {
+              "title": "Tu agente prepara el mes",
+              "text": "Propone vuestra voz y los temas a partir de tu web, tus servicios y tus artículos, y escribe publicaciones para cada red con su porqué."
+            },
+            {
+              "title": "Tú apruebas",
+              "text": "Aprobar, Otra versión con una nota, o tus propias palabras. Varias a la vez desde la tabla."
+            },
+            {
+              "title": "Publica y mide",
+              "text": "A su hora publica tu agente; cada mañana se leen las cifras y se cuentan, desde tu CRM, los contactos de cada publicación."
+            }
+          ],
+          "outward": [
+            "Las publicaciones que apruebas las publica en tus redes el agente de tu equipo, a la hora que ves en cada una. En modo ensayo (activado al instalar) no se publica nada."
+          ],
+          "needs": {
+            "integrations": {
+              "instagram": "Tu cuenta profesional de Instagram: el módulo solo lee los seguidores y las cifras de cada publicación; tu agente publica lo que apruebas.",
+              "facebook": "Tu página de Facebook: el módulo lee sus cifras; tu agente publica lo que apruebas.",
+              "linkedin": "Tu perfil o tu página de empresa de LinkedIn: tu agente publica lo que apruebas; las cifras solo se leen de páginas de empresa.",
+              "youtube": "Tu canal de YouTube: el módulo lee los suscriptores y las cifras de cada vídeo; tu agente sube los Shorts que apruebas."
+            }
+          },
+          "captions": [
+            "Cómo va: lo que espera tu sí, el mes contra tu objetivo, cada red y lo que mejor ha funcionado",
+            "Calendario: el mes, con lo que te espera resaltado",
+            "Una publicación: cómo saldrá, por qué existe y la decisión arriba",
+            "Voz y temas: cómo escribís y de qué habláis, propuesto por tu agente y confirmado por ti"
+          ]
+        }
+      },
+      "office": true
     }
   ]
 }
