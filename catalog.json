@@ -553,7 +553,24 @@
           "device": "mobile"
         }
       ],
+      "verticals": [
+        "Marketing"
+      ],
+      "core": [
+        "Sales",
+        "Marketing"
+      ],
       "changelog": {
+        "0.16.0": [
+          {
+            "es": "«Ventas» es ahora «Oportunidades»: un solo tablero desde el primer contacto. Los leads por responder son su primera columna; arrastra uno a una etapa y se le abre la venta.",
+            "en": "“Deals” is now “Opportunities”: one board from the first contact. The leads to answer are its first column; drag one onto a stage and its deal opens."
+          },
+          {
+            "es": "Cada tarjeta dice de dónde vino, cuánto encaja según tu agente (en los leads) y «Tu turno» cuando espera algo de ti.",
+            "en": "Each card says where it came from, how well it fits according to your agent (on leads) and “Your turn” when it waits on you."
+          }
+        ],
         "0.15.0": [
           {
             "es": "Inicio es ahora «Hoy», tu mesa de decisiones: cada correo que escribió tu agente se lee en la misma fila, con sus botones; arriba, las cifras que abren su lista, y «Ganado este mes» contra tu objetivo (ponlo en Ajustes).",
@@ -1083,19 +1100,15 @@
       },
       "whatsNew": [
         {
-          "es": "Inicio es ahora «Hoy», tu mesa de decisiones: cada correo que escribió tu agente se lee en la misma fila, con sus botones; arriba, las cifras que abren su lista, y «Ganado este mes» contra tu objetivo (ponlo en Ajustes).",
-          "en": "Home is now “Today”, your decision desk: each email your agent wrote reads on its row, with its buttons; on top, figures that open their list, and “Won this month” against your target (set it in Settings)."
+          "es": "«Ventas» es ahora «Oportunidades»: un solo tablero desde el primer contacto. Los leads por responder son su primera columna; arrastra uno a una etapa y se le abre la venta.",
+          "en": "“Deals” is now “Opportunities”: one board from the first contact. The leads to answer are its first column; drag one onto a stage and its deal opens."
         },
         {
-          "es": "«Lo que hizo tu agente»: los leads que leyó, los correos que escribió o envió y los pasos que propuso estos 7 días, cada uno con su hora.",
-          "en": "“What your agent did”: the leads it read, the emails it wrote or sent and the steps it proposed these 7 days, each with its time."
-        },
-        {
-          "es": "Tu agente ya no propone un precio suyo para un lead: nombra los servicios de tu catálogo, deja preparada la llamada y escribe la primera respuesta.",
-          "en": "Your agent no longer proposes a price of its own for a lead: it names services from your catalogue, prepares the call and writes the first reply."
+          "es": "Cada tarjeta dice de dónde vino, cuánto encaja según tu agente (en los leads) y «Tu turno» cuando espera algo de ti.",
+          "en": "Each card says where it came from, how well it fits according to your agent (on leads) and “Your turn” when it waits on you."
         }
       ],
-      "version": "0.15.0",
+      "version": "0.16.0",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -1114,9 +1127,9 @@
         "crm_intake"
       ],
       "package": {
-        "path": "apps/crm/crm-0.15.0.tgz",
-        "sha256": "0f0d775eaa8803fd8f221ae9b063859fad34664f062d7bdeadd1bf950a2b2e85",
-        "size": 928069,
+        "path": "apps/crm/crm-0.16.0.tgz",
+        "sha256": "d3d3b77a695242a138b5737cb8edf55bb069ccb080c555d1e2c4cc1fa9958a76",
+        "size": 928817,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
