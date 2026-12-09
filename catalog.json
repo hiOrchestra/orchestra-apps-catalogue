@@ -5173,6 +5173,12 @@
         }
       ],
       "changelog": {
+        "1.16.2": [
+          {
+            "es": "«Descubrir» dice de cuántas búsquedas se ha mirado si se pueden ganar (antes decía que no se sabía cuánto se buscaban, y sí se sabía), y el aviso de lo que vendes ocupa una línea para que la lista se vea al entrar.",
+            "en": "«Descubrir» says for how many searches it was checked whether they can be won (it wrongly said their volume was unknown), and the notice about what you sell takes one line so the list shows on arrival."
+          }
+        ],
         "1.16.1": [
           {
             "es": "Recién instalado, «Resumen» trae la pregunta lista para que tu agente lo ponga en marcha contigo. «Descubrir» dice de cuántas búsquedas se sabe cuánto se buscan, sin jerga. Las páginas sin título ya no se llaman «/en/». «Coste de los datos» lista solo lo que conoces por su nombre.",
@@ -5630,11 +5636,11 @@
       },
       "whatsNew": [
         {
-          "es": "Recién instalado, «Resumen» trae la pregunta lista para que tu agente lo ponga en marcha contigo. «Descubrir» dice de cuántas búsquedas se sabe cuánto se buscan, sin jerga. Las páginas sin título ya no se llaman «/en/». «Coste de los datos» lista solo lo que conoces por su nombre.",
-          "en": "Just installed, «Resumen» carries the ready question for your agent to set it up with you. «Descubrir» says in plain words how many searches have figures. Pages with no title are no longer called «/en/». «Coste de los datos» lists only what you know by name."
+          "es": "«Descubrir» dice de cuántas búsquedas se ha mirado si se pueden ganar (antes decía que no se sabía cuánto se buscaban, y sí se sabía), y el aviso de lo que vendes ocupa una línea para que la lista se vea al entrar.",
+          "en": "«Descubrir» says for how many searches it was checked whether they can be won (it wrongly said their volume was unknown), and the notice about what you sell takes one line so the list shows on arrival."
         }
       ],
-      "version": "1.16.1",
+      "version": "1.16.2",
       "tables": [
         "oportunidadesseo_oportunidades",
         "oportunidadesseo_acciones",
@@ -5655,9 +5661,9 @@
         "oportunidadesseo_cache"
       ],
       "package": {
-        "path": "apps/oportunidadesseo/oportunidadesseo-1.16.1.tgz",
-        "sha256": "a33c7f598954e705b254eaf34483ff979c235cc9c7bf098aad47f8a14e4ad4c8",
-        "size": 667558,
+        "path": "apps/oportunidadesseo/oportunidadesseo-1.16.2.tgz",
+        "sha256": "72f5bb55c8c59c3cb36439a9243cf150940343460ba65b61fc27801adda55381",
+        "size": 667705,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
