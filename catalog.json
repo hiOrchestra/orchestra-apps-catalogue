@@ -6320,6 +6320,12 @@
         }
       ],
       "changelog": {
+        "0.4.7": [
+          {
+            "es": "«Medición» dice a qué páginas de tu web llevan tus anuncios: las que tienen que tener el formulario que llega al CRM.",
+            "en": "«Measurement» says which pages of your website your ads send people to: the ones whose form must reach the CRM."
+          }
+        ],
         "0.4.6": [
           {
             "es": "«Clientes» dice qué ventas ganadas que vinieron de un anuncio se pueden enviar a Google (para que puje por clientes y no solo por contactos), por qué las demás no, y si tu cuenta tiene dónde recibirlas. El módulo sigue sin enviar nada: lo hace el agente de tu equipo con tu aprobación.",
@@ -6561,15 +6567,11 @@
       },
       "whatsNew": [
         {
-          "es": "«Clientes» dice qué ventas ganadas que vinieron de un anuncio se pueden enviar a Google (para que puje por clientes y no solo por contactos), por qué las demás no, y si tu cuenta tiene dónde recibirlas. El módulo sigue sin enviar nada: lo hace el agente de tu equipo con tu aprobación.",
-          "en": "«Clients» says which won sales that came from an ad can be sent to Google (so it bids for clients, not just contacts), why the others cannot, and whether your account has where to receive them. The module still sends nothing: your team's agent does, with your approval."
-        },
-        {
-          "es": "Un aviso de gasto de un día ya pasado habla de ese día («El 9 dic se gastaron…»), llama a cada cifra por su nombre (presupuesto diario, tope de pausa) y solo aconseja poner un tope de pausa si no tienes ninguno. En «Semana a semana», lo que se hizo se lee en una línea.",
-          "en": "A spend notice about a day that is over speaks of that day («On 9 Dec … was spent»), names each figure by its name (daily budget, pause cap) and advises a pause cap only when you have none. In «Week by week», what was done reads on one line."
+          "es": "«Medición» dice a qué páginas de tu web llevan tus anuncios: las que tienen que tener el formulario que llega al CRM.",
+          "en": "«Measurement» says which pages of your website your ads send people to: the ones whose form must reach the CRM."
         }
       ],
-      "version": "0.4.6",
+      "version": "0.4.7",
       "tables": [
         "anuncios_settings",
         "anuncios_campaigns",
@@ -6589,9 +6591,9 @@
         "anuncios_datacalls"
       ],
       "package": {
-        "path": "apps/anuncios/anuncios-0.4.6.tgz",
-        "sha256": "7514be59d95e59430ab5be048ff03da47e2fe59b53ae6ba1c36f26c2c2fbc3ad",
-        "size": 569073,
+        "path": "apps/anuncios/anuncios-0.4.7.tgz",
+        "sha256": "54017390b685a09685566bd9a8307e55bc22fc85862aecd51b9d8f320688c968",
+        "size": 569413,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
