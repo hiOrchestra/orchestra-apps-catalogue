@@ -5794,6 +5794,12 @@
         }
       ],
       "changelog": {
+        "0.1.1": [
+          {
+            "es": "Las cifras se leen bien: 2.936 impresiones (no «2,94»), con puntos de miles en todas partes. La tabla de Campañas cabe sin desplazarse de lado; en el móvil cada campaña dice gasto, contactos y coste por contacto. El eje del ritmo del plan se lee entero en el móvil.",
+            "en": "Figures read right: 2,936 impressions (not «2.94»), with thousands separators everywhere. The Campaigns table fits without scrolling sideways; on a phone each campaign shows spend, contacts and cost per contact. The plan pacing axis reads whole on a phone."
+          }
+        ],
         "0.1.0": [
           {
             "es": "Primera versión: Google Ads leído cada mañana, el ritmo del plan con el tope diario, campañas, búsquedas y cambios aprobados por una persona. Contactos y ventas del CRM.",
@@ -5803,11 +5809,11 @@
       },
       "whatsNew": [
         {
-          "es": "Primera versión: Google Ads leído cada mañana, el ritmo del plan con el tope diario, campañas, búsquedas y cambios aprobados por una persona. Contactos y ventas del CRM.",
-          "en": "First version: Google Ads read every morning, plan pacing with the daily cap, campaigns, searches and changes approved by a person. Contacts and sales from the CRM."
+          "es": "Las cifras se leen bien: 2.936 impresiones (no «2,94»), con puntos de miles en todas partes. La tabla de Campañas cabe sin desplazarse de lado; en el móvil cada campaña dice gasto, contactos y coste por contacto. El eje del ritmo del plan se lee entero en el móvil.",
+          "en": "Figures read right: 2,936 impressions (not «2.94»), with thousands separators everywhere. The Campaigns table fits without scrolling sideways; on a phone each campaign shows spend, contacts and cost per contact. The plan pacing axis reads whole on a phone."
         }
       ],
-      "version": "0.1.0",
+      "version": "0.1.1",
       "tables": [
         "anuncios_settings",
         "anuncios_campaigns",
@@ -5819,9 +5825,9 @@
         "anuncios_changes"
       ],
       "package": {
-        "path": "apps/anuncios/anuncios-0.1.0.tgz",
-        "sha256": "751078d672a3477116683ec2327db6241b2636b8a38e337b2efd8a82a1230506",
-        "size": 468275,
+        "path": "apps/anuncios/anuncios-0.1.1.tgz",
+        "sha256": "8edb380c6e522b6b62319c3b614f511c930a3a3a614d2a10ae995affa57408a8",
+        "size": 468664,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
