@@ -6253,6 +6253,12 @@
         }
       ],
       "changelog": {
+        "0.4.4": [
+          {
+            "es": "«Informes» abre con «Semana a semana»: gasto, contactos, clientes, lo que costó cada cliente frente a tu máximo y lo que se hizo en tu cuenta cada semana. Lo calcula el módulo con sus cifras; una semana sin leer entera dice «Sin datos».",
+            "en": "«Reports» opens with «Week by week»: spend, contacts, clients, what each client cost against your maximum and what was done to your account each week. The module works it out from its own figures; a week not wholly read says «No data»."
+          }
+        ],
         "0.4.3": [
           {
             "es": "«Actualizar» tarda unos segundos, no más de un minuto: Google Ads se lee de una vez y en segundo plano. La página enseña la última lectura con su hora mientras tanto y va pintando cada parte según llega.",
@@ -6472,19 +6478,11 @@
       },
       "whatsNew": [
         {
-          "es": "«Actualizar» tarda unos segundos, no más de un minuto: Google Ads se lee de una vez y en segundo plano. La página enseña la última lectura con su hora mientras tanto y va pintando cada parte según llega.",
-          "en": "«Refresh» takes a few seconds, not over a minute: Google Ads is read at once, in the background. Meanwhile the page shows the last read with its time and paints each part as it lands."
-        },
-        {
-          "es": "Si algo falla, dice qué parte y por qué («Google Ads tardó demasiado en dar las búsquedas»), nunca un error sin explicar. La comprobación de tu web va aparte: lenta o caída, no frena ni rompe la lectura de Google Ads.",
-          "en": "When something fails it says which part and why, never an unexplained error. Your website's check runs apart: slow or down, it neither slows nor breaks the read of Google Ads."
-        },
-        {
-          "es": "«Tu web» se lee en cuanto la guardas, y la web se sabe también cuando tus campañas están pausadas.",
-          "en": "«Your website» is read as soon as you save it, and the site is known even while your campaigns are paused."
+          "es": "«Informes» abre con «Semana a semana»: gasto, contactos, clientes, lo que costó cada cliente frente a tu máximo y lo que se hizo en tu cuenta cada semana. Lo calcula el módulo con sus cifras; una semana sin leer entera dice «Sin datos».",
+          "en": "«Reports» opens with «Week by week»: spend, contacts, clients, what each client cost against your maximum and what was done to your account each week. The module works it out from its own figures; a week not wholly read says «No data»."
         }
       ],
-      "version": "0.4.3",
+      "version": "0.4.4",
       "tables": [
         "anuncios_settings",
         "anuncios_campaigns",
@@ -6504,9 +6502,9 @@
         "anuncios_datacalls"
       ],
       "package": {
-        "path": "apps/anuncios/anuncios-0.4.3.tgz",
-        "sha256": "86f472bdcfa18fab9e00f30790d0666ed81dded1cb4a0ea30df88c7e593ebab7",
-        "size": 558190,
+        "path": "apps/anuncios/anuncios-0.4.4.tgz",
+        "sha256": "b0242067cc3449ad90124314fb567c7556684adb21e62933357ff5cddfe7bd5a",
+        "size": 561732,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
