@@ -554,6 +554,24 @@
         }
       ],
       "changelog": {
+        "0.14.1": [
+          {
+            "es": "La ficha de una venta tiene «Ganada» y «Perdida»: una ganada sin importe pregunta cuánto vale, así Informes y Anuncios cuentan lo que trajo cada cliente; una perdida dice por qué.",
+            "en": "A deal's page has “Won” and “Lost”: a won one with no amount asks what it is worth, so Reports and Ads count what each client brought; a lost one says why."
+          },
+          {
+            "es": "En Servicios y productos una descripción larga ya no echa el precio fuera de la pantalla: se corta a dos líneas, y lo mismo en las demás listas.",
+            "en": "In Services and products a long description no longer pushes the price off screen: it is cut at two lines, and the same in every other list."
+          },
+          {
+            "es": "Una venta sin siguiente paso ofrece «Pídeselo a tu agente»; en la lista la etapa ya no sale en rojo: dice «N días sin movimiento» junto a la última actividad.",
+            "en": "A deal with no next step offers “Ask your agent”; in the list the stage is no longer red: it says “N days without news” by the last activity."
+          },
+          {
+            "es": "Los gráficos que cuentan ventas o leads marcan números enteros.",
+            "en": "Charts that count deals or leads mark whole numbers."
+          }
+        ],
         "0.14.0": [
           {
             "es": "Cada lead dice qué puedes hacer: responderle (el correo ya escrito), llamarle con lo que decir —cómo empezar, qué preguntar y qué ofrecer con su precio— y abrirle la venta con los servicios de tu catálogo que propone tu agente, a su precio de hoy.",
@@ -1051,27 +1069,23 @@
       },
       "whatsNew": [
         {
-          "es": "Cada lead dice qué puedes hacer: responderle (el correo ya escrito), llamarle con lo que decir —cómo empezar, qué preguntar y qué ofrecer con su precio— y abrirle la venta con los servicios de tu catálogo que propone tu agente, a su precio de hoy.",
-          "en": "Every lead says what you can do: answer (the email already written), call with what to say — how to open, what to ask and what to offer with its price — and open the deal with the services of your catalogue your agent suggests, at today's price."
+          "es": "La ficha de una venta tiene «Ganada» y «Perdida»: una ganada sin importe pregunta cuánto vale, así Informes y Anuncios cuentan lo que trajo cada cliente; una perdida dice por qué.",
+          "en": "A deal's page has “Won” and “Lost”: a won one with no amount asks what it is worth, so Reports and Ads count what each client brought; a lost one says why."
         },
         {
-          "es": "«Cualificar» abre la venta con esas líneas ya puestas: nace con su importe, y Anuncios puede contar lo que vale cada cliente.",
-          "en": "“Qualify” opens the deal with those lines already in: it starts with its amount, and Ads can count what each client is worth."
+          "es": "En Servicios y productos una descripción larga ya no echa el precio fuera de la pantalla: se corta a dos líneas, y lo mismo en las demás listas.",
+          "en": "In Services and products a long description no longer pushes the price off screen: it is cut at two lines, and the same in every other list."
         },
         {
-          "es": "El CRM sabe de verdad si tu equipo tiene un Gmail: «Aprobar y enviar» dice de qué dirección saldrá; si falta, ha caducado o hay varios, lo dice y te deja pedírselo a tu agente.",
-          "en": "The CRM really knows whether your team has a Gmail: “Approve and send” says which address it goes out from; if it is missing, expired or there are several, it says so and lets you ask your agent."
+          "es": "Una venta sin siguiente paso ofrece «Pídeselo a tu agente»; en la lista la etapa ya no sale en rojo: dice «N días sin movimiento» junto a la última actividad.",
+          "en": "A deal with no next step offers “Ask your agent”; in the list the stage is no longer red: it says “N days without news” by the last activity."
         },
         {
-          "es": "Recién instalado, Inicio abre con «Para empezar»: qué vendes, tus clientes, los contactos de tu web y el Gmail, cada paso con «Pídeselo a tu agente». La firma también se la puedes dictar.",
-          "en": "Freshly installed, Home opens with “Getting started”: what you sell, your customers, your website's contacts and the Gmail, each step with “Ask your agent”. You can dictate the signature too."
-        },
-        {
-          "es": "Un lead descartado ya no sale como «Respondido», y lo que sugiere tu agente se lee sin cajas de color.",
-          "en": "A discarded lead no longer reads “Answered”, and what your agent suggests reads without tinted boxes."
+          "es": "Los gráficos que cuentan ventas o leads marcan números enteros.",
+          "en": "Charts that count deals or leads mark whole numbers."
         }
       ],
-      "version": "0.14.0",
+      "version": "0.14.1",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -1090,9 +1104,9 @@
         "crm_intake"
       ],
       "package": {
-        "path": "apps/crm/crm-0.14.0.tgz",
-        "sha256": "400e7bc9a5b7768e1b04136bb79d919160ad93350741dbd294ad90c6ddaa5123",
-        "size": 924479,
+        "path": "apps/crm/crm-0.14.1.tgz",
+        "sha256": "d99ca5cd389572df1aed173d0203b123a2d9a9d247f6af31bacc6145ac059b80",
+        "size": 927935,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
