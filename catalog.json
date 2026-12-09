@@ -6065,6 +6065,20 @@
         }
       ],
       "changelog": {
+        "0.2.3": [
+          {
+            "es": "Contactos: solo cuentan los que siguen en pie en el CRM y cuyo clic es de una campaña de la cuenta. Uno descartado sale de todas las cifras; uno que dice venir de un anuncio sin clic reconocido se dice aparte y no se cuenta.",
+            "en": "Contacts: only those still standing in the CRM whose click belongs to a campaign of the account. A discarded one leaves every figure; one that says it came from an ad with no known click is said apart and not counted."
+          },
+          {
+            "es": "La hora de la lectura y su «hace…» se actualizan con la página abierta y tras cada «Actualizar», en todos los apartados.",
+            "en": "The time of the read and its «… ago» keep up while the page is open and after every «Refresh», in every place."
+          },
+          {
+            "es": "«Cómo va» dice cuándo el gasto de hoy pasa del presupuesto diario, con las dos cifras y por qué Google lo permite.",
+            "en": "«Overview» says when today's spend passes the daily budget, with both figures and why Google allows it."
+          }
+        ],
         "0.2.2": [
           {
             "es": "«Ritmo del plan» solo nombra las líneas que dibuja: antes de empezar el plan no aparece «Gastado».",
@@ -6132,11 +6146,19 @@
       },
       "whatsNew": [
         {
-          "es": "«Ritmo del plan» solo nombra las líneas que dibuja: antes de empezar el plan no aparece «Gastado».",
-          "en": "«Plan pacing» names only the lines it draws: before the plan starts there is no «Spent»."
+          "es": "Contactos: solo cuentan los que siguen en pie en el CRM y cuyo clic es de una campaña de la cuenta. Uno descartado sale de todas las cifras; uno que dice venir de un anuncio sin clic reconocido se dice aparte y no se cuenta.",
+          "en": "Contacts: only those still standing in the CRM whose click belongs to a campaign of the account. A discarded one leaves every figure; one that says it came from an ad with no known click is said apart and not counted."
+        },
+        {
+          "es": "La hora de la lectura y su «hace…» se actualizan con la página abierta y tras cada «Actualizar», en todos los apartados.",
+          "en": "The time of the read and its «… ago» keep up while the page is open and after every «Refresh», in every place."
+        },
+        {
+          "es": "«Cómo va» dice cuándo el gasto de hoy pasa del presupuesto diario, con las dos cifras y por qué Google lo permite.",
+          "en": "«Overview» says when today's spend passes the daily budget, with both figures and why Google allows it."
         }
       ],
-      "version": "0.2.2",
+      "version": "0.2.3",
       "tables": [
         "anuncios_settings",
         "anuncios_campaigns",
@@ -6150,9 +6172,9 @@
         "anuncios_customers"
       ],
       "package": {
-        "path": "apps/anuncios/anuncios-0.2.2.tgz",
-        "sha256": "43e6f8b1d56cfb661f77cafa558d001939fa0bfb1f5644ecf9e873d6462ab9ee",
-        "size": 485186,
+        "path": "apps/anuncios/anuncios-0.2.3.tgz",
+        "sha256": "b3baead77ca632181ee8861ca7f08b1c2d2667d89b459f915d30e874d96632ab",
+        "size": 485270,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
