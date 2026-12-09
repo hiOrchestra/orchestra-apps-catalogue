@@ -508,6 +508,40 @@
         }
       ],
       "changelog": {
+        "0.13.0": [
+          {
+            "es": "Servicios y productos y Tareas son ahora tablas: columnas reales, vistas con su recuento, búsqueda, orden, selección de varios y un solo menú por fila.",
+            "en": "Services and products and Tasks are now tables: real columns, views with their counts, search, sorting, multi-select and one menu per row."
+          },
+          {
+            "es": "La ficha de una venta enseña su etapa en la barra del embudo (pulsa otra para moverla) y sus cifras en una franja; la actividad se lee como un historial.",
+            "en": "A deal's page shows its stage on the pipeline bar (press another to move it) and its figures in one strip; the activity reads as a feed."
+          },
+          {
+            "es": "Todo lo que guardas, archivas o cambias se ve al momento, sin recargar la página.",
+            "en": "Everything you save, archive or change shows at once, without reloading the page."
+          },
+          {
+            "es": "Cada servicio guarda sus condiciones (plazo de entrega, forma de pago, qué va aparte) y las propuestas dicen esas.",
+            "en": "Each service keeps its terms (delivery time, payment split, what is apart) and proposals say those."
+          },
+          {
+            "es": "El catálogo avisa de un nombre parecido a otro que ya tienes, y tu agente ya no crea un servicio casi repetido sin decírtelo.",
+            "en": "The catalog warns of a name close to one you already have, and your agent no longer creates a near-duplicate service without telling you."
+          },
+          {
+            "es": "Las propuestas de tu agente que llevan una semana o más esperando lo dicen («Propuesta hace 13 días»).",
+            "en": "Your agent's suggestions that have waited a week or more say so (“Suggested 13 days ago”)."
+          },
+          {
+            "es": "Ajustes › Propuestas: «Tu web» se rellena con la web de la que se leyó el estilo, y los planes mensuales solo aparecen si tu empresa los vende.",
+            "en": "Settings › Proposals: “Your website” is filled with the site the look was read from, and monthly plans only show if your company sells them."
+          },
+          {
+            "es": "Los importes llevan punto de millar (9.000 €) y los botones de cada fila son discretos: un solo botón principal por página.",
+            "en": "Amounts group thousands (9,000 €) and row buttons are quiet: one main button per page."
+          }
+        ],
         "0.12.2": [
           {
             "es": "Hacer la propuesta ya no falla cuando tu agente añade preguntas para ti en la misma petición.",
@@ -883,19 +917,39 @@
       },
       "whatsNew": [
         {
-          "es": "Hacer la propuesta ya no falla cuando tu agente añade preguntas para ti en la misma petición.",
-          "en": "Making the proposal no longer fails when your agent adds questions for you in the same request."
+          "es": "Servicios y productos y Tareas son ahora tablas: columnas reales, vistas con su recuento, búsqueda, orden, selección de varios y un solo menú por fila.",
+          "en": "Services and products and Tasks are now tables: real columns, views with their counts, search, sorting, multi-select and one menu per row."
         },
         {
-          "es": "Toda la propuesta trata al cliente de una sola manera (de tú, de vosotros o de usted): si el texto las mezcla, el CRM se lo devuelve a tu agente para que lo corrija.",
-          "en": "The whole proposal addresses the client one way in Spanish (tú, vosotros or usted): if the text mixes them, the CRM sends it back to your agent to fix."
+          "es": "La ficha de una venta enseña su etapa en la barra del embudo (pulsa otra para moverla) y sus cifras en una franja; la actividad se lee como un historial.",
+          "en": "A deal's page shows its stage on the pipeline bar (press another to move it) and its figures in one strip; the activity reads as a feed."
         },
         {
-          "es": "Al leer tu estilo de tu web, unos titulares muy grandes y finos se leen como finos también en la propuesta.",
-          "en": "When your style is read from your website, very large, light-looking headlines come out light on the proposal too."
+          "es": "Todo lo que guardas, archivas o cambias se ve al momento, sin recargar la página.",
+          "en": "Everything you save, archive or change shows at once, without reloading the page."
+        },
+        {
+          "es": "Cada servicio guarda sus condiciones (plazo de entrega, forma de pago, qué va aparte) y las propuestas dicen esas.",
+          "en": "Each service keeps its terms (delivery time, payment split, what is apart) and proposals say those."
+        },
+        {
+          "es": "El catálogo avisa de un nombre parecido a otro que ya tienes, y tu agente ya no crea un servicio casi repetido sin decírtelo.",
+          "en": "The catalog warns of a name close to one you already have, and your agent no longer creates a near-duplicate service without telling you."
+        },
+        {
+          "es": "Las propuestas de tu agente que llevan una semana o más esperando lo dicen («Propuesta hace 13 días»).",
+          "en": "Your agent's suggestions that have waited a week or more say so (“Suggested 13 days ago”)."
+        },
+        {
+          "es": "Ajustes › Propuestas: «Tu web» se rellena con la web de la que se leyó el estilo, y los planes mensuales solo aparecen si tu empresa los vende.",
+          "en": "Settings › Proposals: “Your website” is filled with the site the look was read from, and monthly plans only show if your company sells them."
+        },
+        {
+          "es": "Los importes llevan punto de millar (9.000 €) y los botones de cada fila son discretos: un solo botón principal por página.",
+          "en": "Amounts group thousands (9,000 €) and row buttons are quiet: one main button per page."
         }
       ],
-      "version": "0.12.2",
+      "version": "0.13.0",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -914,9 +968,9 @@
         "crm_intake"
       ],
       "package": {
-        "path": "apps/crm/crm-0.12.2.tgz",
-        "sha256": "5a07b78cf7f4acf73ba43db86246f674dc8c25dd953405fbc5b95b7c09c85c16",
-        "size": 902262,
+        "path": "apps/crm/crm-0.13.0.tgz",
+        "sha256": "0e3af49147129a542dc03c9b0fe9d44c722ea828ecde1409c175b15e97607944",
+        "size": 909042,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
