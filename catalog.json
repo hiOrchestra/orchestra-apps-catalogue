@@ -508,6 +508,16 @@
         }
       ],
       "changelog": {
+        "0.12.0": [
+          {
+            "es": "El CRM hace la propuesta: tu agente escribe el contenido y el CRM compone el PDF con el estilo de tu empresa y el logo del cliente, comprueba que las páginas quedan bien y la deja en la venta, que pasa a «Propuesta». Cada cambio que pidas es una versión nueva de la misma propuesta; las anteriores se guardan.",
+            "en": "The CRM makes the proposal: your agent writes the content and the CRM lays out the PDF in your company's style with the client's logo, checks that the pages come out right and leaves it on the deal, which moves to “Propuesta”. Each change you ask for is a new version of the same proposal; earlier ones are kept."
+          },
+          {
+            "es": "Tu estilo se lee solo de tu web la primera vez (tipografía, color y logo) y lo corriges en Ajustes, Propuestas. El IVA y la validez salen de ahí, y la propuesta va en el idioma del cliente.",
+            "en": "Your style is read from your website the first time (typeface, colour and logo) and you correct it in Settings, Proposals. VAT and validity come from there, and the proposal is in the client's language."
+          }
+        ],
         "0.11.2": [
           {
             "es": "La actividad va de lo más reciente a lo más antiguo según la hora de cada entrada, y cada una muestra la suya. Una hora que tu agente apunta sin zona es la de tu empresa.",
@@ -853,15 +863,15 @@
       },
       "whatsNew": [
         {
-          "es": "La actividad va de lo más reciente a lo más antiguo según la hora de cada entrada, y cada una muestra la suya. Una hora que tu agente apunta sin zona es la de tu empresa.",
-          "en": "The activity runs newest to oldest by each entry's time, and each one shows it. A time your agent notes with no zone is your company's."
+          "es": "El CRM hace la propuesta: tu agente escribe el contenido y el CRM compone el PDF con el estilo de tu empresa y el logo del cliente, comprueba que las páginas quedan bien y la deja en la venta, que pasa a «Propuesta». Cada cambio que pidas es una versión nueva de la misma propuesta; las anteriores se guardan.",
+          "en": "The CRM makes the proposal: your agent writes the content and the CRM lays out the PDF in your company's style with the client's logo, checks that the pages come out right and leaves it on the deal, which moves to “Propuesta”. Each change you ask for is a new version of the same proposal; earlier ones are kept."
         },
         {
-          "es": "Una entrada que quitas de la actividad desaparece al momento; si no se pudo quitar, te lo dice.",
-          "en": "An entry you remove from the activity goes at once; if it could not be removed, it says so."
+          "es": "Tu estilo se lee solo de tu web la primera vez (tipografía, color y logo) y lo corriges en Ajustes, Propuestas. El IVA y la validez salen de ahí, y la propuesta va en el idioma del cliente.",
+          "en": "Your style is read from your website the first time (typeface, colour and logo) and you correct it in Settings, Proposals. VAT and validity come from there, and the proposal is in the client's language."
         }
       ],
-      "version": "0.11.2",
+      "version": "0.12.0",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -880,9 +890,9 @@
         "crm_intake"
       ],
       "package": {
-        "path": "apps/crm/crm-0.11.2.tgz",
-        "sha256": "640a979e26ca1818546e795ae5bbb3f040f274433ff344d0074d8fd748d98df1",
-        "size": 891454,
+        "path": "apps/crm/crm-0.12.0.tgz",
+        "sha256": "b44e5ad540aab23355595c1289cfcd62fcb634f201f79346927f87aa1a09a5af",
+        "size": 901119,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
