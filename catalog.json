@@ -6211,6 +6211,20 @@
         }
       ],
       "changelog": {
+        "0.4.3": [
+          {
+            "es": "«Actualizar» tarda unos segundos, no más de un minuto: Google Ads se lee de una vez y en segundo plano. La página enseña la última lectura con su hora mientras tanto y va pintando cada parte según llega.",
+            "en": "«Refresh» takes a few seconds, not over a minute: Google Ads is read at once, in the background. Meanwhile the page shows the last read with its time and paints each part as it lands."
+          },
+          {
+            "es": "Si algo falla, dice qué parte y por qué («Google Ads tardó demasiado en dar las búsquedas»), nunca un error sin explicar. La comprobación de tu web va aparte: lenta o caída, no frena ni rompe la lectura de Google Ads.",
+            "en": "When something fails it says which part and why, never an unexplained error. Your website's check runs apart: slow or down, it neither slows nor breaks the read of Google Ads."
+          },
+          {
+            "es": "«Tu web» se lee en cuanto la guardas, y la web se sabe también cuando tus campañas están pausadas.",
+            "en": "«Your website» is read as soon as you save it, and the site is known even while your campaigns are paused."
+          }
+        ],
         "0.4.2": [
           {
             "es": "Medición comprueba tu web por ti: lee tu página y su código y dice, acción por acción, si tu web la envía a Google («Formulario de tu web — tu web lo envía, comprobado hoy»), qué no depende de tu web (el formulario dentro del anuncio, las llamadas) y avisa solo de problemas reales: una acción principal que tu web no envía, una conversión que ninguna acción tiene o que falta el modo de consentimiento.",
@@ -6416,15 +6430,19 @@
       },
       "whatsNew": [
         {
-          "es": "Medición comprueba tu web por ti: lee tu página y su código y dice, acción por acción, si tu web la envía a Google («Formulario de tu web — tu web lo envía, comprobado hoy»), qué no depende de tu web (el formulario dentro del anuncio, las llamadas) y avisa solo de problemas reales: una acción principal que tu web no envía, una conversión que ninguna acción tiene o que falta el modo de consentimiento.",
-          "en": "Measurement checks your website for you: it reads your page and its code and says, action by action, whether your website sends it to Google, what does not depend on your website (the form inside the ad, calls), and flags only real problems: a primary action your website does not send, a conversion no action has, or no consent mode."
+          "es": "«Actualizar» tarda unos segundos, no más de un minuto: Google Ads se lee de una vez y en segundo plano. La página enseña la última lectura con su hora mientras tanto y va pintando cada parte según llega.",
+          "en": "«Refresh» takes a few seconds, not over a minute: Google Ads is read at once, in the background. Meanwhile the page shows the last read with its time and paints each part as it lands."
         },
         {
-          "es": "Medición ya no avisa de «un contacto puede contarse dos veces» cuando dos acciones principales cuentan en sitios distintos (el formulario de tu web y el formulario dentro del anuncio): solo avisa si las dos son del mismo origen. Cada acción dice su origen.",
-          "en": "Measurement no longer warns that «one contact may be counted twice» when two primary actions count in different places (your website's form and the form inside the ad): only when both have the same origin. Each action says its origin."
+          "es": "Si algo falla, dice qué parte y por qué («Google Ads tardó demasiado en dar las búsquedas»), nunca un error sin explicar. La comprobación de tu web va aparte: lenta o caída, no frena ni rompe la lectura de Google Ads.",
+          "en": "When something fails it says which part and why, never an unexplained error. Your website's check runs apart: slow or down, it neither slows nor breaks the read of Google Ads."
+        },
+        {
+          "es": "«Tu web» se lee en cuanto la guardas, y la web se sabe también cuando tus campañas están pausadas.",
+          "en": "«Your website» is read as soon as you save it, and the site is known even while your campaigns are paused."
         }
       ],
-      "version": "0.4.2",
+      "version": "0.4.3",
       "tables": [
         "anuncios_settings",
         "anuncios_campaigns",
@@ -6444,9 +6462,9 @@
         "anuncios_datacalls"
       ],
       "package": {
-        "path": "apps/anuncios/anuncios-0.4.2.tgz",
-        "sha256": "735c06c2bb179ce80fa38288db1ca19e4a402b8accfac542f42cc5b9fefa5ee3",
-        "size": 554321,
+        "path": "apps/anuncios/anuncios-0.4.3.tgz",
+        "sha256": "86f472bdcfa18fab9e00f30790d0666ed81dded1cb4a0ea30df88c7e593ebab7",
+        "size": 558190,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
