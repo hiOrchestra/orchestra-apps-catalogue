@@ -6211,6 +6211,16 @@
         }
       ],
       "changelog": {
+        "0.4.2": [
+          {
+            "es": "Medición comprueba tu web por ti: lee tu página y su código y dice, acción por acción, si tu web la envía a Google («Formulario de tu web — tu web lo envía, comprobado hoy»), qué no depende de tu web (el formulario dentro del anuncio, las llamadas) y avisa solo de problemas reales: una acción principal que tu web no envía, una conversión que ninguna acción tiene o que falta el modo de consentimiento.",
+            "en": "Measurement checks your website for you: it reads your page and its code and says, action by action, whether your website sends it to Google, what does not depend on your website (the form inside the ad, calls), and flags only real problems: a primary action your website does not send, a conversion no action has, or no consent mode."
+          },
+          {
+            "es": "Medición ya no avisa de «un contacto puede contarse dos veces» cuando dos acciones principales cuentan en sitios distintos (el formulario de tu web y el formulario dentro del anuncio): solo avisa si las dos son del mismo origen. Cada acción dice su origen.",
+            "en": "Measurement no longer warns that «one contact may be counted twice» when two primary actions count in different places (your website's form and the form inside the ad): only when both have the same origin. Each action says its origin."
+          }
+        ],
         "0.4.1": [
           {
             "es": "Ajustes ya tiene «Tope de pausa (€)» (faltaba el campo) y «Cuenta de anunciante» enseña el nombre de la cuenta, no un número.",
@@ -6406,19 +6416,15 @@
       },
       "whatsNew": [
         {
-          "es": "Ajustes ya tiene «Tope de pausa (€)» (faltaba el campo) y «Cuenta de anunciante» enseña el nombre de la cuenta, no un número.",
-          "en": "Settings now has «Pause cap (€)» (the field was missing) and «Advertiser account» shows the account's name, not a number."
+          "es": "Medición comprueba tu web por ti: lee tu página y su código y dice, acción por acción, si tu web la envía a Google («Formulario de tu web — tu web lo envía, comprobado hoy»), qué no depende de tu web (el formulario dentro del anuncio, las llamadas) y avisa solo de problemas reales: una acción principal que tu web no envía, una conversión que ninguna acción tiene o que falta el modo de consentimiento.",
+          "en": "Measurement checks your website for you: it reads your page and its code and says, action by action, whether your website sends it to Google, what does not depend on your website (the form inside the ad, calls), and flags only real problems: a primary action your website does not send, a conversion no action has, or no consent mode."
         },
         {
-          "es": "Una palabra para cada cosa, en todas partes: «presupuesto diario» (lo que suman tus campañas al día), «tope de pausa» (lo que pausa los anuncios si hoy se pasa) y «máximo por cliente».",
-          "en": "One word for each thing, everywhere: «daily budget» (what your campaigns add up to per day), «pause cap» (what pauses the ads if today goes over) and «maximum per client»."
-        },
-        {
-          "es": "Tu propio agente puede cambiar cualquier ajuste de Anuncios si eres propietario o administrador; el agente de un equipo o el de otra persona, no, y se le dice por qué.",
-          "en": "Your own agent can change any Ads setting if you are an owner or admin; a team's agent or someone else's cannot, and is told why."
+          "es": "Medición ya no avisa de «un contacto puede contarse dos veces» cuando dos acciones principales cuentan en sitios distintos (el formulario de tu web y el formulario dentro del anuncio): solo avisa si las dos son del mismo origen. Cada acción dice su origen.",
+          "en": "Measurement no longer warns that «one contact may be counted twice» when two primary actions count in different places (your website's form and the form inside the ad): only when both have the same origin. Each action says its origin."
         }
       ],
-      "version": "0.4.1",
+      "version": "0.4.2",
       "tables": [
         "anuncios_settings",
         "anuncios_campaigns",
@@ -6438,9 +6444,9 @@
         "anuncios_datacalls"
       ],
       "package": {
-        "path": "apps/anuncios/anuncios-0.4.1.tgz",
-        "sha256": "03251715e16ccb7e387a72ac19b1481d7e28ae30adf0a90b480f872ca7e23790",
-        "size": 549883,
+        "path": "apps/anuncios/anuncios-0.4.2.tgz",
+        "sha256": "735c06c2bb179ce80fa38288db1ca19e4a402b8accfac542f42cc5b9fefa5ee3",
+        "size": 554321,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
