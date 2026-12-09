@@ -508,6 +508,12 @@
         }
       ],
       "changelog": {
+        "0.12.1": [
+          {
+            "es": "Las etiquetas fijas de la propuesta ya no tutean («Lo que incluye», «Lo que necesitamos»): el tratamiento lo pone el texto, y no se mezclan.",
+            "en": "The proposal's fixed labels no longer address the reader directly (“What is included”, “What we need”): the text sets the tone, and the two never mix."
+          }
+        ],
         "0.12.0": [
           {
             "es": "El CRM hace la propuesta: tu agente escribe el contenido y el CRM compone el PDF con el estilo de tu empresa y el logo del cliente, comprueba que las páginas quedan bien y la deja en la venta, que pasa a «Propuesta». Cada cambio que pidas es una versión nueva de la misma propuesta; las anteriores se guardan.",
@@ -863,15 +869,11 @@
       },
       "whatsNew": [
         {
-          "es": "El CRM hace la propuesta: tu agente escribe el contenido y el CRM compone el PDF con el estilo de tu empresa y el logo del cliente, comprueba que las páginas quedan bien y la deja en la venta, que pasa a «Propuesta». Cada cambio que pidas es una versión nueva de la misma propuesta; las anteriores se guardan.",
-          "en": "The CRM makes the proposal: your agent writes the content and the CRM lays out the PDF in your company's style with the client's logo, checks that the pages come out right and leaves it on the deal, which moves to “Propuesta”. Each change you ask for is a new version of the same proposal; earlier ones are kept."
-        },
-        {
-          "es": "Tu estilo se lee solo de tu web la primera vez (tipografía, color y logo) y lo corriges en Ajustes, Propuestas. El IVA y la validez salen de ahí, y la propuesta va en el idioma del cliente.",
-          "en": "Your style is read from your website the first time (typeface, colour and logo) and you correct it in Settings, Proposals. VAT and validity come from there, and the proposal is in the client's language."
+          "es": "Las etiquetas fijas de la propuesta ya no tutean («Lo que incluye», «Lo que necesitamos»): el tratamiento lo pone el texto, y no se mezclan.",
+          "en": "The proposal's fixed labels no longer address the reader directly (“What is included”, “What we need”): the text sets the tone, and the two never mix."
         }
       ],
-      "version": "0.12.0",
+      "version": "0.12.1",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -890,9 +892,9 @@
         "crm_intake"
       ],
       "package": {
-        "path": "apps/crm/crm-0.12.0.tgz",
-        "sha256": "b44e5ad540aab23355595c1289cfcd62fcb634f201f79346927f87aa1a09a5af",
-        "size": 901119,
+        "path": "apps/crm/crm-0.12.1.tgz",
+        "sha256": "02dfb31629acef1c5d729da329813ade98764e58d1a4c8312bb743fcbcce79d2",
+        "size": 901175,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
