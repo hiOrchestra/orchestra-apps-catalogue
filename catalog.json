@@ -6174,7 +6174,7 @@
         ]
       },
       "outward": [
-        "The changes you approve (negatives, budgets, pauses) are applied in your Google Ads account by your agent.",
+        "The changes you approve (negatives, budgets, pauses, new keywords) are applied in your Google Ads account by your agent.",
         "When today's spend passes the figure you set («Pausar si hoy se pasa de»), your agent pauses your active campaigns in Google Ads within minutes. Nothing else is changed without your yes."
       ],
       "outwardVia": [
@@ -6211,6 +6211,24 @@
         }
       ],
       "changelog": {
+        "0.4.0": [
+          {
+            "es": "Tu objetivo: lo que vale un cliente, lo máximo que pagas por uno y cuántos quieres al mes. «Cómo va» abre con «Este mes: N clientes de M, a X € cada uno (tope Y €)», el ritmo y de dónde salen; campañas, búsquedas y clientes dicen cuándo pasan de tu tope y por qué.",
+            "en": "Your target: what a client is worth, the most you pay for one and how many you want a month. «Overview» opens with «This month: N clients of M, at X each (cap Y)», the pace and where they come from; campaigns, searches and clients say when they pass your cap and why."
+          },
+          {
+            "es": "Informe mensual contra tu objetivo: contactos, aceptados, clientes, coste por cliente frente a tu tope, qué funcionó por búsqueda y servicio, y el plan del mes siguiente como propuestas que apruebas de una vez.",
+            "en": "Monthly report against your target: contacts, accepted, clients, cost per client against your cap, what worked by search and service, and next month's plan as proposals you approve in one go."
+          },
+          {
+            "es": "«Palabras»: tu agente propone palabras clave nuevas y el módulo enseña de cada una cuánto se busca al mes, lo que cuesta el clic y la competencia (datos de Google Ads vía DataForSEO, con su fecha y lo que costaron), y lo que traería con tu presupuesto. «Añadir» la deja lista para que tu agente la añada.",
+            "en": "«Keywords»: your agent proposes new keywords and the module shows for each how much it is searched per month, what a click costs and the competition (Google Ads data via DataForSEO, dated and with what it cost), and what it would bring with your budget. «Add» leaves it ready for your agent to add."
+          },
+          {
+            "es": "Historial dice «Excluir búsqueda «…»», como Cambios, y explica el porqué completo también en el móvil.",
+            "en": "History says «Exclude search «…»», like Changes, and shows the whole reason on a phone too."
+          }
+        ],
         "0.3.3": [
           {
             "es": "«Medición» habla en palabras, dice qué acción guía las pujas y ofrece el arreglo con «Pídeselo a tu agente» cuando un contacto cuenta dos veces o una visita cuenta como contacto. Sin gasto dice «Sin datos», no «Bien».",
@@ -6374,23 +6392,23 @@
       },
       "whatsNew": [
         {
-          "es": "«Medición» habla en palabras, dice qué acción guía las pujas y ofrece el arreglo con «Pídeselo a tu agente» cuando un contacto cuenta dos veces o una visita cuenta como contacto. Sin gasto dice «Sin datos», no «Bien».",
-          "en": "«Measurement» speaks in words, says which action guides bidding and offers the fix with «Ask your agent» when a contact counts twice or a visit counts as a contact. With no spend it says «No data», not «Fine»."
+          "es": "Tu objetivo: lo que vale un cliente, lo máximo que pagas por uno y cuántos quieres al mes. «Cómo va» abre con «Este mes: N clientes de M, a X € cada uno (tope Y €)», el ritmo y de dónde salen; campañas, búsquedas y clientes dicen cuándo pasan de tu tope y por qué.",
+          "en": "Your target: what a client is worth, the most you pay for one and how many you want a month. «Overview» opens with «This month: N clients of M, at X each (cap Y)», the pace and where they come from; campaigns, searches and clients say when they pass your cap and why."
         },
         {
-          "es": "Ningún «Error 502»: si Orchestra no responde, la página lo dice en claro. Mientras se lee Google Ads hay un solo «Leyendo…», sin «Lectura antigua».",
-          "en": "No more «Error 502»: when Orchestra does not answer, the page says so plainly. While Google Ads is read there is one «Reading…», no «Old read»."
+          "es": "Informe mensual contra tu objetivo: contactos, aceptados, clientes, coste por cliente frente a tu tope, qué funcionó por búsqueda y servicio, y el plan del mes siguiente como propuestas que apruebas de una vez.",
+          "en": "Monthly report against your target: contacts, accepted, clients, cost per client against your cap, what worked by search and service, and next month's plan as proposals you approve in one go."
         },
         {
-          "es": "Campaña: las palabras sin clics se pliegan, cada una dice su concordancia, y queda claro que son de los últimos 30 días. «Cómo va»: el punto de hoy con su cifra y «ayer …» en vez de «antes 0,00 €».",
-          "en": "Campaign: keywords with no clicks fold, each says its match type, and it is clear they are of the last 30 days. «Cómo va»: today's point with its figure and «yesterday …» instead of «before €0.00»."
+          "es": "«Palabras»: tu agente propone palabras clave nuevas y el módulo enseña de cada una cuánto se busca al mes, lo que cuesta el clic y la competencia (datos de Google Ads vía DataForSEO, con su fecha y lo que costaron), y lo que traería con tu presupuesto. «Añadir» la deja lista para que tu agente la añada.",
+          "en": "«Keywords»: your agent proposes new keywords and the module shows for each how much it is searched per month, what a click costs and the competition (Google Ads data via DataForSEO, dated and with what it cost), and what it would bring with your budget. «Add» leaves it ready for your agent to add."
         },
         {
-          "es": "«Informes» vacío ofrece activarlo con tu agente; en el móvil, el «Por qué» de cada cambio se lee entero.",
-          "en": "An empty «Reviews» offers turning it on with your agent; on a phone, each change's «Why» reads whole."
+          "es": "Historial dice «Excluir búsqueda «…»», como Cambios, y explica el porqué completo también en el móvil.",
+          "en": "History says «Exclude search «…»», like Changes, and shows the whole reason on a phone too."
         }
       ],
-      "version": "0.3.3",
+      "version": "0.4.0",
       "tables": [
         "anuncios_settings",
         "anuncios_campaigns",
@@ -6405,12 +6423,14 @@
         "anuncios_alerts",
         "anuncios_events",
         "anuncios_reviews",
-        "anuncios_conversions"
+        "anuncios_conversions",
+        "anuncios_ideas",
+        "anuncios_datacalls"
       ],
       "package": {
-        "path": "apps/anuncios/anuncios-0.3.3.tgz",
-        "sha256": "deee8ab7a9590e2f42ae9dd2223267ff0cbf72d472e7e2de8ddd1fa47899afc4",
-        "size": 526264,
+        "path": "apps/anuncios/anuncios-0.4.0.tgz",
+        "sha256": "c2e811f145bfc04c23a70c5689e88afbb2619796bbae5b93192861eb0ee294fe",
+        "size": 547222,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
@@ -6425,7 +6445,49 @@
         "variables": [],
         "channels": [],
         "processes": 0,
-        "skills": []
+        "skills": [],
+        "keys": [
+          {
+            "name": "DATAFORSEO_LOGIN",
+            "kind": "secret",
+            "label": {
+              "es": "Usuario de DataForSEO",
+              "en": "DataForSEO login"
+            },
+            "optional": true,
+            "why": {
+              "es": "«Palabras» enseña cuánto se busca cada idea, lo que cuesta el clic y la competencia: esos datos salen de DataForSEO. Cada consulta se paga a DataForSEO (céntimos) y el módulo apunta lo que costó.",
+              "en": "«Keywords» shows how much each idea is searched, what a click costs and the competition: that data comes from DataForSEO. Each query is paid to DataForSEO (cents) and the module records what it cost."
+            },
+            "where": {
+              "es": "DataForSEO › API Access (app.dataforseo.com/api-access): el usuario y la contraseña de la API, no los de entrar en la web. Si ya los usas en otro módulo, son los mismos.",
+              "en": "DataForSEO › API Access (app.dataforseo.com/api-access): the API login and password, not the ones you sign in to the website with. If another module already uses them, they are the same."
+            },
+            "hosts": [
+              "api.dataforseo.com"
+            ]
+          },
+          {
+            "name": "DATAFORSEO_PASSWORD",
+            "kind": "secret",
+            "label": {
+              "es": "Contraseña de DataForSEO",
+              "en": "DataForSEO password"
+            },
+            "optional": true,
+            "why": {
+              "es": "Va con el usuario de DataForSEO.",
+              "en": "It goes with the DataForSEO login."
+            },
+            "where": {
+              "es": "DataForSEO › API Access: la contraseña de la API.",
+              "en": "DataForSEO › API Access: the API password."
+            },
+            "hosts": [
+              "api.dataforseo.com"
+            ]
+          }
+        ]
       },
       "emoji": "📣",
       "i18n": {
@@ -6465,7 +6527,7 @@
             }
           ],
           "outward": [
-            "Los cambios que apruebas (negativas, presupuestos, pausas) los aplica tu agente en tu cuenta de Google Ads.",
+            "Los cambios que apruebas (negativas, presupuestos, pausas, palabras clave nuevas) los aplica tu agente en tu cuenta de Google Ads.",
             "Cuando lo gastado hoy pasa de la cifra que pongas («Pausar si hoy se pasa de»), tu agente pausa tus campañas activas en Google Ads en unos minutos. Nada más cambia sin tu sí."
           ],
           "needs": {
