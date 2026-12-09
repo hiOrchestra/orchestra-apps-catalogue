@@ -532,6 +532,20 @@
         }
       ],
       "changelog": {
+        "0.13.5": [
+          {
+            "es": "Si alguien envía el formulario dos veces el mismo día, sigue siendo un lead, y lo que el segundo envío dice de su origen (el consentimiento de anuncios, la página, el clic) ya no se pierde.",
+            "en": "If someone sends the form twice the same day it is still one lead, and what the second one says of its origin (ads consent, page, click) is no longer lost."
+          },
+          {
+            "es": "Lo que tu agente escribió hace días ya no dice «hoy» ni «ayer»: lleva su fecha.",
+            "en": "What your agent wrote days ago no longer says “today” or “yesterday”: it carries its date."
+          },
+          {
+            "es": "En Leads, una cola vacía dice que estás al día («Nada por responder»), no que cambies de filtro.",
+            "en": "In Leads, an empty queue says you are up to date (“Nothing to answer”), not to change a filter."
+          }
+        ],
         "0.13.4": [
           {
             "es": "«Aprobar y enviar» solo se ofrece cuando el correo puede salir. Si tu equipo no tiene un Gmail conectado, la página lo dice y te deja pedírselo a tu agente; si aún no se sabe, el botón es «Aprobar» y explica qué pasará.",
@@ -993,31 +1007,19 @@
       },
       "whatsNew": [
         {
-          "es": "«Aprobar y enviar» solo se ofrece cuando el correo puede salir. Si tu equipo no tiene un Gmail conectado, la página lo dice y te deja pedírselo a tu agente; si aún no se sabe, el botón es «Aprobar» y explica qué pasará.",
-          "en": "“Approve and send” is offered only when the email can go out. If your team has no Gmail connected, the page says so and lets you ask your agent; while it cannot know, the button is “Approve” and says what will happen."
+          "es": "Si alguien envía el formulario dos veces el mismo día, sigue siendo un lead, y lo que el segundo envío dice de su origen (el consentimiento de anuncios, la página, el clic) ya no se pierde.",
+          "en": "If someone sends the form twice the same day it is still one lead, and what the second one says of its origin (ads consent, page, click) is no longer lost."
         },
         {
-          "es": "Lo que propone tu agente se ve igual en Inicio, Tareas y cada ficha: de quién es, qué es, cuánto espera en gris, el correo con Para y Asunto, y los botones siempre en el mismo sitio. Inicio y Tareas cuentan lo mismo que el menú.",
-          "en": "What your agent suggests looks the same on Home, Tasks and every record: whose it is, what it is, how long it has waited in grey, the email with To and Subject, and the buttons always in the same place. Home and Tasks count the same as the menu."
+          "es": "Lo que tu agente escribió hace días ya no dice «hoy» ni «ayer»: lleva su fecha.",
+          "en": "What your agent wrote days ago no longer says “today” or “yesterday”: it carries its date."
         },
         {
-          "es": "Una sola palabra, «venta», en todo el módulo, y su título sin «Negocio con…». Tareas separa tus tareas de las propuestas de tu agente. Las guías explican qué es un lead, una venta, la probabilidad y el previsto.",
-          "en": "One word, “venta”, across the Spanish module, and a deal’s title without the prefix. Tasks separates your tasks from your agent’s suggestions. The guides explain what a lead, a deal, the probability and the forecast are."
-        },
-        {
-          "es": "Informes: un solo «% ganadas» (ganadas de las cerradas), dónde están tus ventas abiertas, lo ganado cada mes, y columnas con nombre claro. Una venta sin importe dice «Sin importe» en todas partes, y una cuota de 0 € ya no se escribe.",
-          "en": "Reports: one “% won” (won out of closed), where your open deals stand, what was won each month, and clearly named columns. A deal with no amount says “No amount” everywhere, and a fee of 0 is no longer written."
-        },
-        {
-          "es": "Ventas: columnas de ancho fijo con las vacías estrechas, el siguiente paso entero y tres cifras con su explicación. En la ficha, la etapa se dice una vez, «Quitar» está en «Más», cada nota dice quién la escribió y los colores de alarma quedan para lo atrasado.",
-          "en": "Deals: fixed-width columns with empty ones narrow, the whole next step and three explained figures. On a record, the stage is said once, “Remove” is inside “More”, each note says who wrote it and alarm colours are kept for what is overdue."
-        },
-        {
-          "es": "Un lead tiene un solo estado, y su botón principal va con lo que leyó tu agente (si no encaja, «Descartar»). En la ficha de una empresa puedes pedir a tu agente que complete el logo, el NIF o la dirección.",
-          "en": "A lead has one state, and its main button follows your agent’s reading (if it does not fit, “Discard”). On a company’s page you can ask your agent to fill in the logo, tax id or address."
+          "es": "En Leads, una cola vacía dice que estás al día («Nada por responder»), no que cambies de filtro.",
+          "en": "In Leads, an empty queue says you are up to date (“Nothing to answer”), not to change a filter."
         }
       ],
-      "version": "0.13.4",
+      "version": "0.13.5",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -1036,9 +1038,9 @@
         "crm_intake"
       ],
       "package": {
-        "path": "apps/crm/crm-0.13.4.tgz",
-        "sha256": "a664adce30729de6d509ea30ea34adfcabb702a4350e0e49e0b97a119654f52a",
-        "size": 917875,
+        "path": "apps/crm/crm-0.13.5.tgz",
+        "sha256": "8e74e62a9e26c5311b6168e808c65fc2c6af6eb09f07560ed51055bdc1b25f44",
+        "size": 918965,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
