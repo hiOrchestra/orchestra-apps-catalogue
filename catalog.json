@@ -559,6 +559,12 @@
         "Marketing"
       ],
       "changelog": {
+        "0.18.0": [
+          {
+            "es": "«Deshacer»: al descartar un lead o mover una venta de etapa, el aviso trae un botón para dejarlo como estaba.",
+            "en": "“Undo”: when you discard a lead or move a deal to another stage, the notice carries a button to put it back."
+          }
+        ],
         "0.17.1": [
           {
             "es": "En el móvil las cifras ya no se cortan con «…»: su nombre y su detalle ocupan dos líneas si hace falta. Y el eje de «Ganado cada mes» enseña sus importes enteros.",
@@ -1114,11 +1120,11 @@
       },
       "whatsNew": [
         {
-          "es": "En el móvil las cifras ya no se cortan con «…»: su nombre y su detalle ocupan dos líneas si hace falta. Y el eje de «Ganado cada mes» enseña sus importes enteros.",
-          "en": "On a phone the figures are no longer cut with “…”: their name and detail take two lines when needed. And the axis of “Won each month” shows its amounts whole."
+          "es": "«Deshacer»: al descartar un lead o mover una venta de etapa, el aviso trae un botón para dejarlo como estaba.",
+          "en": "“Undo”: when you discard a lead or move a deal to another stage, the notice carries a button to put it back."
         }
       ],
-      "version": "0.17.1",
+      "version": "0.18.0",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -1137,9 +1143,9 @@
         "crm_intake"
       ],
       "package": {
-        "path": "apps/crm/crm-0.17.1.tgz",
-        "sha256": "93f517e9ab7ca798ab3fd461199c51506b9150f8bde076cebdee6aeb8b872b5d",
-        "size": 929906,
+        "path": "apps/crm/crm-0.18.0.tgz",
+        "sha256": "f9f0197a237dfde169a4b3d1fb7b16707258538b6eafd55edc8162e2137fa701",
+        "size": 930281,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
