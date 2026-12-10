@@ -559,6 +559,28 @@
         "Marketing"
       ],
       "changelog": {
+        "0.19.0": [
+          {
+            "es": "«Oportunidades» es la palabra en todo el CRM: el menú, los botones, las fichas y los avisos dicen lo mismo. «Calificado» y «Encaja / Quizá / No encaja» se explican al pasar el ratón y en «Cómo funciona».",
+            "en": "One word for it across the CRM: the menu, the buttons, the records and the notices say the same. “Qualified” and “Good fit / Maybe / Not a fit” are explained on hover and in “How it works”."
+          },
+          {
+            "es": "«Deshacer» después de cada decisión: aprobar o descartar un correo, aceptar o descartar lo que propone tu agente, cualificar un lead, marcar un paso como hecho, y ganar, perder o mover una oportunidad. Lo que ya salió no vuelve.",
+            "en": "“Undo” after every decision: approving or dropping an email, accepting or dismissing what your agent proposes, qualifying a lead, marking a step done, and winning, losing or moving a deal. What already went out does not come back."
+          },
+          {
+            "es": "La ficha de una oportunidad ya no deja media página en blanco: lo que incluye, su propuesta y su presupuesto van en el centro con la actividad, y a un lado sus datos. Cada entrada de la actividad dice quién la hizo. «Sin siguiente paso» se dice una sola vez.",
+            "en": "A deal's page no longer leaves half of it blank: what it includes, its proposal and its quote sit in the middle with the activity, its facts at the side. Every activity entry says who did it. “No next step” is said once."
+          },
+          {
+            "es": "Listas más limpias: Contactos con las mismas columnas en cada fila y un solo formato de teléfono; Empresas con lo que valen sus oportunidades abiertas y el sector entero; Oportunidades sin columnas cortadas. Un solo formato de dinero en Hoy e Informes.",
+            "en": "Cleaner lists: Contacts with the same columns on every row and one phone format; Companies with what their open deals are worth and the whole industry; Deals with no cut columns. One money format on Today and Reports."
+          },
+          {
+            "es": "El panel de un lead es más ancho y sin fondo borroso. En el móvil, el nombre del lugar no se repite bajo el selector y «Ajustes» está en la lista.",
+            "en": "A lead's panel is wider, with no blurred background. On a phone the place's name is not repeated under the selector and “Settings” is in the list."
+          }
+        ],
         "0.18.1": [
           {
             "es": "«Aprobar» está siempre en el correo que escribió tu agente, también en la venta y en el lead; sin Gmail conectado se aprueba ahora y sale cuando lo haya. Los datos de una ficha y el siguiente paso de la lista ya no se cortan.",
@@ -1126,11 +1148,27 @@
       },
       "whatsNew": [
         {
-          "es": "«Aprobar» está siempre en el correo que escribió tu agente, también en la venta y en el lead; sin Gmail conectado se aprueba ahora y sale cuando lo haya. Los datos de una ficha y el siguiente paso de la lista ya no se cortan.",
-          "en": "“Approve” is always on the email your agent wrote, on the deal and the lead too; with no Gmail connected you approve now and it goes out once there is one. A record's details and the list's next step are no longer cut."
+          "es": "«Oportunidades» es la palabra en todo el CRM: el menú, los botones, las fichas y los avisos dicen lo mismo. «Calificado» y «Encaja / Quizá / No encaja» se explican al pasar el ratón y en «Cómo funciona».",
+          "en": "One word for it across the CRM: the menu, the buttons, the records and the notices say the same. “Qualified” and “Good fit / Maybe / Not a fit” are explained on hover and in “How it works”."
+        },
+        {
+          "es": "«Deshacer» después de cada decisión: aprobar o descartar un correo, aceptar o descartar lo que propone tu agente, cualificar un lead, marcar un paso como hecho, y ganar, perder o mover una oportunidad. Lo que ya salió no vuelve.",
+          "en": "“Undo” after every decision: approving or dropping an email, accepting or dismissing what your agent proposes, qualifying a lead, marking a step done, and winning, losing or moving a deal. What already went out does not come back."
+        },
+        {
+          "es": "La ficha de una oportunidad ya no deja media página en blanco: lo que incluye, su propuesta y su presupuesto van en el centro con la actividad, y a un lado sus datos. Cada entrada de la actividad dice quién la hizo. «Sin siguiente paso» se dice una sola vez.",
+          "en": "A deal's page no longer leaves half of it blank: what it includes, its proposal and its quote sit in the middle with the activity, its facts at the side. Every activity entry says who did it. “No next step” is said once."
+        },
+        {
+          "es": "Listas más limpias: Contactos con las mismas columnas en cada fila y un solo formato de teléfono; Empresas con lo que valen sus oportunidades abiertas y el sector entero; Oportunidades sin columnas cortadas. Un solo formato de dinero en Hoy e Informes.",
+          "en": "Cleaner lists: Contacts with the same columns on every row and one phone format; Companies with what their open deals are worth and the whole industry; Deals with no cut columns. One money format on Today and Reports."
+        },
+        {
+          "es": "El panel de un lead es más ancho y sin fondo borroso. En el móvil, el nombre del lugar no se repite bajo el selector y «Ajustes» está en la lista.",
+          "en": "A lead's panel is wider, with no blurred background. On a phone the place's name is not repeated under the selector and “Settings” is in the list."
         }
       ],
-      "version": "0.18.1",
+      "version": "0.19.0",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -1149,9 +1187,9 @@
         "crm_intake"
       ],
       "package": {
-        "path": "apps/crm/crm-0.18.1.tgz",
-        "sha256": "19a7b7d48a830b5451842a1803a9c667bca195ce0a14c7a1eaccf559651a4961",
-        "size": 930124,
+        "path": "apps/crm/crm-0.19.0.tgz",
+        "sha256": "0b3a4833d698855b30c65e6732c388883f075e522cc514b7e54c5a7ff4716991",
+        "size": 931657,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
@@ -1173,22 +1211,22 @@
         "es": {
           "name": "CRM",
           "category": "Ventas",
-          "summary": "Tus clientes a lo largo de su vida —leads, ventas, lo que compran y lo que tienen— con tu agente haciendo el seguimiento.",
-          "promise": "Cada cliente con su etapa, lo que tiene y paga, y si puede irse; cada venta con sus líneas y su siguiente paso, con el correo escrito. Tú decides.",
-          "description": "Quien te escribe llega como Lead, leído por tu agente; cada venta lleva sus líneas de tu catálogo («810 € una vez + 12 €/mes») y su siguiente paso; al ganarla, lo recurrente pasa a ser un servicio contratado del cliente, con sus renovaciones y finales vigilados; los clientes en riesgo salen con el porqué. Empresas y contactos guardan la cronología de cada correo, reunión y nota. No sale nada sin ti.",
+          "summary": "Tus clientes a lo largo de su vida —leads, oportunidades, lo que compran y lo que tienen— con tu agente haciendo el seguimiento.",
+          "promise": "Cada cliente con su etapa, lo que tiene y paga, y si puede irse; cada oportunidad con sus líneas y su siguiente paso, con el correo escrito. Tú decides.",
+          "description": "Quien te escribe llega como Lead, leído por tu agente; cada oportunidad lleva sus líneas de tu catálogo («810 € una vez + 12 €/mes») y su siguiente paso; al ganarla, lo recurrente pasa a ser un servicio contratado del cliente, con sus renovaciones y finales vigilados; los clientes en riesgo salen con el porqué. Empresas y contactos guardan la cronología de cada correo, reunión y nota. No sale nada sin ti.",
           "brief": {
-            "user": "Quien lleva las ventas de una pequeña empresa de servicios",
+            "user": "Quien lleva las oportunidades de una pequeña empresa de servicios",
             "frequency": "Cada día",
             "questions": [
               "¿Qué tengo que hacer hoy, y por qué?",
               "¿Quiénes son mis clientes, y en qué punto está cada uno?",
               "¿Qué intento vender, y cómo va?"
             ],
-            "primaryAction": "Contestar a un lead, o dar el siguiente paso de una venta o de un cliente en riesgo",
+            "primaryAction": "Contestar a un lead, o dar el siguiente paso de una oportunidad o de un cliente en riesgo",
             "answers": [
               "Hoy te dice lo que te espera por orden: quién te ha escrito, los pasos que te propone tu agente con su correo, los clientes en riesgo con el porqué y lo que se renueva pronto.",
               "Cada empresa tiene su etapa —Lead, En conversación, Cliente, Antiguo cliente— que se pone sola, con lo que tiene contratado, lo que paga al mes y si puede irse.",
-              "Cada venta dice lo que valen sus líneas, una vez y cada mes, y su etapa; al ganarla, lo recurrente pasa a ser un servicio contratado del cliente."
+              "Cada oportunidad dice lo que valen sus líneas, una vez y cada mes, y su etapa; al ganarla, lo recurrente pasa a ser un servicio contratado del cliente."
             ]
           },
           "how": [
@@ -1198,11 +1236,11 @@
             },
             {
               "title": "Tu agente lo lee y te propone",
-              "text": "Te dice si cada lead encaja; para cada venta y cada cliente en riesgo, el siguiente paso con el correo ya escrito."
+              "text": "Te dice si cada lead encaja; para cada oportunidad y cada cliente en riesgo, el siguiente paso con el correo ya escrito."
             },
             {
               "title": "Tú decides",
-              "text": "Abres una venta o descartas un lead, das un paso, apruebas un correo: tu agente lo envía desde su Gmail."
+              "text": "Abres una oportunidad o descartas un lead, das un paso, apruebas un correo: tu agente lo envía desde su Gmail."
             }
           ],
           "needs": {
@@ -1219,7 +1257,7 @@
           "captions": [
             "Inicio: cuatro cifras y lo que espera tu decisión, cada cosa con su botón",
             "Leads: origen, sector, cuánto lleva esperando y lo que ve tu agente",
-            "Ventas en tablero por etapas, con lo que vale cada una",
+            "Oportunidades en tablero por etapas, con lo que vale cada una",
             "Un negocio: sus datos editables, su siguiente paso, su actividad y lo relacionado",
             "Informes: el embudo por origen",
             "Inicio en el móvil",
