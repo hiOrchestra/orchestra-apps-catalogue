@@ -5265,6 +5265,12 @@
         }
       ],
       "changelog": {
+        "1.17.3": [
+          {
+            "es": "Si la cuenta de DataForSEO no tiene saldo, se dice así («recárgala en dataforseo.com»), sin proponer reintentar, y «Buscar» lo avisa antes de pulsar: el módulo lee el saldo gratis.",
+            "en": "When the DataForSEO account has no funds it is said as such, with no retry offered, and «Buscar» warns before you press: the module reads the balance for free."
+          }
+        ],
         "1.17.2": [
           {
             "es": "Si al medir no llega ningún dato, se dice como un fallo y con su motivo (la cuenta del proveedor sin saldo, sus claves, que no respondió), nunca como «no había nada que medir».",
@@ -5770,15 +5776,11 @@
       },
       "whatsNew": [
         {
-          "es": "Si al medir no llega ningún dato, se dice como un fallo y con su motivo (la cuenta del proveedor sin saldo, sus claves, que no respondió), nunca como «no había nada que medir».",
-          "en": "When a measure brings no data it is said as a failure with its reason (the provider's account out of funds, its keys, no answer), never as «nothing to measure»."
-        },
-        {
-          "es": "«Lo que vendo, en mi zona» busca primero con los temas que has escrito y los alterna con los servicios de tu CRM; y deja fuera cursos, másteres y empleo cuando quieres atraer a quien contrata o compra.",
-          "en": "«Lo que vendo, en mi zona» searches first with the topics you wrote, taking turns with your CRM's services, and leaves out courses, degrees and jobs when you want those who hire or buy."
+          "es": "Si la cuenta de DataForSEO no tiene saldo, se dice así («recárgala en dataforseo.com»), sin proponer reintentar, y «Buscar» lo avisa antes de pulsar: el módulo lee el saldo gratis.",
+          "en": "When the DataForSEO account has no funds it is said as such, with no retry offered, and «Buscar» warns before you press: the module reads the balance for free."
         }
       ],
-      "version": "1.17.2",
+      "version": "1.17.3",
       "tables": [
         "oportunidadesseo_oportunidades",
         "oportunidadesseo_acciones",
@@ -5799,9 +5801,9 @@
         "oportunidadesseo_cache"
       ],
       "package": {
-        "path": "apps/oportunidadesseo/oportunidadesseo-1.17.2.tgz",
-        "sha256": "ee6b03d3ed8d657e0e1d56cc105226aa9252583f16592b0f12f3b395be564028",
-        "size": 678233,
+        "path": "apps/oportunidadesseo/oportunidadesseo-1.17.3.tgz",
+        "sha256": "0d93930962ca72d8ee2632397a1437fff3fa036b70c988da9745ec0d20e7e27f",
+        "size": 678754,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
