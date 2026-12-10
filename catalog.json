@@ -7010,6 +7010,12 @@
         }
       ],
       "changelog": {
+        "0.7.5": [
+          {
+            "es": "Lo que es propio de cada empresa (qué hace, su público, sus series, su estilo y su voz) se lee en sus ajustes o se le pregunta a la persona; el agente nunca lo inventa.",
+            "en": "What belongs to each company (what it does, its audience, series, look and voice) is read from its settings or asked of the person; the agent never invents it."
+          }
+        ],
         "0.7.4": [
           {
             "es": "Los vídeos se componen para toda la pantalla, sin textos pisados, y sus temas son del oficio de la empresa.",
@@ -7165,11 +7171,11 @@
       },
       "whatsNew": [
         {
-          "es": "Los vídeos se componen para toda la pantalla, sin textos pisados, y sus temas son del oficio de la empresa.",
-          "en": "Videos are composed for the whole screen, with nothing covering the words, and their subjects belong to the company's trade."
+          "es": "Lo que es propio de cada empresa (qué hace, su público, sus series, su estilo y su voz) se lee en sus ajustes o se le pregunta a la persona; el agente nunca lo inventa.",
+          "en": "What belongs to each company (what it does, its audience, series, look and voice) is read from its settings or asked of the person; the agent never invents it."
         }
       ],
-      "version": "0.7.4",
+      "version": "0.7.5",
       "tables": [
         "redes_settings",
         "redes_accounts",
@@ -7184,9 +7190,9 @@
         "redes_reports"
       ],
       "package": {
-        "path": "apps/redes/redes-0.7.4.tgz",
-        "sha256": "3b295eb05bfa506e6a9eed28dde9d6aa3e96f086a9f2eeb300412f56b2cef4f7",
-        "size": 437917,
+        "path": "apps/redes/redes-0.7.5.tgz",
+        "sha256": "8a3026d12dfef702323befbf40219c9139951e0891df2e246e89ac7eef0d4a62",
+        "size": 437966,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
