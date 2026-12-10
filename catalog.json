@@ -6371,7 +6371,7 @@
       "needs": {
         "agent": {
           "required": true,
-          "why": "The team's agent owns the Google Ads connection, proposes the changes and applies the ones a person approves."
+          "why": "The team that has the module owns the Google Ads connection, proposes the changes and applies the ones a person approves."
         },
         "integrations": [
           {
@@ -6418,6 +6418,32 @@
         }
       ],
       "changelog": {
+        "0.5.0": [
+          {
+            "es": "«Búsquedas» tiene periodo: las cifras son las de los días que eliges, y si un periodo no está leído lo dice en vez de enseñar otras.",
+            "en": "«Searches» has a period: the figures are those of the days you choose, and a period that was not read says so instead of showing others."
+          },
+          {
+            "es": "Abre una búsqueda para verla entera: campaña, grupo, la palabra clave que la activó, sus días, por qué se propone excluirla y quién decidió qué.",
+            "en": "Open a search to see it whole: campaign, ad group, the keyword that matched, its days, why excluding it is proposed and who decided what."
+          },
+          {
+            "es": "«Quitar la exclusión» deshace una búsqueda excluida, también las que ya estaban en Google Ads; «Excluidas» dice quién y cuándo.",
+            "en": "«Remove the exclusion» undoes an excluded search, including those Google Ads already had; «Excluded» says who and when."
+          },
+          {
+            "es": "«Cómo va» enseña un solo aviso, sobre los días del periodo elegido, y el selector de periodo sigue a la vista al bajar.",
+            "en": "«How it goes» shows a single notice, about the days of the chosen period, and the period selector stays in view as you scroll."
+          },
+          {
+            "es": "En el móvil, Búsquedas y Cambios son listas compactas de dos líneas, y «Ajustes» está en el selector de lugares.",
+            "en": "On a phone, Searches and Changes are compact two-line lists, and «Settings» is in the place selector."
+          },
+          {
+            "es": "La cuenta de Google Ads aparece con su nombre; si Google no da ninguno, solo su número.",
+            "en": "The Google Ads account shows with its name; if Google gives none, only its number."
+          }
+        ],
         "0.4.7": [
           {
             "es": "«Medición» dice a qué páginas de tu web llevan tus anuncios: las que tienen que tener el formulario que llega al CRM.",
@@ -6426,8 +6452,8 @@
         ],
         "0.4.6": [
           {
-            "es": "«Clientes» dice qué ventas ganadas que vinieron de un anuncio se pueden enviar a Google (para que puje por clientes y no solo por contactos), por qué las demás no, y si tu cuenta tiene dónde recibirlas. El módulo sigue sin enviar nada: lo hace el agente de tu equipo con tu aprobación.",
-            "en": "«Clients» says which won sales that came from an ad can be sent to Google (so it bids for clients, not just contacts), why the others cannot, and whether your account has where to receive them. The module still sends nothing: your team's agent does, with your approval."
+            "es": "«Clientes» dice qué ventas ganadas que vinieron de un anuncio se pueden enviar a Google (para que puje por clientes y no solo por contactos), por qué las demás no, y si tu cuenta tiene dónde recibirlas. El módulo sigue sin enviar nada: lo hace tu equipo con tu aprobación.",
+            "en": "«Clients» says which won sales that came from an ad can be sent to Google (so it bids for clients, not just contacts), why the others cannot, and whether your account has where to receive them. The module still sends nothing: your team does, with your approval."
           },
           {
             "es": "Un aviso de gasto de un día ya pasado habla de ese día («El 9 dic se gastaron…»), llama a cada cifra por su nombre (presupuesto diario, tope de pausa) y solo aconseja poner un tope de pausa si no tienes ninguno. En «Semana a semana», lo que se hizo se lee en una línea.",
@@ -6480,8 +6506,8 @@
             "en": "One word for each thing, everywhere: «daily budget» (what your campaigns add up to per day), «pause cap» (what pauses the ads if today goes over) and «maximum per client»."
           },
           {
-            "es": "Tu propio agente puede cambiar cualquier ajuste de Anuncios si eres propietario o administrador; el agente de un equipo o el de otra persona, no, y se le dice por qué.",
-            "en": "Your own agent can change any Ads setting if you are an owner or admin; a team's agent or someone else's cannot, and is told why."
+            "es": "Tu propio agente puede cambiar cualquier ajuste de Anuncios si eres propietario o administrador; un equipo o el agente de otra persona, no, y se le dice por qué.",
+            "en": "Your own agent can change any Ads setting if you are an owner or admin; a team or someone else's agent cannot, and is told why."
           }
         ],
         "0.4.0": [
@@ -6640,8 +6666,8 @@
         ],
         "0.1.3": [
           {
-            "es": "Se instala sin elegir cuenta: lee Google Ads con la del agente del equipo en cuanto un administrador lo permite.",
-            "en": "Installs without choosing an account: it reads Google Ads with the team agent's one as soon as an admin allows it."
+            "es": "Se instala sin elegir cuenta: lee Google Ads con la del equipo en cuanto un administrador lo permite.",
+            "en": "Installs without choosing an account: it reads Google Ads with the team's one as soon as an admin allows it."
           }
         ],
         "0.1.2": [
@@ -6665,11 +6691,31 @@
       },
       "whatsNew": [
         {
-          "es": "«Medición» dice a qué páginas de tu web llevan tus anuncios: las que tienen que tener el formulario que llega al CRM.",
-          "en": "«Measurement» says which pages of your website your ads send people to: the ones whose form must reach the CRM."
+          "es": "«Búsquedas» tiene periodo: las cifras son las de los días que eliges, y si un periodo no está leído lo dice en vez de enseñar otras.",
+          "en": "«Searches» has a period: the figures are those of the days you choose, and a period that was not read says so instead of showing others."
+        },
+        {
+          "es": "Abre una búsqueda para verla entera: campaña, grupo, la palabra clave que la activó, sus días, por qué se propone excluirla y quién decidió qué.",
+          "en": "Open a search to see it whole: campaign, ad group, the keyword that matched, its days, why excluding it is proposed and who decided what."
+        },
+        {
+          "es": "«Quitar la exclusión» deshace una búsqueda excluida, también las que ya estaban en Google Ads; «Excluidas» dice quién y cuándo.",
+          "en": "«Remove the exclusion» undoes an excluded search, including those Google Ads already had; «Excluded» says who and when."
+        },
+        {
+          "es": "«Cómo va» enseña un solo aviso, sobre los días del periodo elegido, y el selector de periodo sigue a la vista al bajar.",
+          "en": "«How it goes» shows a single notice, about the days of the chosen period, and the period selector stays in view as you scroll."
+        },
+        {
+          "es": "En el móvil, Búsquedas y Cambios son listas compactas de dos líneas, y «Ajustes» está en el selector de lugares.",
+          "en": "On a phone, Searches and Changes are compact two-line lists, and «Settings» is in the place selector."
+        },
+        {
+          "es": "La cuenta de Google Ads aparece con su nombre; si Google no da ninguno, solo su número.",
+          "en": "The Google Ads account shows with its name; if Google gives none, only its number."
         }
       ],
-      "version": "0.4.7",
+      "version": "0.5.0",
       "tables": [
         "anuncios_settings",
         "anuncios_campaigns",
@@ -6678,6 +6724,8 @@
         "anuncios_adgroups",
         "anuncios_keywords",
         "anuncios_terms",
+        "anuncios_term_days",
+        "anuncios_negatives",
         "anuncios_clicks",
         "anuncios_changes",
         "anuncios_customers",
@@ -6689,9 +6737,9 @@
         "anuncios_datacalls"
       ],
       "package": {
-        "path": "apps/anuncios/anuncios-0.4.7.tgz",
-        "sha256": "54017390b685a09685566bd9a8307e55bc22fc85862aecd51b9d8f320688c968",
-        "size": 569413,
+        "path": "apps/anuncios/anuncios-0.5.0.tgz",
+        "sha256": "8e1f36a271d02e1e0148029c80164ff87197c416f9848014a865ec701782f9d7",
+        "size": 583927,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
