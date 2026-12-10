@@ -5265,6 +5265,16 @@
         }
       ],
       "changelog": {
+        "1.17.2": [
+          {
+            "es": "Si al medir no llega ningún dato, se dice como un fallo y con su motivo (la cuenta del proveedor sin saldo, sus claves, que no respondió), nunca como «no había nada que medir».",
+            "en": "When a measure brings no data it is said as a failure with its reason (the provider's account out of funds, its keys, no answer), never as «nothing to measure»."
+          },
+          {
+            "es": "«Lo que vendo, en mi zona» busca primero con los temas que has escrito y los alterna con los servicios de tu CRM; y deja fuera cursos, másteres y empleo cuando quieres atraer a quien contrata o compra.",
+            "en": "«Lo que vendo, en mi zona» searches first with the topics you wrote, taking turns with your CRM's services, and leaves out courses, degrees and jobs when you want those who hire or buy."
+          }
+        ],
         "1.17.1": [
           {
             "es": "En «Buscar», «Lo que vendo, en mi zona» es lo primero que se ofrece: estaba al final de la lista y había que desplazar para verlo.",
@@ -5760,11 +5770,15 @@
       },
       "whatsNew": [
         {
-          "es": "En «Buscar», «Lo que vendo, en mi zona» es lo primero que se ofrece: estaba al final de la lista y había que desplazar para verlo.",
-          "en": "In «Buscar», «Lo que vendo, en mi zona» is the first thing offered: it was last in the list, below the fold."
+          "es": "Si al medir no llega ningún dato, se dice como un fallo y con su motivo (la cuenta del proveedor sin saldo, sus claves, que no respondió), nunca como «no había nada que medir».",
+          "en": "When a measure brings no data it is said as a failure with its reason (the provider's account out of funds, its keys, no answer), never as «nothing to measure»."
+        },
+        {
+          "es": "«Lo que vendo, en mi zona» busca primero con los temas que has escrito y los alterna con los servicios de tu CRM; y deja fuera cursos, másteres y empleo cuando quieres atraer a quien contrata o compra.",
+          "en": "«Lo que vendo, en mi zona» searches first with the topics you wrote, taking turns with your CRM's services, and leaves out courses, degrees and jobs when you want those who hire or buy."
         }
       ],
-      "version": "1.17.1",
+      "version": "1.17.2",
       "tables": [
         "oportunidadesseo_oportunidades",
         "oportunidadesseo_acciones",
@@ -5785,9 +5799,9 @@
         "oportunidadesseo_cache"
       ],
       "package": {
-        "path": "apps/oportunidadesseo/oportunidadesseo-1.17.1.tgz",
-        "sha256": "50532d2812c2b04856e09a3daa93a9a9792584eaafa4213c5597f9e5203190e8",
-        "size": 677140,
+        "path": "apps/oportunidadesseo/oportunidadesseo-1.17.2.tgz",
+        "sha256": "ee6b03d3ed8d657e0e1d56cc105226aa9252583f16592b0f12f3b395be564028",
+        "size": 678233,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
