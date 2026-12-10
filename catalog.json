@@ -7010,6 +7010,20 @@
         }
       ],
       "changelog": {
+        "0.6.0": [
+          {
+            "es": "Tu agente tiene dentro del módulo la guía para hacer vídeos: la historia, el aspecto, el ritmo, el sonido y qué revisar antes de dártelos.",
+            "en": "Your agent has the guide to making videos inside the module: the story, the look, the rhythm, the sound and what to check before handing them to you."
+          },
+          {
+            "es": "En Ajustes › «Cómo son vuestros vídeos» escribes vuestras series y su estilo, y tu agente los sigue.",
+            "en": "In Settings › “How your videos are” you write your series and their style, and your agent follows them."
+          },
+          {
+            "es": "El título de YouTube se ve y se cambia en la publicación antes de aprobarla.",
+            "en": "The YouTube title is shown on the post, where you can change it before approving."
+          }
+        ],
         "0.5.1": [
           {
             "es": "Al publicar, tu agente usa siempre el texto entero de la publicación, no el resumen que sale en el aviso.",
@@ -7107,11 +7121,19 @@
       },
       "whatsNew": [
         {
-          "es": "Al publicar, tu agente usa siempre el texto entero de la publicación, no el resumen que sale en el aviso.",
-          "en": "When publishing, your agent always uses the post's whole text, not the short line shown in the notice."
+          "es": "Tu agente tiene dentro del módulo la guía para hacer vídeos: la historia, el aspecto, el ritmo, el sonido y qué revisar antes de dártelos.",
+          "en": "Your agent has the guide to making videos inside the module: the story, the look, the rhythm, the sound and what to check before handing them to you."
+        },
+        {
+          "es": "En Ajustes › «Cómo son vuestros vídeos» escribes vuestras series y su estilo, y tu agente los sigue.",
+          "en": "In Settings › “How your videos are” you write your series and their style, and your agent follows them."
+        },
+        {
+          "es": "El título de YouTube se ve y se cambia en la publicación antes de aprobarla.",
+          "en": "The YouTube title is shown on the post, where you can change it before approving."
         }
       ],
-      "version": "0.5.1",
+      "version": "0.6.0",
       "tables": [
         "redes_settings",
         "redes_accounts",
@@ -7126,9 +7148,9 @@
         "redes_reports"
       ],
       "package": {
-        "path": "apps/redes/redes-0.5.1.tgz",
-        "sha256": "63e9c1bd5ca7a94d1ff1c1eec8a3f67ddcf1d3c64d11a6f88adbd6756f8a1761",
-        "size": 428837,
+        "path": "apps/redes/redes-0.6.0.tgz",
+        "sha256": "7389250a6f9fdda6ace985d9cb577ac834bf95cd38317d2146e2083b0de8033d",
+        "size": 432974,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
