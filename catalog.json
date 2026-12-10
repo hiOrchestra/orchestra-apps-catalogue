@@ -7010,6 +7010,16 @@
         }
       ],
       "changelog": {
+        "0.7.0": [
+          {
+            "es": "Si la cuenta pide tu sí para publicar, la publicación espera en «Esperando tu sí» en vez de fallar, y sale cuando la apruebas en la Bandeja.",
+            "en": "If the account asks for your yes before publishing, the post waits as “Waiting for your yes” instead of failing, and goes out when you approve it in the Inbox."
+          },
+          {
+            "es": "Una publicación que falló y al final salió se puede marcar como publicada.",
+            "en": "A post that failed and went out in the end can be marked as published."
+          }
+        ],
         "0.6.1": [
           {
             "es": "Los vídeos que prepara tu agente pueden durar hasta 90 segundos, con la duración que digas en «Cómo son vuestros vídeos».",
@@ -7127,11 +7137,15 @@
       },
       "whatsNew": [
         {
-          "es": "Los vídeos que prepara tu agente pueden durar hasta 90 segundos, con la duración que digas en «Cómo son vuestros vídeos».",
-          "en": "The videos your agent prepares can last up to 90 seconds, at the length you give in “How your videos are”."
+          "es": "Si la cuenta pide tu sí para publicar, la publicación espera en «Esperando tu sí» en vez de fallar, y sale cuando la apruebas en la Bandeja.",
+          "en": "If the account asks for your yes before publishing, the post waits as “Waiting for your yes” instead of failing, and goes out when you approve it in the Inbox."
+        },
+        {
+          "es": "Una publicación que falló y al final salió se puede marcar como publicada.",
+          "en": "A post that failed and went out in the end can be marked as published."
         }
       ],
-      "version": "0.6.1",
+      "version": "0.7.0",
       "tables": [
         "redes_settings",
         "redes_accounts",
@@ -7146,9 +7160,9 @@
         "redes_reports"
       ],
       "package": {
-        "path": "apps/redes/redes-0.6.1.tgz",
-        "sha256": "9ae45770769c1cefd4b4cc04c7a2ca573f3e27c40afabeb9f6296293d38cf709",
-        "size": 432806,
+        "path": "apps/redes/redes-0.7.0.tgz",
+        "sha256": "58dcf2fa1af32ac5933f6b76d25e12295600cd1ba55345f873a7269293e574f0",
+        "size": 434627,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
