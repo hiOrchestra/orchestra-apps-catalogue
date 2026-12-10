@@ -5265,6 +5265,12 @@
         }
       ],
       "changelog": {
+        "1.17.1": [
+          {
+            "es": "En «Buscar», «Lo que vendo, en mi zona» es lo primero que se ofrece: estaba al final de la lista y había que desplazar para verlo.",
+            "en": "In «Buscar», «Lo que vendo, en mi zona» is the first thing offered: it was last in the list, below the fold."
+          }
+        ],
         "1.17.0": [
           {
             "es": "«Buscar» parte de lo que vendes en tu zona: los servicios de tu CRM se buscan con tu ciudad («diseño web barcelona») aunque ningún tema los nombre, salen los primeros de la lista y lo de otros países y ciudades se deja fuera. Antes de buscar se dice el coste estimado y al acabar, lo que ha costado de verdad.",
@@ -5754,31 +5760,11 @@
       },
       "whatsNew": [
         {
-          "es": "«Buscar» parte de lo que vendes en tu zona: los servicios de tu CRM se buscan con tu ciudad («diseño web barcelona») aunque ningún tema los nombre, salen los primeros de la lista y lo de otros países y ciudades se deja fuera. Antes de buscar se dice el coste estimado y al acabar, lo que ha costado de verdad.",
-          "en": "«Buscar» starts from what you sell in your area: your CRM's services are searched with your city even when no topic names them, they come first in the list, and searches of other countries and cities are left out. The estimated cost is said before, and the real cost when it ends."
-        },
-        {
-          "es": "Cada dato dice su antigüedad. Cuando uno queda antiguo, un único aviso en su página ofrece actualizarlo con lo que cuesta; nada de pago se actualiza solo: lo decides tú o se lo pides a tu agente.",
-          "en": "Every reading says how old it is. When one gets old, a single notice on its page offers to refresh it with its cost; nothing paid refreshes by itself: you decide, or you ask your agent."
-        },
-        {
-          "es": "En Objetivos, la gráfica solo se dibuja cuando hay al menos 3 lecturas y alguna posición ha cambiado; si no, una tabla dice la primera y la última lectura, el cambio y cuándo es la próxima. Un objetivo sin nada pendiente dice qué se hizo, cuándo y quién.",
-          "en": "In Objetivos the chart is drawn only with 3 readings or more and a position that moved; otherwise a table says the first and last reading, the change and when the next one is. A goal with nothing pending says what was done, when and by whom."
-        },
-        {
-          "es": "Los competidores propuestos son empresas de tu tamaño y tu zona, y cada uno dice qué búsquedas comparte contigo; las webs muchas veces más grandes que la tuya se dejan fuera, con el motivo.",
-          "en": "Proposed competitors are businesses of your size and area, each saying which searches it shares with you; webs many times bigger than yours are left out, with the reason."
-        },
-        {
-          "es": "En Ajustes, «Qué busca tu público» y las preguntas de IA admiten más entradas y dicen cuántas usa cada búsqueda (las 6 y las 5 primeras), sin límites que se contradigan. «Descubrir» cuenta cada búsqueda una sola vez en su titular.",
-          "en": "In Ajustes, «Qué busca tu público» and the AI questions take more entries and say how many each search uses (the first 6 and 5), with no contradicting limits. «Descubrir» counts each search once in its headline."
-        },
-        {
-          "es": "El trabajo es de tu equipo: las páginas dicen «tu equipo» y nunca nombran a su agente. En el móvil, Objetivos se abre arriba del todo y cada fila cabe en dos líneas con su posición y su cambio.",
-          "en": "The work is your team's: pages say «your team» and never name its agent. On a phone, Objetivos opens at the very top and each row fits in two lines with its position and change."
+          "es": "En «Buscar», «Lo que vendo, en mi zona» es lo primero que se ofrece: estaba al final de la lista y había que desplazar para verlo.",
+          "en": "In «Buscar», «Lo que vendo, en mi zona» is the first thing offered: it was last in the list, below the fold."
         }
       ],
-      "version": "1.17.0",
+      "version": "1.17.1",
       "tables": [
         "oportunidadesseo_oportunidades",
         "oportunidadesseo_acciones",
@@ -5799,9 +5785,9 @@
         "oportunidadesseo_cache"
       ],
       "package": {
-        "path": "apps/oportunidadesseo/oportunidadesseo-1.17.0.tgz",
-        "sha256": "e3abbeb8de50e04b40e9a023cd082ad86d367bc734854eac139fe0bee0d60e03",
-        "size": 677106,
+        "path": "apps/oportunidadesseo/oportunidadesseo-1.17.1.tgz",
+        "sha256": "50532d2812c2b04856e09a3daa93a9a9792584eaafa4213c5597f9e5203190e8",
+        "size": 677140,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
