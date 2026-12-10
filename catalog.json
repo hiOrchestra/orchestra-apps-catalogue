@@ -6842,6 +6842,16 @@
         }
       ],
       "changelog": {
+        "0.3.1": [
+          {
+            "es": "Una imagen que tu agente hizo y no llegó a la publicación ya no se queda en Archivos: se vuelve a intentar sola y se pone la que ya estaba hecha, sin hacer otra.",
+            "en": "A picture your agent made that never reached the post no longer stays in Files: it is tried again by itself and the one already made is attached, not a new one."
+          },
+          {
+            "es": "Cuando una imagen no se puede poner, tu agente recibe el motivo exacto y cómo corregirlo, y te lo dice tal cual en vez de «no me ha dejado adjuntar». Si no puede hacerla, la publicación lo dice y deja de decir que la está haciendo.",
+            "en": "When a picture cannot be attached, your agent gets the exact reason and how to correct it, and tells you just that instead of «it would not let me attach». If it cannot make it, the post says so and stops saying it is being made."
+          }
+        ],
         "0.3.0": [
           {
             "es": "Vídeos cortos (Reels, Shorts): pídele a tu agente un vídeo a partir de una idea. Primero te enseña el guion; cuando lo apruebas, lo monta con subtítulos, música y sonido, y lo ves en la publicación antes de aprobarla.",
@@ -6895,15 +6905,15 @@
       },
       "whatsNew": [
         {
-          "es": "Vídeos cortos (Reels, Shorts): pídele a tu agente un vídeo a partir de una idea. Primero te enseña el guion; cuando lo apruebas, lo monta con subtítulos, música y sonido, y lo ves en la publicación antes de aprobarla.",
-          "en": "Short videos (Reels, Shorts): ask your agent for a video from an idea. It shows you the script first; once you approve it, it makes the video with captions, music and sound, and you watch it on the post before approving."
+          "es": "Una imagen que tu agente hizo y no llegó a la publicación ya no se queda en Archivos: se vuelve a intentar sola y se pone la que ya estaba hecha, sin hacer otra.",
+          "en": "A picture your agent made that never reached the post no longer stays in Files: it is tried again by itself and the one already made is attached, not a new one."
         },
         {
-          "es": "«Otro guion» y «Otro vídeo» con una nota, o escribe tú el guion. Una idea para varias redes es un solo guion y un solo vídeo. Solo usa material real de tu negocio.",
-          "en": "«Another script» and «Another video» with a note, or write the script yourself. One idea for several networks is one script and one video. Only your business's real material is used."
+          "es": "Cuando una imagen no se puede poner, tu agente recibe el motivo exacto y cómo corregirlo, y te lo dice tal cual en vez de «no me ha dejado adjuntar». Si no puede hacerla, la publicación lo dice y deja de decir que la está haciendo.",
+          "en": "When a picture cannot be attached, your agent gets the exact reason and how to correct it, and tells you just that instead of «it would not let me attach». If it cannot make it, the post says so and stops saying it is being made."
         }
       ],
-      "version": "0.3.0",
+      "version": "0.3.1",
       "tables": [
         "redes_settings",
         "redes_accounts",
@@ -6918,9 +6928,9 @@
         "redes_reports"
       ],
       "package": {
-        "path": "apps/redes/redes-0.3.0.tgz",
-        "sha256": "b2bc8822ae74164453bd253d776611dbde84a979aa2c509960feab19acd237c2",
-        "size": 420748,
+        "path": "apps/redes/redes-0.3.1.tgz",
+        "sha256": "bdce81039495604587512afacb493aa52cad805fee7c2a6d86e77f65be083a74",
+        "size": 422244,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
