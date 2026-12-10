@@ -5265,6 +5265,12 @@
         }
       ],
       "changelog": {
+        "1.17.4": [
+          {
+            "es": "Al dejar aparte un servicio, las búsquedas que salieron solo de él pasan a «No encajan». Y si no se puede leer el saldo de la cuenta de DataForSEO, «Buscar» lo dice antes de pulsar.",
+            "en": "Setting a service aside moves the searches that came only from it to «No encajan». And when the DataForSEO balance cannot be read, «Buscar» says so before you press."
+          }
+        ],
         "1.17.3": [
           {
             "es": "Si la cuenta de DataForSEO no tiene saldo, se dice así («recárgala en dataforseo.com»), sin proponer reintentar, y «Buscar» lo avisa antes de pulsar: el módulo lee el saldo gratis.",
@@ -5776,11 +5782,11 @@
       },
       "whatsNew": [
         {
-          "es": "Si la cuenta de DataForSEO no tiene saldo, se dice así («recárgala en dataforseo.com»), sin proponer reintentar, y «Buscar» lo avisa antes de pulsar: el módulo lee el saldo gratis.",
-          "en": "When the DataForSEO account has no funds it is said as such, with no retry offered, and «Buscar» warns before you press: the module reads the balance for free."
+          "es": "Al dejar aparte un servicio, las búsquedas que salieron solo de él pasan a «No encajan». Y si no se puede leer el saldo de la cuenta de DataForSEO, «Buscar» lo dice antes de pulsar.",
+          "en": "Setting a service aside moves the searches that came only from it to «No encajan». And when the DataForSEO balance cannot be read, «Buscar» says so before you press."
         }
       ],
-      "version": "1.17.3",
+      "version": "1.17.4",
       "tables": [
         "oportunidadesseo_oportunidades",
         "oportunidadesseo_acciones",
@@ -5801,9 +5807,9 @@
         "oportunidadesseo_cache"
       ],
       "package": {
-        "path": "apps/oportunidadesseo/oportunidadesseo-1.17.3.tgz",
-        "sha256": "0d93930962ca72d8ee2632397a1437fff3fa036b70c988da9745ec0d20e7e27f",
-        "size": 678754,
+        "path": "apps/oportunidadesseo/oportunidadesseo-1.17.4.tgz",
+        "sha256": "934856e4e53b82488fe4a219b3bbdc3c0ee799b12de2337514e2dd27d5b50e3e",
+        "size": 678817,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
