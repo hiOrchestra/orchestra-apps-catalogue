@@ -559,6 +559,12 @@
         "Marketing"
       ],
       "changelog": {
+        "0.20.1": [
+          {
+            "es": "En Informes, una venta sin origen sale como «Sin origen»; antes se contaba como si la hubiera traído la web.",
+            "en": "In Reports, a sale with no source shows as “No source”; it used to count as if the website had brought it."
+          }
+        ],
         "0.20.0": [
           {
             "es": "Informes cuenta cada cifra en el periodo que eliges: lo vendido es lo que se ganó en esas fechas, no todo lo ganado desde siempre; el % de ganadas, «De dónde vienen» y el gráfico mensual también.",
@@ -1166,23 +1172,11 @@
       },
       "whatsNew": [
         {
-          "es": "Informes cuenta cada cifra en el periodo que eliges: lo vendido es lo que se ganó en esas fechas, no todo lo ganado desde siempre; el % de ganadas, «De dónde vienen» y el gráfico mensual también.",
-          "en": "Reports counts every figure in the period you choose: sold is what was won in those dates, not everything ever won; the win rate, “Where they come from” and the monthly chart too."
-        },
-        {
-          "es": "«Vendido (importe acordado)» y, al lado, «Cobrado»: lo que Facturas dice que te pagaron en el periodo, sin IVA, mes a mes. Sin Facturas, lo dice en vez de poner un número.",
-          "en": "“Sold (agreed value)” and, beside it, “Collected”: what Facturas says you were paid in the period, before tax, month by month. Without Facturas, it says so instead of showing a number."
-        },
-        {
-          "es": "Una oportunidad ganada con condición («si conceden la subvención») no cuenta como vendida hasta que se cumple: sale aparte.",
-          "en": "A deal won on a condition (“if the grant comes”) does not count as sold until it is met: it is shown apart."
-        },
-        {
-          "es": "En la ficha de una empresa, cada presupuesto y factura de Facturación cabe en su tarjeta: número e importe arriba, tipo, fecha y estado debajo; se abre con un clic.",
-          "en": "On a company's page, each quote and invoice under Billing fits its card: number and amount on top, kind, date and state below; one click opens it."
+          "es": "En Informes, una venta sin origen sale como «Sin origen»; antes se contaba como si la hubiera traído la web.",
+          "en": "In Reports, a sale with no source shows as “No source”; it used to count as if the website had brought it."
         }
       ],
-      "version": "0.20.0",
+      "version": "0.20.1",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -1201,9 +1195,9 @@
         "crm_intake"
       ],
       "package": {
-        "path": "apps/crm/crm-0.20.0.tgz",
-        "sha256": "ab96a351ae1397be517f3624d4a920cde8cfd2f8ee74bdd0f25d37e85980fd23",
-        "size": 933895,
+        "path": "apps/crm/crm-0.20.1.tgz",
+        "sha256": "51ae7a73b4573bfcf4b9630b4897e0a111dcfadc6b898cc9519d3e737c1437b3",
+        "size": 933904,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
@@ -7016,6 +7010,20 @@
         }
       ],
       "changelog": {
+        "0.5.0": [
+          {
+            "es": "Un vídeo que ya tenías hecho en Archivos se pone en su publicación sin pasar por un guion: lo ves, lo apruebas y sale.",
+            "en": "A video you already had in Files goes on its post without a script: you watch it, approve it and it goes out."
+          },
+          {
+            "es": "Nuevo ajuste «Para qué publicáis». Con «Entretener, sin vender», tu agente prepara cada semana vídeos con historias reales y sus fuentes, sin hablar de tus servicios.",
+            "en": "New setting “What you post for”. With “Entertain, without selling”, your agent prepares videos with true stories and their sources every week, without talking about your services."
+          },
+          {
+            "es": "Primer comentario: escribe las fuentes o una pregunta y tu agente lo pone debajo al publicar en Instagram y YouTube.",
+            "en": "First comment: write the sources or a question and your agent posts it underneath when publishing on Instagram and YouTube."
+          }
+        ],
         "0.4.0": [
           {
             "es": "El guion de un vídeo se lee como lo que es: una fila por escena con su tiempo, el texto en pantalla, lo que se ve y la voz si la hay; el sonido y las fuentes, aparte. Los guiones que ya tenías se ven así sin rehacerlos.",
@@ -7093,19 +7101,19 @@
       },
       "whatsNew": [
         {
-          "es": "El guion de un vídeo se lee como lo que es: una fila por escena con su tiempo, el texto en pantalla, lo que se ve y la voz si la hay; el sonido y las fuentes, aparte. Los guiones que ya tenías se ven así sin rehacerlos.",
-          "en": "A video's script reads as what it is: one row per scene with its time, the words on screen, what is seen and the voice if there is one; the sound and the sources apart. The scripts you already had show this way without redoing them."
+          "es": "Un vídeo que ya tenías hecho en Archivos se pone en su publicación sin pasar por un guion: lo ves, lo apruebas y sale.",
+          "en": "A video you already had in Files goes on its post without a script: you watch it, approve it and it goes out."
         },
         {
-          "es": "Con «Cambiarlo yo» cambias una línea, los segundos de una escena o el sonido sin reescribir todo el guion.",
-          "en": "With «Change it myself» you change a line, a scene's seconds or the sound without rewriting the whole script."
+          "es": "Nuevo ajuste «Para qué publicáis». Con «Entretener, sin vender», tu agente prepara cada semana vídeos con historias reales y sus fuentes, sin hablar de tus servicios.",
+          "en": "New setting “What you post for”. With “Entertain, without selling”, your agent prepares videos with true stories and their sources every week, without talking about your services."
         },
         {
-          "es": "La imagen o el vídeo de una publicación se abre en grande dentro de la página y se cierra con su botón o con Esc: ya no se abre una pestaña en blanco.",
-          "en": "A post's picture or video opens large inside the page and closes with its button or Esc: no more blank tab."
+          "es": "Primer comentario: escribe las fuentes o una pregunta y tu agente lo pone debajo al publicar en Instagram y YouTube.",
+          "en": "First comment: write the sources or a question and your agent posts it underneath when publishing on Instagram and YouTube."
         }
       ],
-      "version": "0.4.0",
+      "version": "0.5.0",
       "tables": [
         "redes_settings",
         "redes_accounts",
@@ -7120,9 +7128,9 @@
         "redes_reports"
       ],
       "package": {
-        "path": "apps/redes/redes-0.4.0.tgz",
-        "sha256": "fe76c3b6b718847de2e56f4b438606918e124dc9ea32deee458b0ac4a45b287e",
-        "size": 427935,
+        "path": "apps/redes/redes-0.5.0.tgz",
+        "sha256": "d59353aff963f684451766f5d78d98cec787dcc6f811644017b1ee2e07968eeb",
+        "size": 428791,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
