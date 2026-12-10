@@ -6974,6 +6974,20 @@
         }
       ],
       "changelog": {
+        "0.4.0": [
+          {
+            "es": "El guion de un vídeo se lee como lo que es: una fila por escena con su tiempo, el texto en pantalla, lo que se ve y la voz si la hay; el sonido y las fuentes, aparte. Los guiones que ya tenías se ven así sin rehacerlos.",
+            "en": "A video's script reads as what it is: one row per scene with its time, the words on screen, what is seen and the voice if there is one; the sound and the sources apart. The scripts you already had show this way without redoing them."
+          },
+          {
+            "es": "Con «Cambiarlo yo» cambias una línea, los segundos de una escena o el sonido sin reescribir todo el guion.",
+            "en": "With «Change it myself» you change a line, a scene's seconds or the sound without rewriting the whole script."
+          },
+          {
+            "es": "La imagen o el vídeo de una publicación se abre en grande dentro de la página y se cierra con su botón o con Esc: ya no se abre una pestaña en blanco.",
+            "en": "A post's picture or video opens large inside the page and closes with its button or Esc: no more blank tab."
+          }
+        ],
         "0.3.1": [
           {
             "es": "Una imagen que tu agente hizo y no llegó a la publicación ya no se queda en Archivos: se vuelve a intentar sola y se pone la que ya estaba hecha, sin hacer otra.",
@@ -7037,15 +7051,19 @@
       },
       "whatsNew": [
         {
-          "es": "Una imagen que tu agente hizo y no llegó a la publicación ya no se queda en Archivos: se vuelve a intentar sola y se pone la que ya estaba hecha, sin hacer otra.",
-          "en": "A picture your agent made that never reached the post no longer stays in Files: it is tried again by itself and the one already made is attached, not a new one."
+          "es": "El guion de un vídeo se lee como lo que es: una fila por escena con su tiempo, el texto en pantalla, lo que se ve y la voz si la hay; el sonido y las fuentes, aparte. Los guiones que ya tenías se ven así sin rehacerlos.",
+          "en": "A video's script reads as what it is: one row per scene with its time, the words on screen, what is seen and the voice if there is one; the sound and the sources apart. The scripts you already had show this way without redoing them."
         },
         {
-          "es": "Cuando una imagen no se puede poner, tu agente recibe el motivo exacto y cómo corregirlo, y te lo dice tal cual en vez de «no me ha dejado adjuntar». Si no puede hacerla, la publicación lo dice y deja de decir que la está haciendo.",
-          "en": "When a picture cannot be attached, your agent gets the exact reason and how to correct it, and tells you just that instead of «it would not let me attach». If it cannot make it, the post says so and stops saying it is being made."
+          "es": "Con «Cambiarlo yo» cambias una línea, los segundos de una escena o el sonido sin reescribir todo el guion.",
+          "en": "With «Change it myself» you change a line, a scene's seconds or the sound without rewriting the whole script."
+        },
+        {
+          "es": "La imagen o el vídeo de una publicación se abre en grande dentro de la página y se cierra con su botón o con Esc: ya no se abre una pestaña en blanco.",
+          "en": "A post's picture or video opens large inside the page and closes with its button or Esc: no more blank tab."
         }
       ],
-      "version": "0.3.1",
+      "version": "0.4.0",
       "tables": [
         "redes_settings",
         "redes_accounts",
@@ -7060,9 +7078,9 @@
         "redes_reports"
       ],
       "package": {
-        "path": "apps/redes/redes-0.3.1.tgz",
-        "sha256": "bdce81039495604587512afacb493aa52cad805fee7c2a6d86e77f65be083a74",
-        "size": 422244,
+        "path": "apps/redes/redes-0.4.0.tgz",
+        "sha256": "fe76c3b6b718847de2e56f4b438606918e124dc9ea32deee458b0ac4a45b287e",
+        "size": 427935,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
