@@ -7010,6 +7010,12 @@
         }
       ],
       "changelog": {
+        "0.5.1": [
+          {
+            "es": "Al publicar, tu agente usa siempre el texto entero de la publicación, no el resumen que sale en el aviso.",
+            "en": "When publishing, your agent always uses the post's whole text, not the short line shown in the notice."
+          }
+        ],
         "0.5.0": [
           {
             "es": "Un vídeo que ya tenías hecho en Archivos se pone en su publicación sin pasar por un guion: lo ves, lo apruebas y sale.",
@@ -7101,19 +7107,11 @@
       },
       "whatsNew": [
         {
-          "es": "Un vídeo que ya tenías hecho en Archivos se pone en su publicación sin pasar por un guion: lo ves, lo apruebas y sale.",
-          "en": "A video you already had in Files goes on its post without a script: you watch it, approve it and it goes out."
-        },
-        {
-          "es": "Nuevo ajuste «Para qué publicáis». Con «Entretener, sin vender», tu agente prepara cada semana vídeos con historias reales y sus fuentes, sin hablar de tus servicios.",
-          "en": "New setting “What you post for”. With “Entertain, without selling”, your agent prepares videos with true stories and their sources every week, without talking about your services."
-        },
-        {
-          "es": "Primer comentario: escribe las fuentes o una pregunta y tu agente lo pone debajo al publicar en Instagram y YouTube.",
-          "en": "First comment: write the sources or a question and your agent posts it underneath when publishing on Instagram and YouTube."
+          "es": "Al publicar, tu agente usa siempre el texto entero de la publicación, no el resumen que sale en el aviso.",
+          "en": "When publishing, your agent always uses the post's whole text, not the short line shown in the notice."
         }
       ],
-      "version": "0.5.0",
+      "version": "0.5.1",
       "tables": [
         "redes_settings",
         "redes_accounts",
@@ -7128,9 +7126,9 @@
         "redes_reports"
       ],
       "package": {
-        "path": "apps/redes/redes-0.5.0.tgz",
-        "sha256": "d59353aff963f684451766f5d78d98cec787dcc6f811644017b1ee2e07968eeb",
-        "size": 428791,
+        "path": "apps/redes/redes-0.5.1.tgz",
+        "sha256": "63e9c1bd5ca7a94d1ff1c1eec8a3f67ddcf1d3c64d11a6f88adbd6756f8a1761",
+        "size": 428837,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
