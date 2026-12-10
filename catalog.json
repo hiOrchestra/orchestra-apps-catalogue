@@ -7010,6 +7010,12 @@
         }
       ],
       "changelog": {
+        "0.7.4": [
+          {
+            "es": "Los vídeos se componen para toda la pantalla, sin textos pisados, y sus temas son del oficio de la empresa.",
+            "en": "Videos are composed for the whole screen, with nothing covering the words, and their subjects belong to the company's trade."
+          }
+        ],
         "0.7.3": [
           {
             "es": "Antes de aprobar una publicación, te dice si su cuenta te pedirá otro sí a la hora de publicar, y dónde quitarlo.",
@@ -7159,11 +7165,11 @@
       },
       "whatsNew": [
         {
-          "es": "Antes de aprobar una publicación, te dice si su cuenta te pedirá otro sí a la hora de publicar, y dónde quitarlo.",
-          "en": "Before you approve a post, it says whether its account will ask you for another yes at its time, and where to switch that off."
+          "es": "Los vídeos se componen para toda la pantalla, sin textos pisados, y sus temas son del oficio de la empresa.",
+          "en": "Videos are composed for the whole screen, with nothing covering the words, and their subjects belong to the company's trade."
         }
       ],
-      "version": "0.7.3",
+      "version": "0.7.4",
       "tables": [
         "redes_settings",
         "redes_accounts",
@@ -7178,9 +7184,9 @@
         "redes_reports"
       ],
       "package": {
-        "path": "apps/redes/redes-0.7.3.tgz",
-        "sha256": "77c84811beba1266cfca4c5fd33980232c1b859acaff701625d8fc26b780ea72",
-        "size": 437012,
+        "path": "apps/redes/redes-0.7.4.tgz",
+        "sha256": "3b295eb05bfa506e6a9eed28dde9d6aa3e96f086a9f2eeb300412f56b2cef4f7",
+        "size": 437917,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
