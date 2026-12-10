@@ -7010,6 +7010,16 @@
         }
       ],
       "changelog": {
+        "0.7.1": [
+          {
+            "es": "Los vídeos se suben a YouTube de otra forma: con la anterior, YouTube los recibía pero no llegaban a verse.",
+            "en": "Videos are uploaded to YouTube another way: with the old one YouTube received them, but nobody could watch them."
+          },
+          {
+            "es": "Después de subir un vídeo, el módulo comprueba que YouTube lo ha procesado. Si no, la publicación pasa a fallida y te avisa.",
+            "en": "After uploading a video, the module checks that YouTube processed it. If not, the post is marked as failed and you are told."
+          }
+        ],
         "0.7.0": [
           {
             "es": "Si la cuenta pide tu sí para publicar, la publicación espera en «Esperando tu sí» en vez de fallar, y sale cuando la apruebas en la Bandeja.",
@@ -7137,15 +7147,15 @@
       },
       "whatsNew": [
         {
-          "es": "Si la cuenta pide tu sí para publicar, la publicación espera en «Esperando tu sí» en vez de fallar, y sale cuando la apruebas en la Bandeja.",
-          "en": "If the account asks for your yes before publishing, the post waits as “Waiting for your yes” instead of failing, and goes out when you approve it in the Inbox."
+          "es": "Los vídeos se suben a YouTube de otra forma: con la anterior, YouTube los recibía pero no llegaban a verse.",
+          "en": "Videos are uploaded to YouTube another way: with the old one YouTube received them, but nobody could watch them."
         },
         {
-          "es": "Una publicación que falló y al final salió se puede marcar como publicada.",
-          "en": "A post that failed and went out in the end can be marked as published."
+          "es": "Después de subir un vídeo, el módulo comprueba que YouTube lo ha procesado. Si no, la publicación pasa a fallida y te avisa.",
+          "en": "After uploading a video, the module checks that YouTube processed it. If not, the post is marked as failed and you are told."
         }
       ],
-      "version": "0.7.0",
+      "version": "0.7.1",
       "tables": [
         "redes_settings",
         "redes_accounts",
@@ -7160,9 +7170,9 @@
         "redes_reports"
       ],
       "package": {
-        "path": "apps/redes/redes-0.7.0.tgz",
-        "sha256": "58dcf2fa1af32ac5933f6b76d25e12295600cd1ba55345f873a7269293e574f0",
-        "size": 434627,
+        "path": "apps/redes/redes-0.7.1.tgz",
+        "sha256": "47d17615b81632ab05a87d28d5578eda2d8d10bb08dc1b25bcfeb0a7a976675c",
+        "size": 436642,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
