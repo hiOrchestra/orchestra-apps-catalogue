@@ -7010,6 +7010,12 @@
         }
       ],
       "changelog": {
+        "0.7.3": [
+          {
+            "es": "Antes de aprobar una publicación, te dice si su cuenta te pedirá otro sí a la hora de publicar, y dónde quitarlo.",
+            "en": "Before you approve a post, it says whether its account will ask you for another yes at its time, and where to switch that off."
+          }
+        ],
         "0.7.2": [
           {
             "es": "Si un vídeo ya no está en YouTube, la publicación deja de salir como publicada y te avisa.",
@@ -7153,11 +7159,11 @@
       },
       "whatsNew": [
         {
-          "es": "Si un vídeo ya no está en YouTube, la publicación deja de salir como publicada y te avisa.",
-          "en": "If a video is no longer on YouTube, its post stops showing as published and you are told."
+          "es": "Antes de aprobar una publicación, te dice si su cuenta te pedirá otro sí a la hora de publicar, y dónde quitarlo.",
+          "en": "Before you approve a post, it says whether its account will ask you for another yes at its time, and where to switch that off."
         }
       ],
-      "version": "0.7.2",
+      "version": "0.7.3",
       "tables": [
         "redes_settings",
         "redes_accounts",
@@ -7172,9 +7178,9 @@
         "redes_reports"
       ],
       "package": {
-        "path": "apps/redes/redes-0.7.2.tgz",
-        "sha256": "092aaa46eaae5fbfbc251bea49b91d82154117e319f897d770ad75daac599ea7",
-        "size": 436708,
+        "path": "apps/redes/redes-0.7.3.tgz",
+        "sha256": "77c84811beba1266cfca4c5fd33980232c1b859acaff701625d8fc26b780ea72",
+        "size": 437012,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
