@@ -559,6 +559,24 @@
         "Marketing"
       ],
       "changelog": {
+        "0.20.0": [
+          {
+            "es": "Informes cuenta cada cifra en el periodo que eliges: lo vendido es lo que se ganó en esas fechas, no todo lo ganado desde siempre; el % de ganadas, «De dónde vienen» y el gráfico mensual también.",
+            "en": "Reports counts every figure in the period you choose: sold is what was won in those dates, not everything ever won; the win rate, “Where they come from” and the monthly chart too."
+          },
+          {
+            "es": "«Vendido (importe acordado)» y, al lado, «Cobrado»: lo que Facturas dice que te pagaron en el periodo, sin IVA, mes a mes. Sin Facturas, lo dice en vez de poner un número.",
+            "en": "“Sold (agreed value)” and, beside it, “Collected”: what Facturas says you were paid in the period, before tax, month by month. Without Facturas, it says so instead of showing a number."
+          },
+          {
+            "es": "Una oportunidad ganada con condición («si conceden la subvención») no cuenta como vendida hasta que se cumple: sale aparte.",
+            "en": "A deal won on a condition (“if the grant comes”) does not count as sold until it is met: it is shown apart."
+          },
+          {
+            "es": "En la ficha de una empresa, cada presupuesto y factura de Facturación cabe en su tarjeta: número e importe arriba, tipo, fecha y estado debajo; se abre con un clic.",
+            "en": "On a company's page, each quote and invoice under Billing fits its card: number and amount on top, kind, date and state below; one click opens it."
+          }
+        ],
         "0.19.0": [
           {
             "es": "«Oportunidades» es la palabra en todo el CRM: el menú, los botones, las fichas y los avisos dicen lo mismo. «Calificado» y «Encaja / Quizá / No encaja» se explican al pasar el ratón y en «Cómo funciona».",
@@ -1148,27 +1166,23 @@
       },
       "whatsNew": [
         {
-          "es": "«Oportunidades» es la palabra en todo el CRM: el menú, los botones, las fichas y los avisos dicen lo mismo. «Calificado» y «Encaja / Quizá / No encaja» se explican al pasar el ratón y en «Cómo funciona».",
-          "en": "One word for it across the CRM: the menu, the buttons, the records and the notices say the same. “Qualified” and “Good fit / Maybe / Not a fit” are explained on hover and in “How it works”."
+          "es": "Informes cuenta cada cifra en el periodo que eliges: lo vendido es lo que se ganó en esas fechas, no todo lo ganado desde siempre; el % de ganadas, «De dónde vienen» y el gráfico mensual también.",
+          "en": "Reports counts every figure in the period you choose: sold is what was won in those dates, not everything ever won; the win rate, “Where they come from” and the monthly chart too."
         },
         {
-          "es": "«Deshacer» después de cada decisión: aprobar o descartar un correo, aceptar o descartar lo que propone tu agente, cualificar un lead, marcar un paso como hecho, y ganar, perder o mover una oportunidad. Lo que ya salió no vuelve.",
-          "en": "“Undo” after every decision: approving or dropping an email, accepting or dismissing what your agent proposes, qualifying a lead, marking a step done, and winning, losing or moving a deal. What already went out does not come back."
+          "es": "«Vendido (importe acordado)» y, al lado, «Cobrado»: lo que Facturas dice que te pagaron en el periodo, sin IVA, mes a mes. Sin Facturas, lo dice en vez de poner un número.",
+          "en": "“Sold (agreed value)” and, beside it, “Collected”: what Facturas says you were paid in the period, before tax, month by month. Without Facturas, it says so instead of showing a number."
         },
         {
-          "es": "La ficha de una oportunidad ya no deja media página en blanco: lo que incluye, su propuesta y su presupuesto van en el centro con la actividad, y a un lado sus datos. Cada entrada de la actividad dice quién la hizo. «Sin siguiente paso» se dice una sola vez.",
-          "en": "A deal's page no longer leaves half of it blank: what it includes, its proposal and its quote sit in the middle with the activity, its facts at the side. Every activity entry says who did it. “No next step” is said once."
+          "es": "Una oportunidad ganada con condición («si conceden la subvención») no cuenta como vendida hasta que se cumple: sale aparte.",
+          "en": "A deal won on a condition (“if the grant comes”) does not count as sold until it is met: it is shown apart."
         },
         {
-          "es": "Listas más limpias: Contactos con las mismas columnas en cada fila y un solo formato de teléfono; Empresas con lo que valen sus oportunidades abiertas y el sector entero; Oportunidades sin columnas cortadas. Un solo formato de dinero en Hoy e Informes.",
-          "en": "Cleaner lists: Contacts with the same columns on every row and one phone format; Companies with what their open deals are worth and the whole industry; Deals with no cut columns. One money format on Today and Reports."
-        },
-        {
-          "es": "El panel de un lead es más ancho y sin fondo borroso. En el móvil, el nombre del lugar no se repite bajo el selector y «Ajustes» está en la lista.",
-          "en": "A lead's panel is wider, with no blurred background. On a phone the place's name is not repeated under the selector and “Settings” is in the list."
+          "es": "En la ficha de una empresa, cada presupuesto y factura de Facturación cabe en su tarjeta: número e importe arriba, tipo, fecha y estado debajo; se abre con un clic.",
+          "en": "On a company's page, each quote and invoice under Billing fits its card: number and amount on top, kind, date and state below; one click opens it."
         }
       ],
-      "version": "0.19.0",
+      "version": "0.20.0",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -1187,9 +1201,9 @@
         "crm_intake"
       ],
       "package": {
-        "path": "apps/crm/crm-0.19.0.tgz",
-        "sha256": "0b3a4833d698855b30c65e6732c388883f075e522cc514b7e54c5a7ff4716991",
-        "size": 931657,
+        "path": "apps/crm/crm-0.20.0.tgz",
+        "sha256": "ab96a351ae1397be517f3624d4a920cde8cfd2f8ee74bdd0f25d37e85980fd23",
+        "size": 933895,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
@@ -2895,6 +2909,12 @@
         }
       ],
       "changelog": {
+        "0.9.4": [
+          {
+            "es": "El CRM puede leer lo cobrado en un periodo (solo sumas, sin IVA) para enseñarlo junto a lo vendido.",
+            "en": "The CRM can read what was collected over a period (sums only, before tax) to show it beside what was sold."
+          }
+        ],
         "0.9.3": [
           {
             "es": "En la página Módulos aparece el primero de su grupo: es el módulo principal de su área.",
@@ -3204,11 +3224,11 @@
       },
       "whatsNew": [
         {
-          "es": "En la página Módulos aparece el primero de su grupo: es el módulo principal de su área.",
-          "en": "On the Modules page it comes first in its group: it is the core module of its area."
+          "es": "El CRM puede leer lo cobrado en un periodo (solo sumas, sin IVA) para enseñarlo junto a lo vendido.",
+          "en": "The CRM can read what was collected over a period (sums only, before tax) to show it beside what was sold."
         }
       ],
-      "version": "0.9.3",
+      "version": "0.9.4",
       "tables": [
         "inv_documents",
         "inv_clients",
@@ -3223,9 +3243,9 @@
         "inv_responses"
       ],
       "package": {
-        "path": "apps/invoices/invoices-0.9.3.tgz",
-        "sha256": "8218d32ab18a4274c971bc3ee66ec70741cd7324f96430ef1a918a5ba74473d0",
-        "size": 685896,
+        "path": "apps/invoices/invoices-0.9.4.tgz",
+        "sha256": "ff1f0b0c5f216a1a29ac1e4da6d66df90b92e66058d7c8201e160589f1199ba0",
+        "size": 686284,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
