@@ -6418,6 +6418,12 @@
         }
       ],
       "changelog": {
+        "0.5.1": [
+          {
+            "es": "«Palabras»: si la cuenta de DataForSEO no tiene saldo, se dice así («recárgala en dataforseo.com»), sin proponer reintentar.",
+            "en": "«Keywords»: when the DataForSEO account has no balance it is said as such, with no retry offered."
+          }
+        ],
         "0.5.0": [
           {
             "es": "«Búsquedas» tiene periodo: las cifras son las de los días que eliges, y si un periodo no está leído lo dice en vez de enseñar otras.",
@@ -6691,31 +6697,11 @@
       },
       "whatsNew": [
         {
-          "es": "«Búsquedas» tiene periodo: las cifras son las de los días que eliges, y si un periodo no está leído lo dice en vez de enseñar otras.",
-          "en": "«Searches» has a period: the figures are those of the days you choose, and a period that was not read says so instead of showing others."
-        },
-        {
-          "es": "Abre una búsqueda para verla entera: campaña, grupo, la palabra clave que la activó, sus días, por qué se propone excluirla y quién decidió qué.",
-          "en": "Open a search to see it whole: campaign, ad group, the keyword that matched, its days, why excluding it is proposed and who decided what."
-        },
-        {
-          "es": "«Quitar la exclusión» deshace una búsqueda excluida, también las que ya estaban en Google Ads; «Excluidas» dice quién y cuándo.",
-          "en": "«Remove the exclusion» undoes an excluded search, including those Google Ads already had; «Excluded» says who and when."
-        },
-        {
-          "es": "«Cómo va» enseña un solo aviso, sobre los días del periodo elegido, y el selector de periodo sigue a la vista al bajar.",
-          "en": "«How it goes» shows a single notice, about the days of the chosen period, and the period selector stays in view as you scroll."
-        },
-        {
-          "es": "En el móvil, Búsquedas y Cambios son listas compactas de dos líneas, y «Ajustes» está en el selector de lugares.",
-          "en": "On a phone, Searches and Changes are compact two-line lists, and «Settings» is in the place selector."
-        },
-        {
-          "es": "La cuenta de Google Ads aparece con su nombre; si Google no da ninguno, solo su número.",
-          "en": "The Google Ads account shows with its name; if Google gives none, only its number."
+          "es": "«Palabras»: si la cuenta de DataForSEO no tiene saldo, se dice así («recárgala en dataforseo.com»), sin proponer reintentar.",
+          "en": "«Keywords»: when the DataForSEO account has no balance it is said as such, with no retry offered."
         }
       ],
-      "version": "0.5.0",
+      "version": "0.5.1",
       "tables": [
         "anuncios_settings",
         "anuncios_campaigns",
@@ -6737,9 +6723,9 @@
         "anuncios_datacalls"
       ],
       "package": {
-        "path": "apps/anuncios/anuncios-0.5.0.tgz",
-        "sha256": "8e1f36a271d02e1e0148029c80164ff87197c416f9848014a865ec701782f9d7",
-        "size": 583927,
+        "path": "apps/anuncios/anuncios-0.5.1.tgz",
+        "sha256": "7a591c599825de27e6ab1de781f2024b21f97862d720467f15842c6d07868b09",
+        "size": 584770,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
