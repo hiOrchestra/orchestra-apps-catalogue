@@ -2909,6 +2909,20 @@
         }
       ],
       "changelog": {
+        "0.9.5": [
+          {
+            "es": "«No estaba cobrada» vuelve a dejar la factura por cobrar y la página lo enseña al momento: antes se quedaba diciendo «Cobrada» aunque ya no lo estaba.",
+            "en": "«No estaba cobrada» puts the invoice back to waiting and the page shows it at once: it kept saying «Cobrada» before."
+          },
+          {
+            "es": "Nuevo «Cambiar el día del cobro» en una factura cobrada: corriges la fecha en un paso, sin deshacer el cobro.",
+            "en": "New «Cambiar el día del cobro» on a paid invoice: correct the day in one step, without undoing the payment."
+          },
+          {
+            "es": "Cada factura guarda su historial de cobro: quién la marcó cobrada, quién cambió el día (y desde cuál) y quién la devolvió a por cobrar.",
+            "en": "Each invoice keeps its payment history: who marked it paid, who changed the day (from which) and who put it back to waiting."
+          }
+        ],
         "0.9.4": [
           {
             "es": "El CRM puede leer lo cobrado en un periodo (solo sumas, sin IVA) para enseñarlo junto a lo vendido.",
@@ -3224,11 +3238,19 @@
       },
       "whatsNew": [
         {
-          "es": "El CRM puede leer lo cobrado en un periodo (solo sumas, sin IVA) para enseñarlo junto a lo vendido.",
-          "en": "The CRM can read what was collected over a period (sums only, before tax) to show it beside what was sold."
+          "es": "«No estaba cobrada» vuelve a dejar la factura por cobrar y la página lo enseña al momento: antes se quedaba diciendo «Cobrada» aunque ya no lo estaba.",
+          "en": "«No estaba cobrada» puts the invoice back to waiting and the page shows it at once: it kept saying «Cobrada» before."
+        },
+        {
+          "es": "Nuevo «Cambiar el día del cobro» en una factura cobrada: corriges la fecha en un paso, sin deshacer el cobro.",
+          "en": "New «Cambiar el día del cobro» on a paid invoice: correct the day in one step, without undoing the payment."
+        },
+        {
+          "es": "Cada factura guarda su historial de cobro: quién la marcó cobrada, quién cambió el día (y desde cuál) y quién la devolvió a por cobrar.",
+          "en": "Each invoice keeps its payment history: who marked it paid, who changed the day (from which) and who put it back to waiting."
         }
       ],
-      "version": "0.9.4",
+      "version": "0.9.5",
       "tables": [
         "inv_documents",
         "inv_clients",
@@ -3243,9 +3265,9 @@
         "inv_responses"
       ],
       "package": {
-        "path": "apps/invoices/invoices-0.9.4.tgz",
-        "sha256": "ff1f0b0c5f216a1a29ac1e4da6d66df90b92e66058d7c8201e160589f1199ba0",
-        "size": 686284,
+        "path": "apps/invoices/invoices-0.9.5.tgz",
+        "sha256": "00406dedcc7c9b10c932aabef0a85ecfced26d586b23b642eca2c11d98c713d2",
+        "size": 687732,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
