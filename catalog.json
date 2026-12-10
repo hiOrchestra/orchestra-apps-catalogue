@@ -5179,9 +5179,9 @@
       "name": "Oportunidades SEO",
       "category": "Marketing",
       "summary": "Why your website does not show up in Google, the searches worth winning, and how each one is going.",
-      "promise": "See which Google searches your site can win, with real data. Approve one as a goal: your agent works on it and you watch it climb week by week.",
+      "promise": "See which Google searches your site can win, with real data. Approve one as a goal: your team works on it and you watch it climb week by week.",
       "like": "Ahrefs with an analyst",
-      "description": "A diagnosis of your website in Google, the searches your competitors win and you do not, what your audience searches for, and a short list of pages you can win. Each one becomes a goal: actions your agent carries out, its position measured every week, and the next step when it stalls.",
+      "description": "A diagnosis of your website in Google, the searches your competitors win and you do not, what your audience searches for, and a short list of pages you can win. Each one becomes a goal: actions your team carries out, its position measured every week, and the next step when it stalls.",
       "brief": {
         "user": "Whoever decides what the website publishes",
         "frequency": "Weekly",
@@ -5214,7 +5214,7 @@
         {
           "actor": "person",
           "title": "You decide what gets written",
-          "text": "Approve an opportunity and the agent of your team drafts it in Artículos from its brief."
+          "text": "Approve an opportunity and your team drafts it in Artículos from its brief."
         }
       ],
       "surfaces": [
@@ -5228,12 +5228,12 @@
       "needs": {
         "agent": {
           "required": false,
-          "why": "The agent of the team that uses it does the work."
+          "why": "The team that uses it does the work."
         },
         "integrations": [
           {
             "slug": "google_search_console",
-            "why": "Your site's real queries: the agent of your team brings them every week and stores them here."
+            "why": "Your site's real queries: your team brings them every week and stores them here."
           },
           {
             "slug": "ahrefs",
@@ -5265,6 +5265,32 @@
         }
       ],
       "changelog": {
+        "1.17.0": [
+          {
+            "es": "«Buscar» parte de lo que vendes en tu zona: los servicios de tu CRM se buscan con tu ciudad («diseño web barcelona») aunque ningún tema los nombre, salen los primeros de la lista y lo de otros países y ciudades se deja fuera. Antes de buscar se dice el coste estimado y al acabar, lo que ha costado de verdad.",
+            "en": "«Buscar» starts from what you sell in your area: your CRM's services are searched with your city even when no topic names them, they come first in the list, and searches of other countries and cities are left out. The estimated cost is said before, and the real cost when it ends."
+          },
+          {
+            "es": "Cada dato dice su antigüedad. Cuando uno queda antiguo, un único aviso en su página ofrece actualizarlo con lo que cuesta; nada de pago se actualiza solo: lo decides tú o se lo pides a tu agente.",
+            "en": "Every reading says how old it is. When one gets old, a single notice on its page offers to refresh it with its cost; nothing paid refreshes by itself: you decide, or you ask your agent."
+          },
+          {
+            "es": "En Objetivos, la gráfica solo se dibuja cuando hay al menos 3 lecturas y alguna posición ha cambiado; si no, una tabla dice la primera y la última lectura, el cambio y cuándo es la próxima. Un objetivo sin nada pendiente dice qué se hizo, cuándo y quién.",
+            "en": "In Objetivos the chart is drawn only with 3 readings or more and a position that moved; otherwise a table says the first and last reading, the change and when the next one is. A goal with nothing pending says what was done, when and by whom."
+          },
+          {
+            "es": "Los competidores propuestos son empresas de tu tamaño y tu zona, y cada uno dice qué búsquedas comparte contigo; las webs muchas veces más grandes que la tuya se dejan fuera, con el motivo.",
+            "en": "Proposed competitors are businesses of your size and area, each saying which searches it shares with you; webs many times bigger than yours are left out, with the reason."
+          },
+          {
+            "es": "En Ajustes, «Qué busca tu público» y las preguntas de IA admiten más entradas y dicen cuántas usa cada búsqueda (las 6 y las 5 primeras), sin límites que se contradigan. «Descubrir» cuenta cada búsqueda una sola vez en su titular.",
+            "en": "In Ajustes, «Qué busca tu público» and the AI questions take more entries and say how many each search uses (the first 6 and 5), with no contradicting limits. «Descubrir» counts each search once in its headline."
+          },
+          {
+            "es": "El trabajo es de tu equipo: las páginas dicen «tu equipo» y nunca nombran a su agente. En el móvil, Objetivos se abre arriba del todo y cada fila cabe en dos líneas con su posición y su cambio.",
+            "en": "The work is your team's: pages say «your team» and never name its agent. On a phone, Objetivos opens at the very top and each row fits in two lines with its position and change."
+          }
+        ],
         "1.16.2": [
           {
             "es": "«Descubrir» dice de cuántas búsquedas se ha mirado si se pueden ganar (antes decía que no se sabía cuánto se buscaban, y sí se sabía), y el aviso de lo que vendes ocupa una línea para que la lista se vea al entrar.",
@@ -5581,8 +5607,8 @@
         ],
         "1.6.0": [
           {
-            "es": "Avisa al momento: cuando añades una acción que se hace en Artículos, el agente de tu equipo se pone con ella enseguida, sin esperar a la próxima comprobación.",
-            "en": "It tells right away: when you add an action done in Artículos, your team's agent starts on it at once, without waiting for the next check."
+            "es": "Avisa al momento: cuando añades una acción que se hace en Artículos, tu equipo se pone con ella enseguida, sin esperar a la próxima comprobación.",
+            "en": "It tells right away: when you add an action done in Artículos, your team starts on it at once, without waiting for the next check."
           }
         ],
         "1.5.2": [
@@ -5728,11 +5754,31 @@
       },
       "whatsNew": [
         {
-          "es": "«Descubrir» dice de cuántas búsquedas se ha mirado si se pueden ganar (antes decía que no se sabía cuánto se buscaban, y sí se sabía), y el aviso de lo que vendes ocupa una línea para que la lista se vea al entrar.",
-          "en": "«Descubrir» says for how many searches it was checked whether they can be won (it wrongly said their volume was unknown), and the notice about what you sell takes one line so the list shows on arrival."
+          "es": "«Buscar» parte de lo que vendes en tu zona: los servicios de tu CRM se buscan con tu ciudad («diseño web barcelona») aunque ningún tema los nombre, salen los primeros de la lista y lo de otros países y ciudades se deja fuera. Antes de buscar se dice el coste estimado y al acabar, lo que ha costado de verdad.",
+          "en": "«Buscar» starts from what you sell in your area: your CRM's services are searched with your city even when no topic names them, they come first in the list, and searches of other countries and cities are left out. The estimated cost is said before, and the real cost when it ends."
+        },
+        {
+          "es": "Cada dato dice su antigüedad. Cuando uno queda antiguo, un único aviso en su página ofrece actualizarlo con lo que cuesta; nada de pago se actualiza solo: lo decides tú o se lo pides a tu agente.",
+          "en": "Every reading says how old it is. When one gets old, a single notice on its page offers to refresh it with its cost; nothing paid refreshes by itself: you decide, or you ask your agent."
+        },
+        {
+          "es": "En Objetivos, la gráfica solo se dibuja cuando hay al menos 3 lecturas y alguna posición ha cambiado; si no, una tabla dice la primera y la última lectura, el cambio y cuándo es la próxima. Un objetivo sin nada pendiente dice qué se hizo, cuándo y quién.",
+          "en": "In Objetivos the chart is drawn only with 3 readings or more and a position that moved; otherwise a table says the first and last reading, the change and when the next one is. A goal with nothing pending says what was done, when and by whom."
+        },
+        {
+          "es": "Los competidores propuestos son empresas de tu tamaño y tu zona, y cada uno dice qué búsquedas comparte contigo; las webs muchas veces más grandes que la tuya se dejan fuera, con el motivo.",
+          "en": "Proposed competitors are businesses of your size and area, each saying which searches it shares with you; webs many times bigger than yours are left out, with the reason."
+        },
+        {
+          "es": "En Ajustes, «Qué busca tu público» y las preguntas de IA admiten más entradas y dicen cuántas usa cada búsqueda (las 6 y las 5 primeras), sin límites que se contradigan. «Descubrir» cuenta cada búsqueda una sola vez en su titular.",
+          "en": "In Ajustes, «Qué busca tu público» and the AI questions take more entries and say how many each search uses (the first 6 and 5), with no contradicting limits. «Descubrir» counts each search once in its headline."
+        },
+        {
+          "es": "El trabajo es de tu equipo: las páginas dicen «tu equipo» y nunca nombran a su agente. En el móvil, Objetivos se abre arriba del todo y cada fila cabe en dos líneas con su posición y su cambio.",
+          "en": "The work is your team's: pages say «your team» and never name its agent. On a phone, Objetivos opens at the very top and each row fits in two lines with its position and change."
         }
       ],
-      "version": "1.16.2",
+      "version": "1.17.0",
       "tables": [
         "oportunidadesseo_oportunidades",
         "oportunidadesseo_acciones",
@@ -5753,9 +5799,9 @@
         "oportunidadesseo_cache"
       ],
       "package": {
-        "path": "apps/oportunidadesseo/oportunidadesseo-1.16.2.tgz",
-        "sha256": "72f5bb55c8c59c3cb36439a9243cf150940343460ba65b61fc27801adda55381",
-        "size": 667705,
+        "path": "apps/oportunidadesseo/oportunidadesseo-1.17.0.tgz",
+        "sha256": "e3abbeb8de50e04b40e9a023cd082ad86d367bc734854eac139fe0bee0d60e03",
+        "size": 677106,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
@@ -5764,13 +5810,13 @@
             "id": "searchconsole",
             "integration": "google_search_console",
             "optional": true,
-            "why": "Las consultas reales del dominio de Ajustes: el módulo las lee él mismo con la cuenta de Search Console del agente del equipo, una vez que un administrador lo permite en Ajustes › Conexiones (solo lee); si el equipo tiene varias, se elige allí cuál. En el módulo solo se elige qué sitio de esa cuenta se lee."
+            "why": "Las consultas reales del dominio de Ajustes: el módulo las lee él mismo con la cuenta de Search Console del equipo, una vez que un administrador lo permite en Ajustes › Conexiones (solo lee); si el equipo tiene varias, se elige allí cuál. En el módulo solo se elige qué sitio de esa cuenta se lee."
           },
           {
             "id": "ahrefs",
             "integration": "ahrefs",
             "optional": true,
-            "why": "Opcional: si la empresa trabaja con Ahrefs, el módulo lee con la conexión del agente del equipo cuántas unidades quedan (un administrador lo permite en Ajustes › Conexiones)."
+            "why": "Opcional: si la empresa trabaja con Ahrefs, el módulo lee con la conexión del equipo cuántas unidades quedan (un administrador lo permite en Ajustes › Conexiones)."
           }
         ],
         "variables": [],
@@ -5846,8 +5892,8 @@
           "name": "Oportunidades SEO",
           "category": "Marketing",
           "summary": "Por qué tu web no aparece en Google, qué búsquedas conviene ganar y cómo va cada una.",
-          "promise": "Mira qué búsquedas de Google puede ganar tu web, con datos reales. Apruébala como objetivo: tu agente la trabaja y ves cómo sube cada semana.",
-          "description": "Un diagnóstico de tu web en Google, las búsquedas que gana tu competencia y tú no, lo que busca tu público y una lista corta de páginas que puedes ganar. Cada una se convierte en un objetivo: acciones que hace tu agente, su posición medida cada semana y el siguiente paso cuando se para.",
+          "promise": "Mira qué búsquedas de Google puede ganar tu web, con datos reales. Apruébala como objetivo: tu equipo la trabaja y ves cómo sube cada semana.",
+          "description": "Un diagnóstico de tu web en Google, las búsquedas que gana tu competencia y tú no, lo que busca tu público y una lista corta de páginas que puedes ganar. Cada una se convierte en un objetivo: acciones que hace tu equipo, su posición medida cada semana y el siguiente paso cuando se para.",
           "brief": {
             "user": "Quien decide qué publica la web",
             "frequency": "Cada semana",
@@ -5874,7 +5920,7 @@
             },
             {
               "title": "Tú decides qué se escribe",
-              "text": "Aprueba una oportunidad y el agente de tu equipo la redacta en Artículos con su brief."
+              "text": "Aprueba una oportunidad y tu equipo la redacta en Artículos con su brief."
             }
           ],
           "outward": [
@@ -5882,7 +5928,7 @@
           ],
           "needs": {
             "integrations": {
-              "google_search_console": "Las consultas reales de tu web: el agente de tu equipo las trae cada semana y las guarda aquí.",
+              "google_search_console": "Las consultas reales de tu web: tu equipo las trae cada semana y las guarda aquí.",
               "ahrefs": "Opcional: si tu empresa tiene Ahrefs, el módulo mira cuántas unidades quedan antes de gastar ninguna, y sumará dificultad y enlaces a «¿Se puede ganar?»."
             }
           },
