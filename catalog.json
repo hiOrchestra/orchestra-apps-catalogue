@@ -6420,6 +6420,12 @@
         }
       ],
       "changelog": {
+        "0.5.2": [
+          {
+            "es": "Un solo periodo para todo el módulo: «Búsquedas» sigue el que eliges en «Cómo va», en vez de abrir siempre en 30 días.",
+            "en": "One period for the whole module: «Searches» follows the one chosen in «How it goes» instead of always opening on 30 days."
+          }
+        ],
         "0.5.1": [
           {
             "es": "«Palabras»: si la cuenta de DataForSEO no tiene saldo, se dice así («recárgala en dataforseo.com»), sin proponer reintentar.",
@@ -6699,11 +6705,11 @@
       },
       "whatsNew": [
         {
-          "es": "«Palabras»: si la cuenta de DataForSEO no tiene saldo, se dice así («recárgala en dataforseo.com»), sin proponer reintentar.",
-          "en": "«Keywords»: when the DataForSEO account has no balance it is said as such, with no retry offered."
+          "es": "Un solo periodo para todo el módulo: «Búsquedas» sigue el que eliges en «Cómo va», en vez de abrir siempre en 30 días.",
+          "en": "One period for the whole module: «Searches» follows the one chosen in «How it goes» instead of always opening on 30 days."
         }
       ],
-      "version": "0.5.1",
+      "version": "0.5.2",
       "tables": [
         "anuncios_settings",
         "anuncios_campaigns",
@@ -6725,9 +6731,9 @@
         "anuncios_datacalls"
       ],
       "package": {
-        "path": "apps/anuncios/anuncios-0.5.1.tgz",
-        "sha256": "7a591c599825de27e6ab1de781f2024b21f97862d720467f15842c6d07868b09",
-        "size": 584770,
+        "path": "apps/anuncios/anuncios-0.5.2.tgz",
+        "sha256": "b282a3f2926992ec260e9d60d5fbdfd285c74265368691e70236759a52c6c3ed",
+        "size": 587476,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
