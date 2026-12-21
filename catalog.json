@@ -446,7 +446,7 @@
         ],
         "primaryAction": "Answer a lead, take the next step of a sale or of a customer at risk",
         "answers": [
-          "Hoy lists what waits for you in order: who wrote to you, the steps your agent proposes with their email, customers at risk with why, and what renews soon.",
+          "Today starts with what waits for you, each with the one button it needs; Review takes you through every draft and suggestion one after another, with why your agent proposes it.",
           "Each company has its stage — Lead, In conversation, Customer, Former customer — set by itself, with what it has contracted, what it pays a month and whether it may leave.",
           "Each sale says what its lines are worth, once and per month, and its stage; once won, what recurs becomes the customer's contracted service."
         ]
@@ -510,7 +510,13 @@
       "screenshots": [
         {
           "url": "https://raw.githubusercontent.com/hiOrchestra/orchestra-apps-catalogue/dev/apps/crm/screens/1-inicio.png",
-          "caption": "Home: four figures and what waits for your decision, each with its button",
+          "caption": "Today: what waits for your decision first, each with the one button it needs; small notices for what is missing",
+          "surface": "desk",
+          "device": "desktop"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hiOrchestra/orchestra-apps-catalogue/dev/apps/crm/screens/8-revision.png",
+          "caption": "Review: decide one thing after another — why your agent suggests it, the email to correct, approve, snooze or dismiss",
           "surface": "desk",
           "device": "desktop"
         },
@@ -559,6 +565,24 @@
         "Marketing"
       ],
       "changelog": {
+        "0.21.0": [
+          {
+            "es": "Nueva Revisión: todo lo que espera tu decisión en una lista, con por qué lo propone tu agente, el correo para corregirlo y aprobar, posponer o descartar; varios a la vez, y ↑ ↓ para pasar de uno a otro.",
+            "en": "New Review: everything that waits for your decision in one list, with why your agent suggests it, the email to correct, and approve, snooze or dismiss; several at once, and ↑ ↓ to move on."
+          },
+          {
+            "es": "Hoy, más simple: primero lo pendiente con un botón que dice qué falta, y avisos pequeños (Gmail, firma) en lugar del bloque grande. Las cifras salen cuando hay algo que contar.",
+            "en": "A simpler Today: what is pending first, with one button that says what is needed, and small notices (Gmail, signature) instead of the big block. The figures show once there is something to count."
+          },
+          {
+            "es": "Menos propuestas viejas: sin el correo de alguien, un solo «Falta el correo» por persona; lo que nadie decide en 14 días caduca (se puede recuperar); lo pospuesto vuelve solo.",
+            "en": "Fewer stale suggestions: without someone's email, one “Email missing” per person; what nobody decides in 14 days expires (it can be brought back); what is snoozed comes back by itself."
+          },
+          {
+            "es": "Aprobado sin Gmail conectado: queda listo y sale en cuanto el equipo lo conecte.",
+            "en": "Approved with no Gmail connected: it is kept ready and goes out as soon as the team connects it."
+          }
+        ],
         "0.20.1": [
           {
             "es": "En Informes, una venta sin origen sale como «Sin origen»; antes se contaba como si la hubiera traído la web.",
@@ -1172,11 +1196,23 @@
       },
       "whatsNew": [
         {
-          "es": "En Informes, una venta sin origen sale como «Sin origen»; antes se contaba como si la hubiera traído la web.",
-          "en": "In Reports, a sale with no source shows as “No source”; it used to count as if the website had brought it."
+          "es": "Nueva Revisión: todo lo que espera tu decisión en una lista, con por qué lo propone tu agente, el correo para corregirlo y aprobar, posponer o descartar; varios a la vez, y ↑ ↓ para pasar de uno a otro.",
+          "en": "New Review: everything that waits for your decision in one list, with why your agent suggests it, the email to correct, and approve, snooze or dismiss; several at once, and ↑ ↓ to move on."
+        },
+        {
+          "es": "Hoy, más simple: primero lo pendiente con un botón que dice qué falta, y avisos pequeños (Gmail, firma) en lugar del bloque grande. Las cifras salen cuando hay algo que contar.",
+          "en": "A simpler Today: what is pending first, with one button that says what is needed, and small notices (Gmail, signature) instead of the big block. The figures show once there is something to count."
+        },
+        {
+          "es": "Menos propuestas viejas: sin el correo de alguien, un solo «Falta el correo» por persona; lo que nadie decide en 14 días caduca (se puede recuperar); lo pospuesto vuelve solo.",
+          "en": "Fewer stale suggestions: without someone's email, one “Email missing” per person; what nobody decides in 14 days expires (it can be brought back); what is snoozed comes back by itself."
+        },
+        {
+          "es": "Aprobado sin Gmail conectado: queda listo y sale en cuanto el equipo lo conecte.",
+          "en": "Approved with no Gmail connected: it is kept ready and goes out as soon as the team connects it."
         }
       ],
-      "version": "0.20.1",
+      "version": "0.21.0",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -1195,9 +1231,9 @@
         "crm_intake"
       ],
       "package": {
-        "path": "apps/crm/crm-0.20.1.tgz",
-        "sha256": "51ae7a73b4573bfcf4b9630b4897e0a111dcfadc6b898cc9519d3e737c1437b3",
-        "size": 933904,
+        "path": "apps/crm/crm-0.21.0.tgz",
+        "sha256": "1a84de78e541035203cb9abf8c70e0c48acc6b0cf59542c30922df5ff578ffdb",
+        "size": 948338,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
@@ -1232,7 +1268,7 @@
             ],
             "primaryAction": "Contestar a un lead, o dar el siguiente paso de una oportunidad o de un cliente en riesgo",
             "answers": [
-              "Hoy te dice lo que te espera por orden: quién te ha escrito, los pasos que te propone tu agente con su correo, los clientes en riesgo con el porqué y lo que se renueva pronto.",
+              "Hoy empieza por lo que te espera, cada cosa con el botón que necesita; Revisión te lleva por cada borrador y propuesta, uno tras otro, con el porqué de tu agente.",
               "Cada empresa tiene su etapa —Lead, En conversación, Cliente, Antiguo cliente— que se pone sola, con lo que tiene contratado, lo que paga al mes y si puede irse.",
               "Cada oportunidad dice lo que valen sus líneas, una vez y cada mes, y su etapa; al ganarla, lo recurrente pasa a ser un servicio contratado del cliente."
             ]
@@ -1263,7 +1299,8 @@
             "Los correos que apruebas, enviados por tu agente desde su Gmail."
           ],
           "captions": [
-            "Inicio: cuatro cifras y lo que espera tu decisión, cada cosa con su botón",
+            "Hoy: primero lo que espera tu decisión, cada cosa con el botón que necesita; avisos pequeños para lo que falta",
+            "Revisión: una cosa tras otra — por qué la propone tu agente, el correo para corregirlo, aprobar, posponer o descartar",
             "Leads: origen, sector, cuánto lleva esperando y lo que ve tu agente",
             "Oportunidades en tablero por etapas, con lo que vale cada una",
             "Un negocio: sus datos editables, su siguiente paso, su actividad y lo relacionado",
