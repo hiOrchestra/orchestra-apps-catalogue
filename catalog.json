@@ -565,6 +565,20 @@
         "Marketing"
       ],
       "changelog": {
+        "0.21.1": [
+          {
+            "es": "El correo se edita con formato: negrita, cursiva, listas y enlaces, con su barra y los atajos de siempre (⌘B, ⌘I, ⌘K). Lo pegado desde Word o Gmail queda limpio, y sale como lo ves.",
+            "en": "Emails are edited with formatting: bold, italic, lists and links, with a small bar and the usual shortcuts (⌘B, ⌘I, ⌘K). What is pasted from Word or Gmail is cleaned, and it goes out as you see it."
+          },
+          {
+            "es": "Hoy no enseña cifras a cero: solo las que tienen algo que contar, y ninguna fila si no hay ninguna.",
+            "en": "Today shows no figures at zero: only those with something to count, and no row when there are none."
+          },
+          {
+            "es": "Cuándo caduca una propuesta se dice igual en la lista y en el detalle, con el día de la zona horaria de la oficina.",
+            "en": "When a suggestion expires reads the same in the list and in its detail, on the office's own day."
+          }
+        ],
         "0.21.0": [
           {
             "es": "Nueva Revisión: todo lo que espera tu decisión en una lista, con por qué lo propone tu agente, el correo para corregirlo y aprobar, posponer o descartar; varios a la vez, y ↑ ↓ para pasar de uno a otro.",
@@ -1196,23 +1210,19 @@
       },
       "whatsNew": [
         {
-          "es": "Nueva Revisión: todo lo que espera tu decisión en una lista, con por qué lo propone tu agente, el correo para corregirlo y aprobar, posponer o descartar; varios a la vez, y ↑ ↓ para pasar de uno a otro.",
-          "en": "New Review: everything that waits for your decision in one list, with why your agent suggests it, the email to correct, and approve, snooze or dismiss; several at once, and ↑ ↓ to move on."
+          "es": "El correo se edita con formato: negrita, cursiva, listas y enlaces, con su barra y los atajos de siempre (⌘B, ⌘I, ⌘K). Lo pegado desde Word o Gmail queda limpio, y sale como lo ves.",
+          "en": "Emails are edited with formatting: bold, italic, lists and links, with a small bar and the usual shortcuts (⌘B, ⌘I, ⌘K). What is pasted from Word or Gmail is cleaned, and it goes out as you see it."
         },
         {
-          "es": "Hoy, más simple: primero lo pendiente con un botón que dice qué falta, y avisos pequeños (Gmail, firma) en lugar del bloque grande. Las cifras salen cuando hay algo que contar.",
-          "en": "A simpler Today: what is pending first, with one button that says what is needed, and small notices (Gmail, signature) instead of the big block. The figures show once there is something to count."
+          "es": "Hoy no enseña cifras a cero: solo las que tienen algo que contar, y ninguna fila si no hay ninguna.",
+          "en": "Today shows no figures at zero: only those with something to count, and no row when there are none."
         },
         {
-          "es": "Menos propuestas viejas: sin el correo de alguien, un solo «Falta el correo» por persona; lo que nadie decide en 14 días caduca (se puede recuperar); lo pospuesto vuelve solo.",
-          "en": "Fewer stale suggestions: without someone's email, one “Email missing” per person; what nobody decides in 14 days expires (it can be brought back); what is snoozed comes back by itself."
-        },
-        {
-          "es": "Aprobado sin Gmail conectado: queda listo y sale en cuanto el equipo lo conecte.",
-          "en": "Approved with no Gmail connected: it is kept ready and goes out as soon as the team connects it."
+          "es": "Cuándo caduca una propuesta se dice igual en la lista y en el detalle, con el día de la zona horaria de la oficina.",
+          "en": "When a suggestion expires reads the same in the list and in its detail, on the office's own day."
         }
       ],
-      "version": "0.21.0",
+      "version": "0.21.1",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -1231,9 +1241,9 @@
         "crm_intake"
       ],
       "package": {
-        "path": "apps/crm/crm-0.21.0.tgz",
-        "sha256": "1a84de78e541035203cb9abf8c70e0c48acc6b0cf59542c30922df5ff578ffdb",
-        "size": 948338,
+        "path": "apps/crm/crm-0.21.1.tgz",
+        "sha256": "9cea7b0a07f015c4c874467d415fa80f8771b9bc64cd5148d64de1ec6926e73b",
+        "size": 1087002,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
