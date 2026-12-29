@@ -521,6 +521,12 @@
           "device": "desktop"
         },
         {
+          "url": "https://raw.githubusercontent.com/hiOrchestra/orchestra-apps-catalogue/dev/apps/crm/screens/9-correos.png",
+          "caption": "Emails: what waits to go and when, what has gone, and the signature",
+          "surface": "desk",
+          "device": "desktop"
+        },
+        {
           "url": "https://raw.githubusercontent.com/hiOrchestra/orchestra-apps-catalogue/dev/apps/crm/screens/2-leads.png",
           "caption": "Leads: source, industry, how long each has waited and your agent's reading",
           "surface": "desk",
@@ -565,6 +571,32 @@
         "Marketing"
       ],
       "changelog": {
+        "0.22.0": [
+          {
+            "es": "Tu firma, con su imagen, sus enlaces y sus colores: pégala una vez en Correos › Firma, mírala como llegará y va al final de cada correo. También puedes usar la que tienes en Gmail, o quitarla de un correo.",
+            "en": "Your signature, with its picture, links and colours: paste it once in Emails › Signature, see it as it will arrive, and it goes at the end of every email. You can also use the one you have in Gmail, or leave it out of one email."
+          },
+          {
+            "es": "Tú eliges cuándo sale: ahora, o un día y una hora. Si apruebas varios a la vez, salen separados. Sale entre 5 y 10 minutos después de su hora.",
+            "en": "You choose when it goes: now, or on a day and time. Approve several at once and they leave spaced out. Each leaves 5 to 10 minutes after its time."
+          },
+          {
+            "es": "Nuevo lugar, Correos: lo que espera para salir, con cambiar la hora, enviar ahora o no enviar, y lo que ya ha salido.",
+            "en": "A new place, Emails: what waits to go, with change the time, send now or do not send, and what has gone."
+          },
+          {
+            "es": "Antes de aprobar ves de qué dirección saldrá. Si falta la cuenta, te lo dice ahí con el botón para arreglarlo, y no sale de otra.",
+            "en": "Before you approve, you see the address it leaves from. If the account is missing, it says so there with the button to fix it, and it never leaves from another."
+          },
+          {
+            "es": "«Enviarme una prueba»: el mismo correo, a tu dirección, marcado como prueba y sin contar como contacto con el cliente.",
+            "en": "“Send me a test”: the same email, to your own address, marked as a test and not counted as contact with the client."
+          },
+          {
+            "es": "Un borrador reescrito vuelve a Revisión con fecha de hoy, y cada persona tiene un solo correo esperando: el nuevo sustituye al anterior.",
+            "en": "A rewritten draft comes back to Review dated today, and each person has one email waiting: the new one replaces the older."
+          }
+        ],
         "0.21.1": [
           {
             "es": "El correo se edita con formato: negrita, cursiva, listas y enlaces, con su barra y los atajos de siempre (⌘B, ⌘I, ⌘K). Lo pegado desde Word o Gmail queda limpio, y sale como lo ves.",
@@ -1210,19 +1242,31 @@
       },
       "whatsNew": [
         {
-          "es": "El correo se edita con formato: negrita, cursiva, listas y enlaces, con su barra y los atajos de siempre (⌘B, ⌘I, ⌘K). Lo pegado desde Word o Gmail queda limpio, y sale como lo ves.",
-          "en": "Emails are edited with formatting: bold, italic, lists and links, with a small bar and the usual shortcuts (⌘B, ⌘I, ⌘K). What is pasted from Word or Gmail is cleaned, and it goes out as you see it."
+          "es": "Tu firma, con su imagen, sus enlaces y sus colores: pégala una vez en Correos › Firma, mírala como llegará y va al final de cada correo. También puedes usar la que tienes en Gmail, o quitarla de un correo.",
+          "en": "Your signature, with its picture, links and colours: paste it once in Emails › Signature, see it as it will arrive, and it goes at the end of every email. You can also use the one you have in Gmail, or leave it out of one email."
         },
         {
-          "es": "Hoy no enseña cifras a cero: solo las que tienen algo que contar, y ninguna fila si no hay ninguna.",
-          "en": "Today shows no figures at zero: only those with something to count, and no row when there are none."
+          "es": "Tú eliges cuándo sale: ahora, o un día y una hora. Si apruebas varios a la vez, salen separados. Sale entre 5 y 10 minutos después de su hora.",
+          "en": "You choose when it goes: now, or on a day and time. Approve several at once and they leave spaced out. Each leaves 5 to 10 minutes after its time."
         },
         {
-          "es": "Cuándo caduca una propuesta se dice igual en la lista y en el detalle, con el día de la zona horaria de la oficina.",
-          "en": "When a suggestion expires reads the same in the list and in its detail, on the office's own day."
+          "es": "Nuevo lugar, Correos: lo que espera para salir, con cambiar la hora, enviar ahora o no enviar, y lo que ya ha salido.",
+          "en": "A new place, Emails: what waits to go, with change the time, send now or do not send, and what has gone."
+        },
+        {
+          "es": "Antes de aprobar ves de qué dirección saldrá. Si falta la cuenta, te lo dice ahí con el botón para arreglarlo, y no sale de otra.",
+          "en": "Before you approve, you see the address it leaves from. If the account is missing, it says so there with the button to fix it, and it never leaves from another."
+        },
+        {
+          "es": "«Enviarme una prueba»: el mismo correo, a tu dirección, marcado como prueba y sin contar como contacto con el cliente.",
+          "en": "“Send me a test”: the same email, to your own address, marked as a test and not counted as contact with the client."
+        },
+        {
+          "es": "Un borrador reescrito vuelve a Revisión con fecha de hoy, y cada persona tiene un solo correo esperando: el nuevo sustituye al anterior.",
+          "en": "A rewritten draft comes back to Review dated today, and each person has one email waiting: the new one replaces the older."
         }
       ],
-      "version": "0.21.1",
+      "version": "0.22.0",
       "tables": [
         "crm_deals",
         "crm_proposals",
@@ -1241,9 +1285,9 @@
         "crm_intake"
       ],
       "package": {
-        "path": "apps/crm/crm-0.21.1.tgz",
-        "sha256": "9cea7b0a07f015c4c874467d415fa80f8771b9bc64cd5148d64de1ec6926e73b",
-        "size": 1087002,
+        "path": "apps/crm/crm-0.22.0.tgz",
+        "sha256": "98d22ab67494a4f3aeba432290b43e369124215f755dd7dc16e7214c0349041e",
+        "size": 1117017,
         "installer": "install.js",
         "manifest": "app.json",
         "roles": [],
@@ -1252,7 +1296,7 @@
             "id": "gmail",
             "integration": "gmail",
             "optional": true,
-            "why": "Los correos que apruebas salen de este Gmail: lo envía el agente del equipo con su cuenta conectada. Sin él, el CRM funciona igual, pero los correos no salen."
+            "why": "Los correos que apruebas salen de este Gmail, y solo de este: lo envía el agente del equipo con su cuenta conectada. Sin él, el CRM funciona igual, pero los correos no salen."
           }
         ],
         "variables": [],
@@ -1311,6 +1355,7 @@
           "captions": [
             "Hoy: primero lo que espera tu decisión, cada cosa con el botón que necesita; avisos pequeños para lo que falta",
             "Revisión: una cosa tras otra — por qué la propone tu agente, el correo para corregirlo, aprobar, posponer o descartar",
+            "Correos: lo que espera para salir y cuándo, lo que ya ha salido y la firma",
             "Leads: origen, sector, cuánto lleva esperando y lo que ve tu agente",
             "Oportunidades en tablero por etapas, con lo que vale cada una",
             "Un negocio: sus datos editables, su siguiente paso, su actividad y lo relacionado",
